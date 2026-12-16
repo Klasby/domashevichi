@@ -54,7 +54,7 @@ disableKinds = ["taxonomy","term"]
     locale = "ru"
     weight = 6
     [languages.ru.params]
-      author = "Александр Клачко"
+      author = "Александр Клочко"
   [languages.es]
     title = "Damashevichy"
     label = "Español"
