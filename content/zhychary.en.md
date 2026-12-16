@@ -9,13 +9,8 @@ Family tree of the Damashevichy families, based on Aliaksandr Klachko's tree: 49
 
 ## Born in Damashevichy
 
-- [Viktar Klachko (1930–1982)](#p150)
-- [Nadzieja Klachko, née Kislach (1932–2006)](#p149)
-- [Iryna Matach, née Kirdziuk (1934–2019)](#p189)
-- [Siarhiej Klachko (1961)](#p311)
-- [Tatsiana Klachko, née Matach (1961)](#p345)
-
-*Confirmed by Aliaksandr Klachko.*
+<p class="born-note">Everyone marked in the tree as born in Damashevichy (excluding the author's generation and younger). Based on Aliaksandr Klachko's tree.</p>
+<ol class="born" id="born-list"></ol>
 
 ## The first documented resident
 

@@ -97,3 +97,5 @@ html:lang(ar) body{line-height:1.95}
 .tree-sur small{color:var(--muted)}
 .tc img{width:5.5rem;height:6.5rem;object-fit:cover;object-position:center 25%;border-radius:.35rem;margin-bottom:.35rem;filter:sepia(.1)}
 .tc-big img{width:7.5rem;height:9rem}
+.born{columns:2 18rem;column-gap:2rem;font-family:var(--sans);font-size:.92rem;padding-inline-start:1.4rem}.born li{break-inside:avoid;margin-bottom:.25rem}
+.born-note{font-family:var(--sans);font-size:.88rem;color:var(--muted)}

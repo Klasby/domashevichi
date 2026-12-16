@@ -19,7 +19,7 @@ for f in fam:
 def cl(l):
     l=re.sub(r"^(?:[оo'`‘’.,]\s+|['`‘’])",'',l.strip()); l=re.sub(r'\s+[оo.,]$','',l); l=re.sub(r',$','',l)
     l=re.sub(r'^[\s_—=|«»\-.,]+','',l); l=re.sub(r'[\s_—=|«»]+$','',l)
-    l=l.replace('Киелач','Кислач').replace('Матая','Матач').replace('Молчаль','Молчадь')
+    l=l.replace('Киелач','Кислач').replace('Матая','Матач').replace('Кирлюк','Кирдюк').replace('Каляла','Каляда').replace('Молчаль','Молчадь')
     if l.endswith(')') and '(' not in l and not re.search(r'\d',l): l='('+l
     if l.startswith('(') and ')' not in l and not re.search(r'\d|Около|После|До|Между|Предпол|\?',l): l=l+')'
     return l.strip()

@@ -9,13 +9,8 @@ Damaševičių giminių genealoginis medis pagal Aliaksandro Klachkos medį. Žm
 
 ## Gimę Damaševičiuose
 
-- [Viktar Klachko (1930–1982)](#p150)
-- [Nadzieja Klachko, mergautinė pavardė Kislach (1932–2006)](#p149)
-- [Iryna Matach, mergautinė pavardė Kirdziuk (1934–2019)](#p189)
-- [Siarhiej Klachko (1961)](#p311)
-- [Tatsiana Klachko, mergautinė pavardė Matach (1961)](#p345)
-
-*Patvirtino Aliaksandr Klachko.*
+<p class="born-note">Visi, kurie medyje pažymėti kaip gimę Damaševičiuose (be autoriaus kartos ir jaunesnių). Pagal Aliaksandro Klachkos medį.</p>
+<ol class="born" id="born-list"></ol>
 
 ## Pirmasis dokumentuotas gyventojas
 

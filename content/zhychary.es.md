@@ -9,13 +9,8 @@ description: "Familias de Damashevichy y árboles genealógicos"
 
 ## Nacidos en Damashevichy
 
-- [Viktar Klachko (1930–1982)](#p150)
-- [Nadzieja Klachko, de soltera Kislach (1932–2006)](#p149)
-- [Iryna Matach, de soltera Kirdziuk (1934–2019)](#p189)
-- [Siarhiej Klachko (1961)](#p311)
-- [Tatsiana Klachko, de soltera Matach (1961)](#p345)
-
-*Confirmado por Aliaksandr Klachko.*
+<p class="born-note">Todas las personas que en el árbol figuran como nacidas en Damashevichy (salvo la generación del autor y las más jóvenes). Según el árbol de Aliaksandr Klachko.</p>
+<ol class="born" id="born-list"></ol>
 
 ## El primer habitante documentado
 

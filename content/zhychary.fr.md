@@ -9,13 +9,8 @@ Arbre généalogique des familles de Damachevitchy, d'après l'arbre d'Aliaksand
 
 ## Nés à Damachevitchy
 
-- [Viktar Klatchko (1930–1982)](#p150)
-- [Nadzieja Klatchko, née Kislatch (1932–2006)](#p149)
-- [Iryna Matatch, née Kirdziouk (1934–2019)](#p189)
-- [Siarhiej Klatchko (1961)](#p311)
-- [Tatsiana Klatchko, née Matatch (1961)](#p345)
-
-*Confirmé par Aliaksandr Klatchko.*
+<p class="born-note">Toutes les personnes indiquées dans l'arbre comme nées à Damachevitchy (hors génération de l'auteur et plus jeunes). D'après l'arbre d'Aliaksandr Klatchko.</p>
+<ol class="born" id="born-list"></ol>
 
 ## Le premier habitant documenté
 

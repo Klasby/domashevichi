@@ -37,6 +37,13 @@ fetch(el.dataset.src).then(r=>r.json()).then(d=>{
   sur.innerHTML=Object.keys(by).sort((a,b)=>a.localeCompare(b,'ru')).map(s=>`<button type="button" data-s="${esc(s)}">${esc(s)} <small>${by[s].length}</small></button>`).join('');
   sur.onclick=e=>{const b=e.target.closest('button'); if(!b) return; q.value=b.dataset.s; search();};
   el.querySelector('.tree-home').onclick=()=>{location.hash='#p'+D.root};
+  const bl=document.getElementById('born-list');
+  if(bl){
+    const yr=p=>{const m=p.lines.join(' ').match(/(1[6-9]\d\d|20\d\d)/);return m?+m[1]:9999};
+    const b=d.people.filter(p=>p.lines.some(l=>/Домашевич/.test(l))).sort((a,b)=>yr(a)-yr(b));
+    bl.innerHTML=b.map(p=>{const dt=(p.lines.find(l=>/\d/.test(l))||'');return `<li><a href="#p${p.id}">${esc(nm(p))}</a> ${esc(dt)}</li>`}).join('');
+    const bc=document.getElementById('born-count'); if(bc) bc.textContent=b.length;
+  }
   window.addEventListener('hashchange',route); route();
 });
 function search(){

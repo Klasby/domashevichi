@@ -12,7 +12,7 @@ def w(path,text):
 def born_md(l):
     import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); from tree_i18n import BORN,BORN_IDS
     h,src,names=BORN[l]
-    return f'## {h}\n\n'+''.join(f'- [{nm}](#p{i})\n' for nm,i in zip(names,BORN_IDS))+f'\n*{src}*\n\n'
+    return f'## {h}\n\n<p class="born-note">{src}</p>\n<ol class="born" id="born-list"></ol>\n\n'
 for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     l=os.path.basename(f)[:-3]
     sp=importlib.util.spec_from_file_location(l,f); m=importlib.util.module_from_spec(sp); sp.loader.exec_module(m); D=m.D

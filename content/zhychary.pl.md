@@ -9,13 +9,8 @@ Drzewo genealogiczne rodów z Domaszewicz według drzewa Aleksandra Kłaczki. Li
 
 ## Urodzeni w Domaszewiczach
 
-- [Wiktar Kłaczko (1930–1982)](#p150)
-- [Nadzieja Kłaczko z d. Kisłacz (1932–2006)](#p149)
-- [Iryna Matacz z d. Kirdziuk (1934–2019)](#p189)
-- [Siarhiej Kłaczko (1961)](#p311)
-- [Taciana Kłaczko z d. Matacz (1961)](#p345)
-
-*Potwierdził Aleksander Kłaczko.*
+<p class="born-note">Wszyscy, którzy w drzewie są oznaczeni jako urodzeni w Domaszewiczach (bez pokolenia autora i młodszych). Według drzewa Aleksandra Kłaczki.</p>
+<ol class="born" id="born-list"></ol>
 
 ## Pierwszy udokumentowany mieszkaniec
 

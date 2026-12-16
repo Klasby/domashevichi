@@ -9,13 +9,8 @@ Stammbaum der Familien aus Damaschewitschi nach dem Stammbaum von Aliaksandr Kla
 
 ## Geboren in Damaschewitschi
 
-- [Viktar Klachko (1930–1982)](#p150)
-- [Nadzieja Klachko, geb. Kislach (1932–2006)](#p149)
-- [Iryna Matach, geb. Kirdziuk (1934–2019)](#p189)
-- [Siarhiej Klachko (1961)](#p311)
-- [Tatsiana Klachko, geb. Matach (1961)](#p345)
-
-*Bestätigt von Aliaksandr Klachko.*
+<p class="born-note">Alle, die im Stammbaum als in Damaschewitschi geboren verzeichnet sind (ohne die Generation des Autors und jüngere). Nach dem Stammbaum von Aliaksandr Klachko.</p>
+<ol class="born" id="born-list"></ol>
 
 ## Der erste dokumentierte Bewohner
 
