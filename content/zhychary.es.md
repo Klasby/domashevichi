@@ -3,7 +3,7 @@ title: "Habitantes"
 description: "Familias de Damashevichy y árboles genealógicos"
 ---
 
-Árbol genealógico de las familias de Damashevichy, basado en el árbol de Aliaksandr Klachko: 503 personas. Pulse una tarjeta para ver padres, cónyuge, hijos y hermanos. El texto de las tarjetas se da como en el árbol original (en ruso); la etiqueta inferior indica el parentesco con Aliaksandr Klachko.
+Árbol genealógico de las familias de Damashevichy, basado en el árbol de Aliaksandr Klachko: 496 personas. Pulse una tarjeta para ver padres, cónyuge, hijos y hermanos. El texto de las tarjetas se da como en el árbol original (en ruso); la etiqueta inferior indica el parentesco con Aliaksandr Klachko.
 
 {{< tree >}}
 

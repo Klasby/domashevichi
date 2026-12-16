@@ -3,7 +3,7 @@ title: "Residents"
 description: "Families of Damashevichy and family trees"
 ---
 
-Family tree of the Damashevichy families, based on Aliaksandr Klachko's tree: 503 people. Click a card to see parents, spouse, children and siblings. Card text is given as in the original tree (in Russian); the label at the bottom shows the relationship to Aliaksandr Klachko.
+Family tree of the Damashevichy families, based on Aliaksandr Klachko's tree: 496 people. Click a card to see parents, spouse, children and siblings. Card text is given as in the original tree (in Russian); the label at the bottom shows the relationship to Aliaksandr Klachko.
 
 {{< tree >}}
 

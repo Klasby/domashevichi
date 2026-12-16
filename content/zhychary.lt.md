@@ -3,7 +3,7 @@ title: "Gyventojai"
 description: "Damaševičių giminės ir genealoginiai medžiai"
 ---
 
-Damaševičių giminių genealoginis medis pagal Aliaksandro Klachkos medį. Žmonių medyje: 503. Spustelėkite kortelę ir pamatysite tėvus, sutuoktinį, vaikus, brolius ir seseris. Kortelių tekstas pateiktas kaip originaliame medyje (rusiškai); žyma kortelės apačioje — giminystė su Aliaksandru Klachka.
+Damaševičių giminių genealoginis medis pagal Aliaksandro Klachkos medį. Žmonių medyje: 496. Spustelėkite kortelę ir pamatysite tėvus, sutuoktinį, vaikus, brolius ir seseris. Kortelių tekstas pateiktas kaip originaliame medyje (rusiškai); žyma kortelės apačioje — giminystė su Aliaksandru Klachka.
 
 {{< tree >}}
 
