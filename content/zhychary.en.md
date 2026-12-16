@@ -7,7 +7,7 @@ Family tree of the Damashevichy families, based on Aliaksandr Klachko's tree: 49
 
 {{< tree >}}
 
-## Born or lived in Damashevichy
+## Born, lived and/or buried in Damashevichy
 
 <p class="born-note">Everyone whose card in the tree gives Damashevichy (excluding the author's generation and younger). Based on Aliaksandr Klachko's tree.</p>
 <ol class="born" id="born-list"></ol>

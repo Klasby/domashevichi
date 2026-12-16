@@ -7,7 +7,7 @@ Drzewo genealogiczne rodów z Domaszewicz według drzewa Aleksandra Kłaczki. Li
 
 {{< tree >}}
 
-## Urodzeni i mieszkający w Domaszewiczach
+## Urodzeni, mieszkający i (lub) pochowani w Domaszewiczach
 
 <p class="born-note">Wszyscy, przy których w drzewie podano Domaszewicze (bez pokolenia autora i młodszych). Według drzewa Aleksandra Kłaczki.</p>
 <ol class="born" id="born-list"></ol>

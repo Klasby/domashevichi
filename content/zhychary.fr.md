@@ -7,7 +7,7 @@ Arbre généalogique des familles de Damachevitchy, d'après l'arbre d'Aliaksand
 
 {{< tree >}}
 
-## Nés ou ayant vécu à Damachevitchy
+## Nés, ayant vécu et/ou inhumés à Damachevitchy
 
 <p class="born-note">Toutes les personnes dont la fiche indique Damachevitchy (hors génération de l'auteur et plus jeunes). D'après l'arbre d'Aliaksandr Klatchko.</p>
 <ol class="born" id="born-list"></ol>
