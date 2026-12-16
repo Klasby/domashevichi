@@ -3,7 +3,7 @@ title: "Bewohner"
 description: "Familien aus Damaschewitschi und Stammbäume"
 ---
 
-Stammbaum der Familien aus Damaschewitschi nach dem Stammbaum von Aliaksandr Klachko: 496 Personen. Klicken Sie auf eine Karte, um Eltern, Ehepartner, Kinder und Geschwister zu sehen. Die Namen sind aus dem ursprünglichen Stammbaum transliteriert.
+Stammbaum der Familien aus Damaschewitschi nach dem Stammbaum von Aliaksandr Klachko: 496 Personen. Klicken Sie auf eine Karte, um Eltern, Ehepartner, Kinder und Geschwister zu sehen. Die Namen sind aus dem ursprünglichen Stammbaum transliteriert. Der Name in Klammern ist der Geburtsname.
 
 {{< tree >}}
 

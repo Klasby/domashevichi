@@ -3,7 +3,7 @@ title: "Mieszkańcy"
 description: "Rody Domaszewicz i drzewa genealogiczne"
 ---
 
-Drzewo genealogiczne rodów z Domaszewicz według drzewa Aleksandra Kłaczki. Liczba osób: 496. Kliknij kartę, aby zobaczyć rodziców, współmałżonka, dzieci i rodzeństwo. Imiona i nazwiska podano w transliteracji z oryginalnego drzewa.
+Drzewo genealogiczne rodów z Domaszewicz według drzewa Aleksandra Kłaczki. Liczba osób: 496. Kliknij kartę, aby zobaczyć rodziców, współmałżonka, dzieci i rodzeństwo. Imiona i nazwiska podano w transliteracji z oryginalnego drzewa. W nawiasie po nazwisku — nazwisko panieńskie.
 
 {{< tree >}}
 
