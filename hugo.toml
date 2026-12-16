@@ -1,0 +1,44 @@
+baseURL = "https://domashevichi.com/"
+title = "Дамашэвічы"
+languageCode = "be"
+defaultContentLanguage = "be"
+enableRobotsTXT = true
+capitalizeListTitles = false
+[params]
+  description = "Гісторыя вёскі Дамашэвічы, яе жыхароў і ўладальнікаў"
+  author = "Аляксандр Клачко"
+[markup.goldmark.renderer]
+  unsafe = true
+[markup.goldmark.extensions.typographer]
+  leftDoubleQuote = '&quot;'
+  rightDoubleQuote = '&quot;'
+  leftSingleQuote = "'"
+  rightSingleQuote = "'"
+  apostrophe = "'"
+  enDash = '–'
+  emDash = '—'
+[menus]
+  [[menus.main]]
+    name = "Гісторыя"
+    pageRef = "/historyja"
+    weight = 1
+  [[menus.main]]
+    name = "Уладальнікі"
+    pageRef = "/uladalniki"
+    weight = 2
+  [[menus.main]]
+    name = "Жыхары"
+    pageRef = "/zhychary"
+    weight = 3
+  [[menus.main]]
+    name = "Дакумэнты"
+    pageRef = "/dakumenty"
+    weight = 4
+  [[menus.main]]
+    name = "Фота"
+    pageRef = "/foto"
+    weight = 5
+  [[menus.main]]
+    name = "Пра праект"
+    pageRef = "/pra-praekt"
+    weight = 6

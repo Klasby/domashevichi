@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="be">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ site.Title }} — {{ site.Params.description }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+<meta property="og:title" content="{{ .Title }}"><meta property="og:image" content="{{ "img/1916-sjadziba.jpg" | absURL }}">
+{{ $css := resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+</head>
+<body>
+<header class="site-header"><div class="wrap header-row">
+<a class="logo" href="/">Дамашэвічы</a>
+<nav class="main-nav">{{ $cur := . }}{{ range site.Menus.main }}<a href="{{ .URL }}"{{ if or ($cur.IsMenuCurrent "main" .) ($cur.HasMenuCurrent "main" .) }} class="on"{{ end }}>{{ .Name }}</a>{{ end }}</nav>
+</div></header>
+<main class="wrap">{{ block "main" . }}{{ end }}</main>
+<footer class="site-footer"><div class="wrap">
+<p>Дамашэвічы — гісторыя вёскі, яе жыхароў і ўладальнікаў. Праект {{ site.Params.author }}.</p>
+<p>На сайце толькі пацьверджаныя зьвесткі: кожны факт мае крыніцу. Маеце дакумэнты, фота ці ўспаміны — <a href="/pra-praekt/">напішыце</a>.</p>
+</div></footer>
+</body></html>
