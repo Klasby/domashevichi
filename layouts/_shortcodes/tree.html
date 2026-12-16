@@ -1,0 +1,50 @@
+<div id="tree" class="tree" data-src="/data/tree.json"
+ data-t='{{ dict "search" (i18n "tree_search") "parents" (i18n "tree_parents") "spouses" (i18n "tree_spouses") "children" (i18n "tree_children") "siblings" (i18n "tree_siblings") "grand" (i18n "tree_grand") "root" (i18n "tree_root") "surnames" (i18n "tree_surnames") "people" (i18n "tree_people") "none" (i18n "tree_none") "check" (i18n "tree_check") | jsonify }}'>
+<div class="tree-bar"><input type="search" class="tree-q" placeholder="{{ i18n "tree_search" }}"><button type="button" class="tree-home">{{ i18n "tree_root" }}</button></div>
+<div class="tree-res"></div>
+<div class="tree-view"></div>
+<details class="tree-idx"><summary>{{ i18n "tree_surnames" }}</summary><div class="tree-sur"></div></details>
+</div>
+<script>
+(function(){
+const el=document.getElementById('tree'), T=JSON.parse(el.dataset.t);
+let D,P={};
+const q=el.querySelector('.tree-q'),res=el.querySelector('.tree-res'),view=el.querySelector('.tree-view'),sur=el.querySelector('.tree-sur');
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nm=p=>p.lines.slice(0,3).filter(l=>!/\d/.test(l)).join(' ');
+function card(p,big){
+  return `<a class="tc tc-${p.sex}${big?' tc-big':''}" href="#p${p.id}" data-id="${p.id}">${p.lines.map(l=>`<span>${esc(l)}</span>`).join('')}${p.rel?`<em>${esc(p.rel)}</em>`:''}${p.check?`<i title="${esc(T.check)}">?</i>`:''}</a>`;
+}
+function row(title,ids){
+  if(!ids.length) return '';
+  return `<div class="tr"><h4>${esc(title)}</h4><div class="tr-cards">${ids.map(i=>card(P[i])).join('')}</div></div>`;
+}
+function show(id){
+  const p=P[id]; if(!p) return;
+  const sib=new Set(); p.parents.forEach(pp=>P[pp].children.forEach(c=>{if(c!==id) sib.add(c)}));
+  const gp=[]; p.parents.forEach(pp=>P[pp].parents.forEach(g=>gp.push(g)));
+  view.innerHTML=
+    row(T.grand,gp)+
+    row(T.parents,p.parents)+
+    `<div class="tr tr-me"><div class="tr-cards">${card(p,true)}</div></div>`+row(T.spouses,p.spouses)+
+    row(T.children,p.children)+row(T.siblings,[...sib]);
+  view.scrollIntoView({block:'nearest'});
+}
+function route(){const m=location.hash.match(/^#p(\d+)$/); show(m?+m[1]:D.root);}
+fetch(el.dataset.src).then(r=>r.json()).then(d=>{
+  D=d; d.people.forEach(p=>P[p.id]=p);
+  const by={}; d.people.forEach(p=>{const s=(p.lines[0]||'').replace(/[()]/g,'').split(' ')[0]; if(s&&!/\d/.test(s)) (by[s]=by[s]||[]).push(p.id)});
+  sur.innerHTML=Object.keys(by).sort((a,b)=>a.localeCompare(b,'ru')).map(s=>`<button type="button" data-s="${esc(s)}">${esc(s)} <small>${by[s].length}</small></button>`).join('');
+  sur.onclick=e=>{const b=e.target.closest('button'); if(!b) return; q.value=b.dataset.s; search();};
+  el.querySelector('.tree-home').onclick=()=>{location.hash='#p'+D.root};
+  window.addEventListener('hashchange',route); route();
+});
+function search(){
+  const v=q.value.trim().toLowerCase(); if(v.length<2){res.innerHTML='';return;}
+  const hits=D.people.filter(p=>p.lines.join(' ').toLowerCase().includes(v)).slice(0,60);
+  res.innerHTML=hits.length?`<div class="tr-cards">${hits.map(p=>card(p)).join('')}</div>`:`<p>${esc(T.none)}</p>`;
+}
+q.addEventListener('input',search);
+el.addEventListener('click',e=>{const a=e.target.closest('.tc'); if(a&&res.contains(a)){res.innerHTML='';q.value='';}});
+})();
+</script>

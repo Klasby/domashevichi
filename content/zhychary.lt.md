@@ -3,7 +3,9 @@ title: "Gyventojai"
 description: "Damaševičių giminės ir genealoginiai medžiai"
 ---
 
-Čia bus Damaševičių giminių ir žmonių puslapiai su interaktyviu genealoginiu medžiu. Medis šiuo metu perkeliamas į svetainę ir tikrinamas.
+Damaševičių giminių genealoginis medis pagal Aliaksandro Klachkos medį. Žmonių medyje: 503. Spustelėkite kortelę ir pamatysite tėvus, sutuoktinį, vaikus, brolius ir seseris. Kortelių tekstas pateiktas kaip originaliame medyje (rusiškai); žyma kortelės apačioje — giminystė su Aliaksandru Klachka.
+
+{{< tree >}}
 
 ## Pirmasis dokumentuotas gyventojas
 
