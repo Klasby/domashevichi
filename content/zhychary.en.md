@@ -7,6 +7,16 @@ Family tree of the Damashevichy families, based on Aliaksandr Klachko's tree: 49
 
 {{< tree >}}
 
+## Born in Damashevichy
+
+- [Viktar Klachko (1930–1982)](#p150)
+- [Nadzieja Klachko, née Kislach (1932–2006)](#p149)
+- [Iryna Matach, née Kirdziuk (1934–2019)](#p189)
+- [Siarhiej Klachko (1961)](#p311)
+- [Tatsiana Klachko, née Matach (1961)](#p345)
+
+*Confirmed by Aliaksandr Klachko.*
+
 ## The first documented resident
 
 **Mikhail Antonov Kirdziuk**, a peasant of Damashevichy. In 1875 he received 4 desyatinas of land as a gift from the landowner Ivan Neuhof-Ley — [NIAB file 147-3-18473](/en/dakumenty/niab-147-3-18473/).

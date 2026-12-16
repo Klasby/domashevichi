@@ -25,3 +25,20 @@ TR={
 'ar':dict(intro="شجرة نسب عائلات داماشيفيتشي استنادًا إلى شجرة أليكساندر كلاتشكو: {n} شخصًا. انقر على بطاقة لرؤية الوالدين والزوج أو الزوجة والأبناء والإخوة. نص البطاقات كما في الشجرة الأصلية (بالروسية)، والعبارة أسفل البطاقة تبيّن صلة القرابة بأليكساندر كلاتشكو.",
  search="ابحث بالاسم أو اسم العائلة",parents="الوالدان",spouses="الزوج/الزوجة",children="الأبناء",siblings="الإخوة والأخوات",grand="الأجداد",root="أليكساندر كلاتشكو",surnames="جميع أسماء العائلات",people="شخصًا",none="لم يُعثر على أحد",check="الصلة بالوالدين تحتاج إلى تحقق"),
 }
+
+# Ураджэнцы Дамашэвічаў, пацьверджаныя аўтарам (id картак у дрэве)
+BORN_IDS=[150,149,189,311,345]
+BORN={
+'be':("Ураджэнцы Дамашэвічаў","Пацьверджана Аляксандрам Клачко.",["Віктар Сяргеевіч Клачко (1930–1982)","Надзея Іванаўна Клачко (Кіслач) (1932–2006)","Ірына Міхайлаўна Матач (Кірдзюк) (1934–2019)","Сяргей Віктаравіч Клачко (1961)","Таццяна Міхайлаўна Клачко (Матач) (1961)"]),
+'ru':("Уроженцы Домашевичей","Подтверждено Александром Клачко.",["Виктор Сергеевич Клачко (1930–1982)","Надежда Ивановна Клачко (Кислач) (1932–2006)","Ирина Михайловна Матач (Кирдюк) (1934–2019)","Сергей Викторович Клачко (1961)","Татьяна Михайловна Клачко (Матач) (1961)"]),
+'uk':("Уродженці Дамашевичів","Підтверджено Аляксандром Клачко.",["Віктор Сергійович Клачко (1930–1982)","Надія Іванівна Клачко (Кіслач) (1932–2006)","Ірина Михайлівна Матач (Кірдзюк) (1934–2019)","Сергій Вікторович Клачко (1961)","Тетяна Михайлівна Клачко (Матач) (1961)"]),
+'pl':("Urodzeni w Domaszewiczach","Potwierdził Aleksander Kłaczko.",["Wiktar Kłaczko (1930–1982)","Nadzieja Kłaczko z d. Kisłacz (1932–2006)","Iryna Matacz z d. Kirdziuk (1934–2019)","Siarhiej Kłaczko (1961)","Taciana Kłaczko z d. Matacz (1961)"]),
+'lt':("Gimę Damaševičiuose","Patvirtino Aliaksandr Klachko.",["Viktar Klachko (1930–1982)","Nadzieja Klachko, mergautinė pavardė Kislach (1932–2006)","Iryna Matach, mergautinė pavardė Kirdziuk (1934–2019)","Siarhiej Klachko (1961)","Tatsiana Klachko, mergautinė pavardė Matach (1961)"]),
+'en':("Born in Damashevichy","Confirmed by Aliaksandr Klachko.",["Viktar Klachko (1930–1982)","Nadzieja Klachko, née Kislach (1932–2006)","Iryna Matach, née Kirdziuk (1934–2019)","Siarhiej Klachko (1961)","Tatsiana Klachko, née Matach (1961)"]),
+'es':("Nacidos en Damashevichy","Confirmado por Aliaksandr Klachko.",["Viktar Klachko (1930–1982)","Nadzieja Klachko, de soltera Kislach (1932–2006)","Iryna Matach, de soltera Kirdziuk (1934–2019)","Siarhiej Klachko (1961)","Tatsiana Klachko, de soltera Matach (1961)"]),
+'de':("Geboren in Damaschewitschi","Bestätigt von Aliaksandr Klachko.",["Viktar Klachko (1930–1982)","Nadzieja Klachko, geb. Kislach (1932–2006)","Iryna Matach, geb. Kirdziuk (1934–2019)","Siarhiej Klachko (1961)","Tatsiana Klachko, geb. Matach (1961)"]),
+'fr':("Nés à Damachevitchy","Confirmé par Aliaksandr Klatchko.",["Viktar Klatchko (1930–1982)","Nadzieja Klatchko, née Kislatch (1932–2006)","Iryna Matatch, née Kirdziouk (1934–2019)","Siarhiej Klatchko (1961)","Tatsiana Klatchko, née Matatch (1961)"]),
+'ja':("ダマシェヴィチ生まれの人々","アリャクサンドル・クラチコが確認。",["ヴィクタル・クラチコ（1930–1982）","ナジェヤ・クラチコ（旧姓キスラチ、1932–2006）","イルィナ・マタチ（旧姓キルジュク、1934–2019）","シャルヘイ・クラチコ（1961）","タッツィアナ・クラチコ（旧姓マタチ、1961）"]),
+'zh':("出生于达马舍维奇的人","经阿利亚克桑德尔·克拉奇科确认。",["维克塔尔·克拉奇科（1930–1982）","娜杰娅·克拉奇科，娘家姓基斯拉奇（1932–2006）","伊雷娜·马塔奇，娘家姓基尔久克（1934–2019）","夏尔盖·克拉奇科（1961）","塔齐亚娜·克拉奇科，娘家姓马塔奇（1961）"]),
+'ar':("المولودون في داماشيفيتشي","أكّد ذلك أليكساندر كلاتشكو.",["فيكتار كلاتشكو (1930–1982)","نادزيا كلاتشكو، واسم عائلتها قبل الزواج كيسلاتش (1932–2006)","إيرينا ماتاتش، واسم عائلتها قبل الزواج كيرديوك (1934–2019)","سيارهي كلاتشكو (1961)","تاتسيانا كلاتشكو، واسم عائلتها قبل الزواج ماتاتش (1961)"]),
+}

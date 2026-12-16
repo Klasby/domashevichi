@@ -1,0 +1,13 @@
+"""Ужывае tools/tree/overrides.json да static/data/tree.json (замена апошняга радка-месца)."""
+import json,re,os
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+o=json.load(open(os.path.join(R,'tools/tree/overrides.json')))
+p=os.path.join(R,'static/data/tree.json'); d=json.load(open(p))
+for x in d['people']:
+    v=o.get(str(x['id']))
+    if not v: continue
+    L=x['lines']
+    if L and re.search(r'\d',L[-1]) is None and len(L)>3: L[-1]=v['place']
+    else: L.append(v['place'])
+    x['confirmed']=1
+json.dump(d,open(p,'w'),ensure_ascii=False)

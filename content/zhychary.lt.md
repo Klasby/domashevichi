@@ -7,6 +7,16 @@ Damaševičių giminių genealoginis medis pagal Aliaksandro Klachkos medį. Žm
 
 {{< tree >}}
 
+## Gimę Damaševičiuose
+
+- [Viktar Klachko (1930–1982)](#p150)
+- [Nadzieja Klachko, mergautinė pavardė Kislach (1932–2006)](#p149)
+- [Iryna Matach, mergautinė pavardė Kirdziuk (1934–2019)](#p189)
+- [Siarhiej Klachko (1961)](#p311)
+- [Tatsiana Klachko, mergautinė pavardė Matach (1961)](#p345)
+
+*Patvirtino Aliaksandr Klachko.*
+
 ## Pirmasis dokumentuotas gyventojas
 
 **Michailas Antonovas Kirdziukas**, Damaševičių kaimo valstietis. 1875 m. gavo dovanų iš dvarininko Ivano Neuhofo-Lėjaus 4 dešimtines žemės — [NIAB byla 147-3-18473](/lt/dakumenty/niab-147-3-18473/).

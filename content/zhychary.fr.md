@@ -7,6 +7,16 @@ Arbre généalogique des familles de Damachevitchy, d'après l'arbre d'Aliaksand
 
 {{< tree >}}
 
+## Nés à Damachevitchy
+
+- [Viktar Klatchko (1930–1982)](#p150)
+- [Nadzieja Klatchko, née Kislatch (1932–2006)](#p149)
+- [Iryna Matatch, née Kirdziouk (1934–2019)](#p189)
+- [Siarhiej Klatchko (1961)](#p311)
+- [Tatsiana Klatchko, née Matatch (1961)](#p345)
+
+*Confirmé par Aliaksandr Klatchko.*
+
 ## Le premier habitant documenté
 
 **Mikhaïl Antonov Kirdziouk**, paysan de Damachevitchy. En 1875, il reçut en don du propriétaire Ivan Neuhof-Ley 4 déciatines de terre — [dossier NIAB 147-3-18473](/fr/dakumenty/niab-147-3-18473/).
