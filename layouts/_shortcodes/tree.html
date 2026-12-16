@@ -13,7 +13,7 @@ const q=el.querySelector('.tree-q'),res=el.querySelector('.tree-res'),view=el.qu
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const nm=p=>p.lines.slice(0,3).filter(l=>!/\d/.test(l)).join(' ');
 function card(p,big){
-  return `<a class="tc tc-${p.sex}${big?' tc-big':''}" href="#p${p.id}" data-id="${p.id}">${p.lines.map(l=>`<span>${esc(l)}</span>`).join('')}${p.rel?`<em>${esc(p.rel)}</em>`:''}${p.check?`<i title="${esc(T.check)}">?</i>`:''}</a>`;
+  return `<a class="tc tc-${p.sex}${big?' tc-big':''}" href="#p${p.id}" data-id="${p.id}">${p.photo?`<img src="/img/tree/${p.id}.jpg" alt="" loading="lazy">`:''}${p.lines.map(l=>`<span>${esc(l)}</span>`).join('')}${p.rel?`<em>${esc(p.rel)}</em>`:''}${p.check?`<i title="${esc(T.check)}">?</i>`:''}</a>`;
 }
 function row(title,ids){
   if(!ids.length) return '';
