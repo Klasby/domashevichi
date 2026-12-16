@@ -41,7 +41,11 @@ fetch(el.dataset.src).then(r=>r.json()).then(d=>{
   if(bl){
     const yr=p=>{const m=p.lines.join(' ').match(/(1[6-9]\d\d|20\d\d)/);return m?+m[1]:9999};
     const b=d.people.filter(p=>p.b).sort((a,b)=>yr(a)-yr(b));
-    bl.innerHTML=b.map(p=>{const dt=(p.lines.find(l=>/\d/.test(l))||'');return `<li><a href="#p${p.id}">${esc(nm(p))}</a> ${esc(dt)}</li>`}).join('');
+    const B=new Set(b.map(p=>p.id)), sh=i=>`<a href="#p${i}">${esc(P[i].lines.filter(l=>!/\d/.test(l)).slice(0,P[i].lines[1]&&P[i].lines[1].startsWith('(')?3:2).join(' '))}</a>`;
+    const sibs=p=>{const s=new Set();p.parents.forEach(q=>P[q].children.forEach(c=>{if(c!==p.id)s.add(c)}));return [...s]};
+    bl.innerHTML=b.map(p=>{const dt=(p.lines.find(l=>/\d/.test(l))||'');
+      const parts=[[T.parents,p.parents],[T.spouses,p.spouses],[T.children,p.children],[T.siblings,sibs(p)]].map(([t,ids])=>{const x=ids.filter(i=>B.has(i));return x.length?`<span>${esc(t)}: ${x.map(sh).join(', ')}</span>`:''}).filter(Boolean).join(' · ');
+      return `<li><a href="#p${p.id}"><b>${esc(nm(p))}</b></a> ${esc(dt)}${parts?`<div class="born-rel">${parts}</div>`:''}</li>`}).join('');
     const bc=document.getElementById('born-count'); if(bc) bc.textContent=b.length;
   }
   window.addEventListener('hashchange',route); route();
