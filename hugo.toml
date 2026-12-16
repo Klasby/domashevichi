@@ -1,12 +1,9 @@
 baseURL = "https://domashevichi.com/"
-title = "Дамашэвічы"
-languageCode = "be"
 defaultContentLanguage = "be"
+defaultContentLanguageInSubdir = true
 enableRobotsTXT = true
 capitalizeListTitles = false
-[params]
-  description = "Гісторыя вёскі Дамашэвічы, яе жыхароў і ўладальнікаў"
-  author = "Аляксандр Клачко"
+disableKinds = ["taxonomy","term"]
 [markup.goldmark.renderer]
   unsafe = true
 [markup.goldmark.extensions.typographer]
@@ -15,30 +12,89 @@ capitalizeListTitles = false
   leftSingleQuote = "'"
   rightSingleQuote = "'"
   apostrophe = "'"
-  enDash = '–'
-  emDash = '—'
-[menus]
-  [[menus.main]]
-    name = "Гісторыя"
-    pageRef = "/historyja"
+[languages]
+  [languages.be]
+    title = "Дамашэвічы"
+    label = "Беларуская"
+    locale = "be"
     weight = 1
-  [[menus.main]]
-    name = "Уладальнікі"
-    pageRef = "/uladalniki"
+    [languages.be.params]
+      author = "Аляксандр Клачко"
+  [languages.en]
+    title = "Damashevichy"
+    label = "English"
+    locale = "en"
     weight = 2
-  [[menus.main]]
-    name = "Жыхары"
-    pageRef = "/zhychary"
+    [languages.en.params]
+      author = "Aliaksandr Klachko"
+  [languages.uk]
+    title = "Дамашевичі"
+    label = "Українська"
+    locale = "uk"
     weight = 3
-  [[menus.main]]
-    name = "Дакумэнты"
-    pageRef = "/dakumenty"
+    [languages.uk.params]
+      author = "Аляксандр Клачко"
+  [languages.lt]
+    title = "Damaševičiai"
+    label = "Lietuvių"
+    locale = "lt"
     weight = 4
-  [[menus.main]]
-    name = "Фота"
-    pageRef = "/foto"
+    [languages.lt.params]
+      author = "Aliaksandr Klachko"
+  [languages.pl]
+    title = "Domaszewicze"
+    label = "Polski"
+    locale = "pl"
     weight = 5
-  [[menus.main]]
-    name = "Пра праект"
-    pageRef = "/pra-praekt"
+    [languages.pl.params]
+      author = "Aleksander Kłaczko"
+  [languages.ru]
+    title = "Домашевичи"
+    label = "Русский"
+    locale = "ru"
     weight = 6
+    [languages.ru.params]
+      author = "Александр Клачко"
+  [languages.es]
+    title = "Damashevichy"
+    label = "Español"
+    locale = "es"
+    weight = 7
+    [languages.es.params]
+      author = "Aliaksandr Klachko"
+  [languages.de]
+    title = "Damaschewitschi"
+    label = "Deutsch"
+    locale = "de"
+    weight = 8
+    [languages.de.params]
+      author = "Aliaksandr Klachko"
+  [languages.fr]
+    title = "Damachevitchy"
+    label = "Français"
+    locale = "fr"
+    weight = 9
+    [languages.fr.params]
+      author = "Aliaksandr Klatchko"
+  [languages.ja]
+    title = "ダマシェヴィチ"
+    label = "日本語"
+    locale = "ja"
+    weight = 10
+    [languages.ja.params]
+      author = "アリャクサンドル・クラチコ"
+  [languages.zh]
+    title = "达马舍维奇"
+    label = "中文（简体）"
+    locale = "zh-Hans"
+    weight = 11
+    [languages.zh.params]
+      author = "阿利亚克桑德尔·克拉奇科"
+  [languages.ar]
+    title = "داماشيفيتشي"
+    label = "العربية"
+    locale = "ar"
+    weight = 12
+    direction = "rtl"
+    [languages.ar.params]
+      author = "أليكساندر كلاتشكو"

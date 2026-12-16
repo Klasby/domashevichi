@@ -1,12 +1,7 @@
 {{ define "main" }}
-<div class="hero"><img src="/img/1916-sjadziba.jpg" alt="Сядзіба ў Дамашэвічах, 1916–1917 гг."><div class="cap">Сядзіба Нейгоф-Леяў у Дамашэвічах. 1916–1917 гг.</div></div>
-<h1>Дамашэвічы</h1>
+<div class="hero"><img src="/img/1916-sjadziba.jpg" alt="{{ i18n "hero_cap" }}"><div class="cap">{{ i18n "hero_cap" }}</div></div>
+<h1>{{ site.Title }}</h1>
 {{ .Content }}
 <div class="cards">
-<a class="card" href="/historyja/"><h3>Гісторыя</h3><p>Ад Корбутаў да Першай сусьветнай і міжваеннай Польшчы</p></a>
-<a class="card" href="/uladalniki/"><h3>Уладальнікі</h3><p>Корбуты, Нейгоф-Леі, фон Молеры</p></a>
-<a class="card" href="/zhychary/"><h3>Жыхары</h3><p>Роды і генэалягічныя дрэвы</p></a>
-<a class="card" href="/dakumenty/"><h3>Дакумэнты</h3><p>Архіўныя справы, абвесткі, карты</p></a>
-<a class="card" href="/foto/"><h3>Фота</h3><p>Здымкі 1915–1918 гг.</p></a>
-<a class="card" href="/pra-praekt/"><h3>Пра праект</h3><p>Як дапамагчы і даслаць матэрыялы</p></a>
-</div>{{ end }}
+{{ range slice "historyja:nav_history:card_history" "uladalniki:nav_owners:card_owners" "zhychary:nav_residents:card_residents" "dakumenty:nav_documents:card_documents" "foto:nav_photos:card_photos" "pra-praekt:nav_about:card_about" }}{{ $x := split . ":" }}<a class="card" href="{{ printf "/%s/" (index $x 0) | relLangURL }}"><h3>{{ i18n (index $x 1) }}</h3><p>{{ i18n (index $x 2) }}</p></a>
+{{ end }}</div>{{ end }}

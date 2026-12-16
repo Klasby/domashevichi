@@ -1,20 +1,22 @@
 <!DOCTYPE html>
-<html lang="be">
+<html lang="{{ site.Language.Locale }}" dir="{{ or site.Language.Direction "ltr" }}">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ site.Title }} — {{ site.Params.description }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
-<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+<title>{{ if .IsHome }}{{ site.Title }} — {{ i18n "site_desc" }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ i18n "site_desc" }}{{ end }}">
 <meta property="og:title" content="{{ .Title }}"><meta property="og:image" content="{{ "img/1916-sjadziba.jpg" | absURL }}">
-{{ $css := resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
+{{ end }}{{ $css := resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}">
 </head>
 <body>
 <header class="site-header"><div class="wrap header-row">
-<a class="logo" href="/">Дамашэвічы</a>
-<nav class="main-nav">{{ $cur := . }}{{ range site.Menus.main }}<a href="{{ .URL }}"{{ if or ($cur.IsMenuCurrent "main" .) ($cur.HasMenuCurrent "main" .) }} class="on"{{ end }}>{{ .Name }}</a>{{ end }}</nav>
+<a class="logo" href="{{ "/" | relLangURL }}">{{ site.Title }}</a>
+<nav class="main-nav">{{ $p := .RelPermalink }}{{ range slice "historyja:nav_history" "uladalniki:nav_owners" "zhychary:nav_residents" "dakumenty:nav_documents" "foto:nav_photos" "pra-praekt:nav_about" }}{{ $x := split . ":" }}{{ $u := printf "/%s/" (index $x 0) | relLangURL }}<a href="{{ $u }}"{{ if hasPrefix $p $u }} class="on"{{ end }}>{{ i18n (index $x 1) }}</a>{{ end }}</nav>
+{{ partial "lang-switcher.html" . }}
 </div></header>
 <main class="wrap">{{ block "main" . }}{{ end }}</main>
 <footer class="site-footer"><div class="wrap">
-<p>Дамашэвічы — гісторыя вёскі, яе жыхароў і ўладальнікаў. Праект {{ site.Params.author }}.</p>
-<p>На сайце толькі пацьверджаныя зьвесткі: кожны факт мае крыніцу. Маеце дакумэнты, фота ці ўспаміны — <a href="/pra-praekt/">напішыце</a>.</p>
+<p>{{ site.Title }} — {{ i18n "site_desc" }}. {{ i18n "project_by" }} {{ site.Params.author }}.</p>
+<p>{{ i18n "footer_rule" }} <a href="{{ "/pra-praekt/" | relLangURL }}">{{ i18n "footer_write" }}</a></p>
 </div></footer>
 </body></html>

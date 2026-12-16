@@ -1,0 +1,13 @@
+{{- /* Калі ёсць пераклад гэтай старонкі — вядзём на яго, інакш на галоўную той мовы */ -}}
+{{ $page := . }}
+<details class="lang-switcher">
+  <summary title="{{ i18n "language" }}">🌐 {{ site.Language.Label }}</summary>
+  <ul>
+  {{ range hugo.Sites }}{{ with .Language }}
+    {{ $lang := .Lang }}
+    {{ $href := printf "%s/" $lang | relURL }}
+    {{ range $page.AllTranslations }}{{ if eq .Language.Lang $lang }}{{ $href = .RelPermalink }}{{ end }}{{ end }}
+    <li><a href="{{ $href }}" lang="{{ .Locale }}" hreflang="{{ .Locale }}" dir="{{ or .Direction "ltr" }}"{{ if eq $lang site.Language.Lang }} aria-current="true"{{ end }}>{{ .Label }}</a></li>
+  {{ end }}{{ end }}
+  </ul>
+</details>
