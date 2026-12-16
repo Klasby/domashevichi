@@ -7,6 +7,9 @@ for x in d['people']:
     v=o.get(str(x['id']))
     if not v: continue
     L=x['lines']
+    if v.get('place',1) is None:
+        if L and not __import__('re').search(r'\d',L[-1]) and len(L)>3: L.pop()
+        continue
     if L and re.search(r'\d',L[-1]) is None and len(L)>3: L[-1]=v['place']
     else: L.append(v['place'])
     x['confirmed']=1
