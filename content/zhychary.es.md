@@ -3,14 +3,11 @@ title: "Habitantes"
 description: "Familias de Damashevichy y árboles genealógicos"
 ---
 
-Árbol genealógico de las familias de Damashevichy, basado en el árbol de Aliaksandr Klachko: 496 personas. Pulse una tarjeta para ver padres, cónyuge, hijos y hermanos. Los nombres están transliterados del árbol original. El apellido entre paréntesis es el de soltera.
-
-{{< tree >}}
-
 ## Nacidos y/o residentes y/o enterrados en Damashevichy
 
-<p class="born-note">Todas las personas con Damashevichy en su ficha del árbol (salvo la generación del autor y las más jóvenes). Según el árbol de Aliaksandr Klachko.</p>
-<ol class="born" id="born-list"></ol>
+<p class="born-note">Según el árbol genealógico de Aliaksandr Klachko (salvo la generación del autor y las más jóvenes). Bajo cada nombre figuran sus parientes de esta misma lista; pulse un nombre para ir a él. El apellido entre paréntesis es el de soltera.</p>
+
+{{< born >}}
 
 ## El primer habitante documentado
 

@@ -4,7 +4,7 @@ NOT="明斯克地区法院首席公证人摘录，1914年2月，案卷第2081号
 D=dict(
 site="达马舍维奇",
 i18n=dict(site_desc="村庄及其居民和庄园主的历史",nav_history="历史",nav_owners="庄园主",nav_residents="居民",nav_documents="文献",nav_photos="照片",nav_about="关于项目",
- card_history="从科尔布特家族到第一次世界大战和两次大战之间的波兰",card_owners="科尔布特、诺伊霍夫-莱、冯·莫勒家族",card_residents="家族与家谱",card_documents="档案、公告、地图",card_photos="1915–1918年的照片",card_about="如何帮助与提供资料",
+ card_history="从科尔布特家族到第一次世界大战和两次大战之间的波兰",card_owners="科尔布特、诺伊霍夫-莱、冯·莫勒家族",card_residents="居民及其亲属关系",card_documents="档案、公告、地图",card_photos="1915–1918年的照片",card_about="如何帮助与提供资料",
  hero_cap="达马舍维奇的诺伊霍夫-莱家族庄园，1916–1917年",source="来源",project_by="项目作者：",footer_rule="本站只发布经过核实的信息：每条事实都注明来源。如果您有文献、照片或回忆，",footer_write="欢迎联系。",language="语言"),
 home='<p class="lead">白俄罗斯今巴拉诺维奇区的一个村庄。19世纪属明斯克省诺沃格鲁多克县斯托洛维奇乡；1921–1939年属波兰巴拉诺维奇县斯托沃维切乡。</p>\n\n本站汇集这座村庄和庄园、其居民与庄园主的历史：档案文献、照片、地图和家谱。站内每条事实都有来源，内容将不断补充。\n',
 hist=("历史","依据文献整理的达马舍维奇大事年表","本年表仅依据每条所注明的来源。详情见[庄园主](/uladalniki/)和[文献](/dakumenty/)页面。"),

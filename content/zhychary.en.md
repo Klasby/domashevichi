@@ -3,14 +3,11 @@ title: "Residents"
 description: "Families of Damashevichy and family trees"
 ---
 
-Family tree of the Damashevichy families, based on Aliaksandr Klachko's tree: 496 people. Click a card to see parents, spouse, children and siblings. Names are transliterated from the original tree. The surname in brackets is the maiden name.
-
-{{< tree >}}
-
 ## Born and/or lived and/or buried in Damashevichy
 
-<p class="born-note">Everyone whose card in the tree gives Damashevichy (excluding the author's generation and younger). Based on Aliaksandr Klachko's tree.</p>
-<ol class="born" id="born-list"></ol>
+<p class="born-note">Based on Aliaksandr Klachko's family tree (excluding the author's generation and younger). Under each name are that person's relatives from the same list; click a name to jump to it. The surname in brackets is the maiden name.</p>
+
+{{< born >}}
 
 ## The first documented resident
 

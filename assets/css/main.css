@@ -100,3 +100,5 @@ html:lang(ar) body{line-height:1.95}
 .born{columns:2 18rem;column-gap:2rem;font-family:var(--sans);font-size:.92rem;padding-inline-start:1.4rem}.born li{break-inside:avoid;margin-bottom:.25rem}
 .born-note{font-family:var(--sans);font-size:.88rem;color:var(--muted)}
 .born{columns:1}.born li{margin-bottom:.55rem}.born-rel{font-size:.8rem;color:var(--muted);line-height:1.45}.born-rel a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--line)}
+.born li:target{background:var(--chip);border-radius:.3rem;outline:2px solid var(--accent);outline-offset:3px}
+.born li{scroll-margin-top:6rem}

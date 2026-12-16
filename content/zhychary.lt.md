@@ -3,14 +3,11 @@ title: "Gyventojai"
 description: "Damaševičių giminės ir genealoginiai medžiai"
 ---
 
-Damaševičių giminių genealoginis medis pagal Aliaksandro Klachkos medį. Žmonių medyje: 496. Spustelėkite kortelę ir pamatysite tėvus, sutuoktinį, vaikus, brolius ir seseris. Vardai ir pavardės transliteruoti iš originalaus medžio. Skliausteliuose po pavardės — mergautinė pavardė.
-
-{{< tree >}}
-
 ## Gimę ir (ar) gyvenę ir (ar) palaidoti Damaševičiuose
 
-<p class="born-note">Visi, prie kurių medyje nurodyti Damaševičiai (be autoriaus kartos ir jaunesnių). Pagal Aliaksandro Klachkos medį.</p>
-<ol class="born" id="born-list"></ol>
+<p class="born-note">Pagal Aliaksandro Klachkos genealoginį medį (be autoriaus kartos ir jaunesnių). Po kiekvienu vardu — giminaičiai iš to paties sąrašo; spustelėkite vardą ir pereisite prie jo. Skliausteliuose po pavardės — mergautinė pavardė.</p>
+
+{{< born >}}
 
 ## Pirmasis dokumentuotas gyventojas
 

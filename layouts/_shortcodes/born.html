@@ -1,0 +1,21 @@
+<ol class="born" id="born-list" data-src="/data/born.{{ site.Language.Lang }}.json"
+ data-t='{{ dict "parents" (i18n "tree_parents") "spouses" (i18n "tree_spouses") "children" (i18n "tree_children") "siblings" (i18n "tree_siblings") | jsonify }}'></ol>
+<script>
+(function(){
+const bl=document.getElementById('born-list'),T=JSON.parse(bl.dataset.t);
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch(bl.dataset.src).then(r=>r.json()).then(d=>{
+  const P={}; d.people.forEach(p=>P[p.id]=p);
+  const PL=/\s+(Домашевичи|Дамашэвічы|Дамашевичі|Damashevichy|Domaszewicze|Damaševičiai|Damaschewitschi|Damachevitchy)$/;
+  const nm=p=>p.lines.filter(l=>!/\d/.test(l)).slice(0,3).join(' ').replace(/\s+(Домашевичи|Дамашэвічы|Дамашевичі|Damashevichy|Domaszewicze|Damaševičiai|Damaschewitschi|Damachevitchy)$/,'');
+  const sh=i=>`<a href="#b${i}">${esc(P[i].lines.filter(l=>!/\d/.test(l)).slice(0,P[i].lines[1]&&P[i].lines[1].startsWith('(')?3:2).join(' ').replace(PL,''))}</a>`;
+  const yr=p=>{const m=p.lines.join(' ').match(/(1[6-9]\d\d|20\d\d)/);return m?+m[1]:9999};
+  const sibs=p=>{const s=new Set();p.parents.forEach(q=>P[q].children.forEach(c=>{if(c!==p.id)s.add(c)}));return [...s]};
+  bl.innerHTML=d.people.slice().sort((a,b)=>yr(a)-yr(b)).map(p=>{
+    const dt=(p.lines.find(l=>/\d/.test(l))||'');
+    const parts=[[T.parents,p.parents],[T.spouses,p.spouses],[T.children,p.children],[T.siblings,sibs(p)]].map(([t,ids])=>ids.length?`<span>${esc(t)}: ${ids.map(sh).join(', ')}</span>`:'').filter(Boolean).join(' · ');
+    return `<li id="b${p.id}"><b>${esc(nm(p))}</b> ${esc(dt)}${parts?`<div class="born-rel">${parts}</div>`:''}</li>`}).join('');
+  if(location.hash){const t=document.querySelector(location.hash); if(t) t.scrollIntoView();}
+});
+})();
+</script>

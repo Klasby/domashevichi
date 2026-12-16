@@ -29,16 +29,16 @@ TR={
 # Ураджэнцы Дамашэвічаў, пацьверджаныя аўтарам (id картак у дрэве)
 BORN_IDS=[150,149,189,311,345]
 BORN={
-'be':('Народжаныя і/альбо жыўшыя і/альбо пахаваныя ў Дамашэвічах','Усе, у каго ў дрэве пазначаныя Дамашэвічы (маё пакаленьне і маладзейшыя не паказаныя). Паводле дрэва Аляксандра Клачко.',[]),
-'ru':('Родившиеся и/или жившие и/или похороненные в Домашевичах','Все, у кого в древе указаны Домашевичи (кроме поколения автора и младше). По древу Александра Клочко.',[]),
-'uk':('Народжені і/або ті, хто жив, і/або поховані в Дамашевичах','Усі, у кого в дереві зазначено Дамашевичі (крім покоління автора й молодших). За деревом Аляксандра Клачко.',[]),
-'pl':('Urodzeni i/lub mieszkający i/lub pochowani w Domaszewiczach','Wszyscy, przy których w drzewie podano Domaszewicze (bez pokolenia autora i młodszych). Według drzewa Aleksandra Kłaczki.',[]),
-'lt':('Gimę ir (ar) gyvenę ir (ar) palaidoti Damaševičiuose','Visi, prie kurių medyje nurodyti Damaševičiai (be autoriaus kartos ir jaunesnių). Pagal Aliaksandro Klachkos medį.',[]),
-'en':('Born and/or lived and/or buried in Damashevichy',"Everyone whose card in the tree gives Damashevichy (excluding the author's generation and younger). Based on Aliaksandr Klachko's tree.",[]),
-'es':('Nacidos y/o residentes y/o enterrados en Damashevichy','Todas las personas con Damashevichy en su ficha del árbol (salvo la generación del autor y las más jóvenes). Según el árbol de Aliaksandr Klachko.',[]),
-'de':('In Damaschewitschi geboren und/oder ansässig und/oder begraben','Alle, bei denen im Stammbaum Damaschewitschi angegeben ist (ohne die Generation des Autors und jüngere). Nach dem Stammbaum von Aliaksandr Klachko.',[]),
-'fr':('Nés et/ou ayant vécu et/ou inhumés à Damachevitchy',"Toutes les personnes dont la fiche indique Damachevitchy (hors génération de l'auteur et plus jeunes). D'après l'arbre d'Aliaksandr Klatchko.",[]),
-'ja':('ダマシェヴィチで生まれた人・暮らした人・眠る人','家系図のカードにダマシェヴィチと記された人々（作者の世代と、それより若い世代を除く）。アリャクサンドル・クラチコの家系図による。',[]),
-'zh':('出生、生活于或安葬在达马舍维奇的人','家谱卡片上注明达马舍维奇的所有人（不含作者这一代及更年轻者）。依据阿利亚克桑德尔·克拉奇科的家谱。',[]),
-'ar':('المولودون في داماشيفيتشي ومن عاشوا فيها و/أو دُفنوا فيها','كل من ورد في بطاقته في الشجرة اسم داماشيفيتشي (باستثناء جيل المؤلف ومن هم أصغر). استنادًا إلى شجرة أليكساندر كلاتشكو.',[]),
+'be':('Народжаныя і/альбо жыўшыя і/альбо пахаваныя ў Дамашэвічах','Паводле генэалягічнага дрэва Аляксандра Клачко (пакаленьне аўтара і маладзейшыя не паказаныя). Пад кожным імем — ягоныя сваякі з гэтага ж сьпісу; націсьніце на імя сваяка, каб перайсьці да яго. У дужках пасьля прозьвішча — дзявочае прозьвішча.',[]),
+'ru':('Родившиеся и/или жившие и/или похороненные в Домашевичах','По генеалогическому древу Александра Клочко (без поколения автора и младше). Под каждым именем — его родственники из этого же списка; нажмите на имя, чтобы перейти к нему. В скобках после фамилии — девичья фамилия.',[]),
+'uk':('Народжені і/або ті, хто жив, і/або поховані в Дамашевичах',"За родовідним деревом Аляксандра Клачко (без покоління автора й молодших). Під кожним іменем — родичі з цього ж списку; натисніть на ім'я, щоб перейти до нього. У дужках після прізвища — дівоче прізвище.",[]),
+'pl':('Urodzeni i/lub mieszkający i/lub pochowani w Domaszewiczach','Według drzewa genealogicznego Aleksandra Kłaczki (bez pokolenia autora i młodszych). Pod każdym nazwiskiem — krewni z tej samej listy; kliknij nazwisko, aby przejść. W nawiasie po nazwisku — nazwisko panieńskie.',[]),
+'lt':('Gimę ir (ar) gyvenę ir (ar) palaidoti Damaševičiuose','Pagal Aliaksandro Klachkos genealoginį medį (be autoriaus kartos ir jaunesnių). Po kiekvienu vardu — giminaičiai iš to paties sąrašo; spustelėkite vardą ir pereisite prie jo. Skliausteliuose po pavardės — mergautinė pavardė.',[]),
+'en':('Born and/or lived and/or buried in Damashevichy',"Based on Aliaksandr Klachko's family tree (excluding the author's generation and younger). Under each name are that person's relatives from the same list; click a name to jump to it. The surname in brackets is the maiden name.",[]),
+'es':('Nacidos y/o residentes y/o enterrados en Damashevichy','Según el árbol genealógico de Aliaksandr Klachko (salvo la generación del autor y las más jóvenes). Bajo cada nombre figuran sus parientes de esta misma lista; pulse un nombre para ir a él. El apellido entre paréntesis es el de soltera.',[]),
+'de':('In Damaschewitschi geboren und/oder ansässig und/oder begraben','Nach dem Stammbaum von Aliaksandr Klachko (ohne die Generation des Autors und jüngere). Unter jedem Namen stehen die Verwandten aus derselben Liste; ein Klick auf den Namen springt dorthin. Der Name in Klammern ist der Geburtsname.',[]),
+'fr':('Nés et/ou ayant vécu et/ou inhumés à Damachevitchy',"D'après l'arbre généalogique d'Aliaksandr Klatchko (hors génération de l'auteur et plus jeunes). Sous chaque nom figurent ses parents de la même liste ; cliquez sur un nom pour y accéder. Le nom entre parenthèses est le nom de jeune fille.",[]),
+'ja':('ダマシェヴィチで生まれた人・暮らした人・眠る人','アリャクサンドル・クラチコの家系図による（作者の世代と、それより若い世代を除く）。各人の下には、この一覧に含まれる親族を示す。名前をクリックするとその人に移動する。（ ）内の姓は旧姓。',[]),
+'zh':('出生、生活于或安葬在达马舍维奇的人','依据阿利亚克桑德尔·克拉奇科的家谱（不含作者这一代及更年轻者）。每个名字下方列出其在本名单中的亲属，点击名字即可跳转。括号内的姓氏为娘家姓。',[]),
+'ar':('المولودون في داماشيفيتشي ومن عاشوا فيها و/أو دُفنوا فيها','استنادًا إلى شجرة نسب أليكساندر كلاتشكو (باستثناء جيل المؤلف ومن هم أصغر). تحت كل اسم أقاربه من القائمة نفسها؛ انقر على الاسم للانتقال إليه. اسم العائلة بين قوسين هو اسم العائلة قبل الزواج.',[]),
 }
