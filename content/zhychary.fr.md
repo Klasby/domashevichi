@@ -3,13 +3,13 @@ title: "Habitants"
 description: "Familles de Damachevitchy et arbres généalogiques"
 ---
 
-Arbre généalogique des familles de Damachevitchy, d'après l'arbre d'Aliaksandr Klatchko : 496 personnes. Cliquez sur une carte pour voir les parents, le conjoint, les enfants et la fratrie. Le texte des cartes est donné comme dans l'arbre original (en russe) ; la mention en bas indique le lien de parenté avec Aliaksandr Klatchko.
+Arbre généalogique des familles de Damachevitchy, d'après l'arbre d'Aliaksandr Klatchko : 496 personnes. Cliquez sur une carte pour voir les parents, le conjoint, les enfants et la fratrie. Les noms sont translittérés à partir de l'arbre original.
 
 {{< tree >}}
 
-## Nés à Damachevitchy
+## Nés ou ayant vécu à Damachevitchy
 
-<p class="born-note">Toutes les personnes indiquées dans l'arbre comme nées à Damachevitchy (hors génération de l'auteur et plus jeunes). D'après l'arbre d'Aliaksandr Klatchko.</p>
+<p class="born-note">Toutes les personnes dont la fiche indique Damachevitchy (hors génération de l'auteur et plus jeunes). D'après l'arbre d'Aliaksandr Klatchko.</p>
 <ol class="born" id="born-list"></ol>
 
 ## Le premier habitant documenté

@@ -1,4 +1,4 @@
-<div id="tree" class="tree" data-src="/data/tree.json"
+<div id="tree" class="tree" data-src="/data/tree.{{ site.Language.Lang }}.json"
  data-t='{{ dict "search" (i18n "tree_search") "parents" (i18n "tree_parents") "spouses" (i18n "tree_spouses") "children" (i18n "tree_children") "siblings" (i18n "tree_siblings") "grand" (i18n "tree_grand") "root" (i18n "tree_root") "surnames" (i18n "tree_surnames") "people" (i18n "tree_people") "none" (i18n "tree_none") "check" (i18n "tree_check") | jsonify }}'>
 <div class="tree-bar"><input type="search" class="tree-q" placeholder="{{ i18n "tree_search" }}"><button type="button" class="tree-home">{{ i18n "tree_root" }}</button></div>
 <div class="tree-res"></div>
@@ -40,7 +40,7 @@ fetch(el.dataset.src).then(r=>r.json()).then(d=>{
   const bl=document.getElementById('born-list');
   if(bl){
     const yr=p=>{const m=p.lines.join(' ').match(/(1[6-9]\d\d|20\d\d)/);return m?+m[1]:9999};
-    const b=d.people.filter(p=>p.lines.some(l=>/Домашевич/.test(l))).sort((a,b)=>yr(a)-yr(b));
+    const b=d.people.filter(p=>p.b).sort((a,b)=>yr(a)-yr(b));
     bl.innerHTML=b.map(p=>{const dt=(p.lines.find(l=>/\d/.test(l))||'');return `<li><a href="#p${p.id}">${esc(nm(p))}</a> ${esc(dt)}</li>`}).join('');
     const bc=document.getElementById('born-count'); if(bc) bc.textContent=b.length;
   }
