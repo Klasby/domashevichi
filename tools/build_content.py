@@ -17,12 +17,28 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     l=os.path.basename(f)[:-3]
     sp=importlib.util.spec_from_file_location(l,f); m=importlib.util.module_from_spec(sp); sp.loader.exec_module(m); D=m.D
     w(f'{C}/_index.{l}.md', fm(title=D['site'])+'\n'+loc(l,D['home']))
-    tl='\n'.join(f'{{{{< tl y={json.dumps(y,ensure_ascii=False)} src={json.dumps(loc(l,s),ensure_ascii=False)} >}}}}{loc(l,t)}{{{{< /tl >}}}}' for y,t,s in D['tl'])
+    import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra as X
+    KEYS=[1800,1850,1875,1877,1895,1915,1924]
+    items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]
+    items.sort(key=lambda x:x[0])
+    tl='\n'.join(f'{{{{< tl y={json.dumps(y,ensure_ascii=False)} src={json.dumps(loc(l,s),ensure_ascii=False)} >}}}}{loc(l,t)}{{{{< /tl >}}}}' for k,y,t,s in items)
     w(f'{C}/historyja.{l}.md', fm(title=D['hist'][0],description=D['hist'][1])+'\n'+loc(l,D['hist'][2])+'\n\n<ul class="timeline">\n'+tl+'\n</ul>\n')
     for sec,key,items in [('uladalniki','own',['korbuty','nejhof-lei','fon-molery']),('dakumenty','docs',['niab-147-3-18473','notaryus-1914','dziennik-1938','aftanazy','bundesarchiv','karta-1913'])]:
         t,body=D[key]; w(f'{C}/{sec}/_index.{l}.md', fm(title=t)+'\n'+loc(l,body))
         for i,slug in enumerate(items,1):
             t,d,body=D[slug]; w(f'{C}/{sec}/{slug}.{l}.md', fm(title=t,description=d,weight=i)+'\n'+loc(l,body))
+        if sec=='dakumenty':
+            import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra as X
+            src=open(os.path.join(ROOT,'tools/tree/translit.py')).read().split("src=json.load")[0]
+            ns={'__file__':os.path.join(ROOT,'tools/tree/translit.py')}; exec(src,ns)
+            t,dsc,tag,intro,b1,b2,h1,h2,note=X.T[l]['card']
+            def nm(e):
+                if l in ('be','ru','uk'): return e
+                name,rest=e.split(' (',1); yr=rest.split(')')[0]
+                base='en' if l in ('ja','zh','ar') else l
+                return ' '.join(ns['lat_be'](x,base) for x in name.split())+f' ({yr})'
+            body=f'<span class="tag">{tag}</span> {X.BOOK}.\n\n{intro}\n\n- {b1}\n- {b2}\n\n## {h1}\n\n'+''.join(f'- {nm(e)}\n' for e in X.SOLDIERS)+f'\n## {h2}\n\n'+''.join(f'- {nm(e)}\n' for e in X.PARTISANS)+f'\n*{note}*\n'
+            w(f'{C}/dakumenty/pamiac-2000.{l}.md', fm(title=t,description=dsc,weight=7)+'\n'+loc(l,body))
     t,d,h,caps=D['foto']
     imgs=['1916-sjadziba','1915-18-hanak','1916-vioska','1916-marketenderei','1916-palianichycy']
     g='\n'.join(f'{{{{< fig src="/img/{im}.jpg" cap={json.dumps(c,ensure_ascii=False)} >}}}}' for im,c in zip(imgs,caps))
