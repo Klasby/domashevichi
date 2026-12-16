@@ -7,7 +7,7 @@ Stammbaum der Familien aus Damaschewitschi nach dem Stammbaum von Aliaksandr Kla
 
 {{< tree >}}
 
-## In Damaschewitschi geboren, ansässig und/oder begraben
+## In Damaschewitschi geboren und/oder ansässig und/oder begraben
 
 <p class="born-note">Alle, bei denen im Stammbaum Damaschewitschi angegeben ist (ohne die Generation des Autors und jüngere). Nach dem Stammbaum von Aliaksandr Klachko.</p>
 <ol class="born" id="born-list"></ol>

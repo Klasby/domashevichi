@@ -7,7 +7,7 @@ Damaševičių giminių genealoginis medis pagal Aliaksandro Klachkos medį. Žm
 
 {{< tree >}}
 
-## Gimę, gyvenę ir (ar) palaidoti Damaševičiuose
+## Gimę ir (ar) gyvenę ir (ar) palaidoti Damaševičiuose
 
 <p class="born-note">Visi, prie kurių medyje nurodyti Damaševičiai (be autoriaus kartos ir jaunesnių). Pagal Aliaksandro Klachkos medį.</p>
 <ol class="born" id="born-list"></ol>

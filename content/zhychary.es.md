@@ -7,7 +7,7 @@ description: "Familias de Damashevichy y árboles genealógicos"
 
 {{< tree >}}
 
-## Nacidos, residentes y/o enterrados en Damashevichy
+## Nacidos y/o residentes y/o enterrados en Damashevichy
 
 <p class="born-note">Todas las personas con Damashevichy en su ficha del árbol (salvo la generación del autor y las más jóvenes). Según el árbol de Aliaksandr Klachko.</p>
 <ol class="born" id="born-list"></ol>
