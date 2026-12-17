@@ -28,6 +28,8 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
         import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra2 as X2
         E=X2.X[l]; fig=f'{{{{< fig src="{X2.IMG}" cap={json.dumps(E["cap"],ensure_ascii=False)} >}}}}'
         def extra(slug,body):
+            if slug=='bundesarchiv':
+                import tr_album; return body.rstrip().rsplit('\n\n',1)[0]+'\n\n'+tr_album.block(l)
             if slug=='aftanazy': return body.replace('\n\n',f'\n\n{fig}\n\n',1)+'\n'+E['aft']
             if slug=='korbuty': return body.replace('{{< src','\n'+fig+'\n\n'+E['korb']+'\n\n{{< src',1)
             if slug=='nejhof-lei': return body.replace('{{< src',E['lej']+'\n\n{{< src',1)
@@ -56,7 +58,8 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     caps=[X2.X[l]['cap']]+list(caps)
     imgs=['aftanazy-1915','1916-sjadziba','1915-18-hanak','1916-vioska','1916-marketenderei','1916-palianichycy']
     g='\n'.join(f'{{{{< fig src="/img/{im}.jpg" cap={json.dumps(c,ensure_ascii=False)} >}}}}' for im,c in zip(imgs,caps))
-    w(f'{C}/foto.{l}.md', fm(title=t,description=d)+f'\n## {h}\n\n<div class="gallery">\n{g}\n</div>\n')
+    import tr_album
+    w(f'{C}/foto.{l}.md', fm(title=t,description=d)+f'\n## {h}\n\n<div class="gallery">\n{g}\n</div>\n\n'+tr_album.block(l))
     import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); from tree_i18n import TR,BORN,BORN_IDS
     n=0
     tr=TR[l]

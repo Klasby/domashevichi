@@ -1,6 +1,6 @@
 ---
 title: "認定貴族名簿（1992年）"
-description: "系譜簿に見えるノイホフ＝ライ家、コルブト家、モラー家（Mollerius）、ドマシェヴィチ家"
+description: "系譜簿に見えるノイホフ＝ライ家、コルブト家、モラー家（Mollerius）"
 weight: 8
 ---
 
@@ -13,6 +13,5 @@ weight: 8
 | Nejhof-Lej [Neuhof-Ley] | 1, Gr. (№ 182) | 68 |
 | Korbut Karaffa- | 6, Mi., 1834; 2·3·6, Mi., 1850; 1, Mi., 1873, 1877, 1887; 1, Mo.; 1, Wi., 1853 | 46 |
 | Mollerius | 2, Mi., 1895 | 66 |
-| Domaszewicz | 1, Mi., 1852; 6, Mi., 1853 | 21 |
 
 *第1部：君主により授爵された家、第2部：軍功貴族、第3部：文官勤務、第6部：古い貴族の家。*

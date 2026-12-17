@@ -1,6 +1,6 @@
 ---
 title: "Liste de la noblesse légitimée (1992)"
-description: "Les Neuhof-Ley, Korbut, Moller (Mollerius) et Domaszewicz dans les livres généalogiques"
+description: "Les Neuhof-Ley, Korbut et Moller (Mollerius) dans les livres généalogiques"
 weight: 8
 ---
 
@@ -13,6 +13,5 @@ Ouvrage de référence établi d'après les listes imprimées des familles noble
 | Nejhof-Lej [Neuhof-Ley] | 1, Gr. (№ 182) | 68 |
 | Korbut Karaffa- | 6, Mi., 1834; 2·3·6, Mi., 1850; 1, Mi., 1873, 1877, 1887; 1, Mo.; 1, Wi., 1853 | 46 |
 | Mollerius | 2, Mi., 1895 | 66 |
-| Domaszewicz | 1, Mi., 1852; 6, Mi., 1853 | 21 |
 
 *Partie 1 — noblesse conférée par le monarque ; 2 — militaire ; 3 — service civil ; 6 — anciennes familles nobles.*
