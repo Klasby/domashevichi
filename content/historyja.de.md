@@ -7,12 +7,15 @@ Die Chronik stützt sich nur auf die bei jedem Eintrag genannten Quellen. Einzel
 
 <ul class="timeline">
 {{< tl y="Erste Hälfte des 19. Jh." src="R. Aftanazy, *Dzieje rezydencji na dawnych kresach Rzeczypospolitej*, Bd. 2, S. 201" >}}Das Gut Damaschewitschi gehört der Familie Korbut (Wappen Korczak). In dieser Zeit entsteht das hölzerne Gutshaus mit Portikus.{{< /tl >}}
+{{< tl y="1846" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/de/dakumenty/parki-2008/), S. 53" >}}Durch Kaufvertrag geht Damaschewitschi an I. Neuhof-Ley über.{{< /tl >}}
 {{< tl y="Zweite Hälfte des 19. Jh." src="Aftanazy, Bd. 2, S. 201; Nationales Historisches Archiv Belarus (NIAB), F. 147, Verz. 3, Akte 18473" >}}Das Gut geht an die Familie Neuhof-Ley über (bei Aftanazy «Lej»).{{< /tl >}}
 {{< tl y="20. November 1875" src="Nationales Historisches Archiv Belarus (NIAB), F. 147, Verz. 3, Akte 18473" >}}Der Gutsbesitzer Iwan Ossipowitsch Neuhof-Ley schenkt dem Bauern Michail Antonow Kirdsjuk aus Damaschewitschi 4 Desjatinen Land des Gutes.{{< /tl >}}
 {{< tl y="8. Juni 1877" src="Nationales Historisches Archiv Belarus (NIAB), F. 147, Verz. 3, Akte 18473" >}}Die Schenkung wird bestätigt und in die Grundbücher eingetragen.{{< /tl >}}
+{{< tl y="1888" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/de/dakumenty/parki-2008/), S. 53" >}}Besitzerin des Gutes ist Nadeschda Stepanowna Pawlowa.{{< /tl >}}
 {{< tl y="1890" src="[«Памяць. Баранавічы. Баранавіцкі раён». Мінск: БелТА, 2000](/de/dakumenty/pamiac-2000/), S. 133" >}}In Damaschewitschi wird eine Pfarr- oder Elementarschule eröffnet.{{< /tl >}}
 {{< tl y="6. Juli 1895" src="Auszug des Obernotars des Minsker Bezirksgerichts, Februar 1914, Akte Nr. 2081" >}}Alexander Alexandrowitsch von Moller, Podessaul des Donkosakenheeres, erwirbt das Gut Damaschewitschi mit dem Vorwerk Kosi Haj von Ljubow Wassiljewna Murawjowa.{{< /tl >}}
 {{< tl y="Anfang des 20. Jh." src="[«Памяць. Баранавічы. Баранавіцкі раён». Мінск: БелТА, 2000](/de/dakumenty/pamiac-2000/), S. 699" >}}Dorf der Wolost Stalowitschy, Kreis Nowogrudok: 49 Höfe, 280 Einwohner. Daneben das Gut Damaschewitschi: 2 Höfe, 20 Einwohner.{{< /tl >}}
+{{< tl y="1911" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/de/dakumenty/parki-2008/), S. 53" >}}Besitzer des Gutes ist Alexander von Miller (so im Buch; möglicherweise derselbe A. A. von Moller).{{< /tl >}}
 {{< tl y="1915–1918" src="Bundesarchiv, MSG 2/7780; Aufnahmen 1915–1918 — siehe [Fotos](/de/foto/)" >}}Damaschewitschi liegt hinter der deutschen Frontlinie. Im Gutshaus ist der Stab einer deutschen Division untergebracht.{{< /tl >}}
 {{< tl y="1921" src="[«Памяць. Баранавічы. Баранавіцкі раён». Мінск: БелТА, 2000](/de/dakumenty/pamiac-2000/), S. 699" >}}Polnische Volkszählung: Dorf der Gemeinde Stołowicze, Kreis Baranowicze — 50 Häuser, 257 Einwohner; Vorwerk Damaschewitschi — 1 Haus, 18 Einwohner.{{< /tl >}}
 {{< tl y="1924, 1935" src="*Dziennik Urzędowy Ministerstwa Sprawiedliwości*, Obwieszczenia publiczne, Nr. 60, 30.07.1938" >}}Ein Gericht erklärt die Einwohner Maksym Zając (1924) und Dawid Kisłacz (1935) für tot; 1938 sucht das Gericht in Horodyszcze ihre Erben.{{< /tl >}}

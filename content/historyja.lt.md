@@ -7,12 +7,15 @@ Chronologija sudaryta tik pagal kiekviename punkte nurodytus šaltinius. Daugiau
 
 <ul class="timeline">
 {{< tl y="XIX a. pirmoji pusė" src="R. Aftanazy, *Dzieje rezydencji na dawnych kresach Rzeczypospolitej*, t. 2, p. 201" >}}Damaševičių dvaras priklauso Korčako herbo Korbutams. Tuo metu pastatomas medinis dvaro namas su portiku.{{< /tl >}}
+{{< tl y="1846" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/lt/dakumenty/parki-2008/), p. 53" >}}Pagal pirkimo aktą Damaševičiai atitenka I. Neuhofui-Lėjui.{{< /tl >}}
 {{< tl y="XIX a. antroji pusė" src="Aftanazy, t. 2, p. 201; Baltarusijos nacionalinis istorijos archyvas (NIAB), f. 147, ap. 3, b. 18473" >}}Dvaras pereina Neuhofų-Lėjų giminei (pas Aftanazį — «Lej»).{{< /tl >}}
 {{< tl y="1875 m. lapkričio 20 d." src="Baltarusijos nacionalinis istorijos archyvas (NIAB), f. 147, ap. 3, b. 18473" >}}Dvarininkas Ivanas Osipovičius Neuhofas-Lėjus padovanoja Damaševičių valstiečiui Michailui Antonovui Kirdziukui 4 dešimtines dvaro žemės.{{< /tl >}}
 {{< tl y="1877 m. birželio 8 d." src="Baltarusijos nacionalinis istorijos archyvas (NIAB), f. 147, ap. 3, b. 18473" >}}Dovanojimas patvirtinamas ir įrašomas į žemės knygas.{{< /tl >}}
+{{< tl y="1888" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/lt/dakumenty/parki-2008/), p. 53" >}}Dvaro savininkė — Nadežda Stepanovna Pavlova.{{< /tl >}}
 {{< tl y="1890" src="[«Памяць. Баранавічы. Баранавіцкі раён». Мінск: БелТА, 2000](/lt/dakumenty/pamiac-2000/), p. 133" >}}Damaševičiuose atidaryta parapinė arba raštingumo mokykla.{{< /tl >}}
 {{< tl y="1895 m. liepos 6 d." src="Minsko apygardos teismo vyresniojo notaro išrašas, 1914 m. vasaris, byla Nr. 2081" >}}Dono kazokų kariuomenės podesaulas Aleksandras Aleksandrovičius fon Moleris įsigyja Damaševičių dvarą su Kozi Hajaus palivarku iš Liubovos Vasiljevnos Muravjovos.{{< /tl >}}
 {{< tl y="XX a. pradžia" src="[«Памяць. Баранавічы. Баранавіцкі раён». Мінск: БелТА, 2000](/lt/dakumenty/pamiac-2000/), p. 699" >}}Naugarduko apskrities Stalovičių valsčiaus kaimas: 49 kiemai, 280 gyventojų. Šalia Damaševičių dvaras: 2 kiemai, 20 gyventojų.{{< /tl >}}
+{{< tl y="1911" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/lt/dakumenty/parki-2008/), p. 53" >}}Dvaro savininkas — Aleksandras fon Mileris (taip knygoje; galbūt tas pats A. A. fon Moleris).{{< /tl >}}
 {{< tl y="1915–1918" src="Bundesarchiv, MSG 2/7780; 1915–1918 m. nuotraukos — žr. [Nuotraukos](/lt/foto/)" >}}Damaševičiai už vokiečių fronto linijos. Dvare įsikuria vokiečių divizijos štabas.{{< /tl >}}
 {{< tl y="1921" src="[«Памяць. Баранавічы. Баранавіцкі раён». Мінск: БелТА, 2000](/lt/dakumenty/pamiac-2000/), p. 699" >}}Lenkijos surašymas: Baranovičių apskrities Stalovičių valsčiaus kaimas — 50 namų, 257 gyventojai; Damaševičių palivarkas — 1 namas, 18 gyventojų.{{< /tl >}}
 {{< tl y="1924, 1935" src="*Dziennik Urzędowy Ministerstwa Sprawiedliwości*, Obwieszczenia publiczne, Nr. 60, 1938-07-30" >}}Teismas pripažįsta mirusiais Damaševičių gyventojus Maksymą Zającą (1924) ir Dawidą Kisłaczą (1935); 1938 m. Haradziščės teismas ieško jų įpėdinių.{{< /tl >}}
