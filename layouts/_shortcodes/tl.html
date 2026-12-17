@@ -1,1 +1,2 @@
-<li><span class="y">{{ .Get "y" }}</span>{{ .Inner | markdownify }}<div class="src"><b>{{ i18n "source" }}:</b> {{ .Get "src" | markdownify }}</div></li>
+{{- $s := .Get "scope" | default "v" -}}
+<li data-scope="{{ $s }}"{{ if eq $s "a" }} class="tl-area"{{ end }}><span class="y">{{ .Get "y" }}</span>{{ if eq $s "a" }}<span class="tl-badge">{{ i18n "tl_area_mark" }}</span>{{ end }}{{ .Inner | markdownify }}<div class="src"><b>{{ i18n "source" }}:</b> {{ .Get "src" | markdownify }}</div></li>

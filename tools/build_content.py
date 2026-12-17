@@ -19,10 +19,11 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     w(f'{C}/_index.{l}.md', fm(title=D['site'])+'\n'+loc(l,D['home']))
     import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra as X
     KEYS=[1800,1850,1875,1877,1895,1915,1924]
-    items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]+[(k,y,t,__import__('tr_parks').src(l)) for k,y,t in __import__('tr_parks').T[l]['e']]+[(1881,'1881',__import__('tr_sgkp').TL[l],__import__('tr_sgkp').src(l))]+[(1916,__import__('tr_baran').tl(l)[0],__import__('tr_baran').tl(l)[1],__import__('tr_baran').src(l))]
+    items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]+[(k,y,t,__import__('tr_parks').src(l)) for k,y,t in __import__('tr_parks').T[l]['e']]+[(1881,'1881',__import__('tr_sgkp').TL[l],__import__('tr_sgkp').src(l))]+[(1916.5,__import__('tr_baran').tl(l)[0],__import__('tr_baran').tl(l)[1],__import__('tr_baran').src(l))]
     items.sort(key=lambda x:x[0])
-    tl='\n'.join(f'{{{{< tl y={json.dumps(y,ensure_ascii=False)} src={json.dumps(loc(l,s),ensure_ascii=False)} >}}}}{loc(l,t)}{{{{< /tl >}}}}' for k,y,t,s in items)
-    w(f'{C}/historyja.{l}.md', fm(title=D['hist'][0],description=D['hist'][1])+'\n'+loc(l,D['hist'][2])+'\n\n<ul class="timeline">\n'+tl+'\n</ul>\n')
+    AREA={1916.5}
+    tl='\n'.join(f'{{{{< tl y={json.dumps(y,ensure_ascii=False)} scope="{"a" if k in AREA else "v"}" src={json.dumps(loc(l,s),ensure_ascii=False)} >}}}}{loc(l,t)}{{{{< /tl >}}}}' for k,y,t,s in items)
+    w(f'{C}/historyja.{l}.md', fm(title=D['hist'][0],description=D['hist'][1])+'\n'+loc(l,D['hist'][2])+'\n\n{{< tlfilter >}}\n\n<ul class="timeline">\n'+tl+'\n</ul>\n')
     for sec,key,items in [('uladalniki','own',['korbuty','nejhof-lei','fon-molery']),('dakumenty','docs',['niab-147-3-18473','notaryus-1914','dziennik-1938','aftanazy','bundesarchiv','karta-1913'])]:
         t,body=D[key]; w(f'{C}/{sec}/_index.{l}.md', fm(title=t)+'\n'+loc(l,body))
         import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra2 as X2
@@ -78,5 +79,5 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     rest=body.split('\n\n',1)[1] if '\n\n' in body else ''
     w(f'{C}/zhychary.{l}.md', fm(title=t,description=d)+'\n'+born_md(l)+loc(l,rest))
     t,d,body=D['pra-praekt']; w(f'{C}/pra-praekt.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body))
-    w(f'{ROOT}/i18n/{l}.toml', ''.join(f'{k} = {json.dumps(v,ensure_ascii=False)}\n' for k,v in D['i18n'].items()))
+    w(f'{ROOT}/i18n/{l}.toml', ''.join(f'{k} = {json.dumps(v,ensure_ascii=False)}\n' for k,v in {**D['i18n'],**__import__('tr_tlf').keys(l)}.items()))
     print(l,'ok')
