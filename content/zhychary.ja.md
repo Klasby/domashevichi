@@ -19,3 +19,35 @@ description: "ダマシェヴィチの家系と家系図"
 - マクシム・ザヨンツ（1924年に死亡宣告）
 
 [出典](/ja/dakumenty/dziennik-1938/)
+
+## 1841年ノヴァヤ・ムィシ教区簿冊に見える住民
+
+洗礼記録より。括弧内は記録番号。
+
+- **Daniil and Anna Dzoshkov (?)** — 両親 (№3)
+- **Ignatiy** — 子（1841年生） (№3)
+- **Ambrosiy and Pelageya Igidiovich (?)** — 両親 (№6)
+- **Ignatiy** — 子（1841年生） (№6)
+- **Semyon and Sofia Makeyko** — 両親 (№35)
+- **Tatiana** — 子（1841年生） (№35)
+- **Mikhail and Ulyana Lukashevich** — 両親 (№37)
+- **Feodor** — 子（1841年生） (№37)
+- **Stepan and Feodora Kisly** — 両親 (№38)
+- **Tatiana** — 子（1841年生） (№38)
+- **Frantsisk and Apollonia Dovol** — 両親 (№40)
+- **Sofia** — 子（1841年生） (№40)
+- **Mikhail and Magorfana (?) Getman** — 両親 (№50)
+- **Aleksandr** — 子（1841年生） (№50)
+- **Foma Kolenda** — 代父 (№3, 6, 50)
+- **Feodora Leontyeva** — 代母 (№3)
+- **Magdalena Kolendovna** — 代母 (№6)
+- **Mikhail Lukashevich** — 代父 (№35)
+- **Onufriy Lukashevich** — 代父 (№37)
+- **Iosafata Sheonova (?)** — 代母 (№35, 37)
+- **Nikolay Dzoyko** — 代父 (№38)
+- **Teklya (?) Kislachova** — 代母 (№38)
+- **Ignatiy Shchastny** — 代父 (№40)
+- **Feodora Gorbachova** — 代母 (№40)
+- **Anna Geychovna (?)** — 代母 (№50)
+
+[出典](/ja/dakumenty/myshch-1841/)

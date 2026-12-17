@@ -19,3 +19,35 @@ description: "达马舍维奇的家族与家谱"
 - 马克西姆·扎永茨（1924年被宣告死亡）
 
 [来源](/zh/dakumenty/dziennik-1938/)
+
+## 1841年新梅什教区登记簿中的村民
+
+据洗礼记录；括号内为记录编号。
+
+- **Daniil and Anna Dzoshkov (?)** — 父母 (№3)
+- **Ignatiy** — 子女（1841年生） (№3)
+- **Ambrosiy and Pelageya Igidiovich (?)** — 父母 (№6)
+- **Ignatiy** — 子女（1841年生） (№6)
+- **Semyon and Sofia Makeyko** — 父母 (№35)
+- **Tatiana** — 子女（1841年生） (№35)
+- **Mikhail and Ulyana Lukashevich** — 父母 (№37)
+- **Feodor** — 子女（1841年生） (№37)
+- **Stepan and Feodora Kisly** — 父母 (№38)
+- **Tatiana** — 子女（1841年生） (№38)
+- **Frantsisk and Apollonia Dovol** — 父母 (№40)
+- **Sofia** — 子女（1841年生） (№40)
+- **Mikhail and Magorfana (?) Getman** — 父母 (№50)
+- **Aleksandr** — 子女（1841年生） (№50)
+- **Foma Kolenda** — 教父 (№3, 6, 50)
+- **Feodora Leontyeva** — 教母 (№3)
+- **Magdalena Kolendovna** — 教母 (№6)
+- **Mikhail Lukashevich** — 教父 (№35)
+- **Onufriy Lukashevich** — 教父 (№37)
+- **Iosafata Sheonova (?)** — 教母 (№35, 37)
+- **Nikolay Dzoyko** — 教父 (№38)
+- **Teklya (?) Kislachova** — 教母 (№38)
+- **Ignatiy Shchastny** — 教父 (№40)
+- **Feodora Gorbachova** — 教母 (№40)
+- **Anna Geychovna (?)** — 教母 (№50)
+
+[来源](/zh/dakumenty/myshch-1841/)

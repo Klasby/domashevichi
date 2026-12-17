@@ -9,6 +9,7 @@ This timeline uses only the sources given for each entry. More detail is on the 
 
 <ul class="timeline">
 {{< tl y="First half of the 19th century" scope="v" src="R. Aftanazy, *Dzieje rezydencji na dawnych kresach Rzeczypospolitej*, vol. 2, p. 201" >}}The Damashevichy estate belongs to the Korbut family (Korczak coat of arms). A wooden manor house with a portico is built at this time.{{< /tl >}}
+{{< tl y="1841" scope="v" src="[Novaya Mysh parish register, 1841](/en/dakumenty/myshch-1841/)" >}}Novaya Mysh parish register: seven children from Damashevichy baptised during the year; the parents and godparents include the Lukashevich, Kislach and Kolenda families.{{< /tl >}}
 {{< tl y="1846" scope="v" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/en/dakumenty/parki-2008/), p. 53" >}}By a deed of purchase Damashevichy passes to I. Neuhof-Ley.{{< /tl >}}
 {{< tl y="Second half of the 19th century" scope="v" src="Aftanazy, vol. 2, p. 201; National Historical Archives of Belarus (NIAB), f. 147, inv. 3, file 18473" >}}The estate passes to the Neuhof-Ley family (spelled «Lej» by Aftanazy).{{< /tl >}}
 {{< tl y="20 November 1875" scope="v" src="National Historical Archives of Belarus (NIAB), f. 147, inv. 3, file 18473" >}}Landowner Ivan Osipovich Neuhof-Ley gives 4 desyatinas of estate land to Mikhail Antonov Kirdziuk, a peasant of Damashevichy.{{< /tl >}}

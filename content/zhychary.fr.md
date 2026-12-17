@@ -19,3 +19,35 @@ description: "Familles de Damachevitchy et arbres généalogiques"
 - Maksym Zając (déclaré décédé en 1924)
 
 [Source](/fr/dakumenty/dziennik-1938/)
+
+## Habitants dans le registre de Novaïa Mych de 1841
+
+D'après les actes de baptême ; numéro d'acte entre parenthèses.
+
+- **Daniil and Anna Dzoshkov (?)** — parents (№3)
+- **Ignatiy** — enfant, né(e) en 1841 (№3)
+- **Ambrosiy and Pelageya Igidiovich (?)** — parents (№6)
+- **Ignatiy** — enfant, né(e) en 1841 (№6)
+- **Semyon and Sofia Makeyko** — parents (№35)
+- **Tatiana** — enfant, né(e) en 1841 (№35)
+- **Mikhail and Ulyana Lukashevich** — parents (№37)
+- **Feodor** — enfant, né(e) en 1841 (№37)
+- **Stepan and Feodora Kisly** — parents (№38)
+- **Tatiana** — enfant, né(e) en 1841 (№38)
+- **Frantsisk and Apollonia Dovol** — parents (№40)
+- **Sofia** — enfant, né(e) en 1841 (№40)
+- **Mikhail and Magorfana (?) Getman** — parents (№50)
+- **Aleksandr** — enfant, né(e) en 1841 (№50)
+- **Foma Kolenda** — parrain (№3, 6, 50)
+- **Feodora Leontyeva** — marraine (№3)
+- **Magdalena Kolendovna** — marraine (№6)
+- **Mikhail Lukashevich** — parrain (№35)
+- **Onufriy Lukashevich** — parrain (№37)
+- **Iosafata Sheonova (?)** — marraine (№35, 37)
+- **Nikolay Dzoyko** — parrain (№38)
+- **Teklya (?) Kislachova** — marraine (№38)
+- **Ignatiy Shchastny** — parrain (№40)
+- **Feodora Gorbachova** — marraine (№40)
+- **Anna Geychovna (?)** — marraine (№50)
+
+[Source](/fr/dakumenty/myshch-1841/)

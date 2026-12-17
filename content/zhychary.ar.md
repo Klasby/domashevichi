@@ -19,3 +19,35 @@ description: "عائلات داماشيفيتشي وأشجار النسب"
 - ماكسيم زايونتس (أُعلنت وفاته في 1924)
 
 [المصدر](/ar/dakumenty/dziennik-1938/)
+
+## سكان في سجل نوفايا ميش لعام 1841
+
+بحسب قيود المعمودية؛ رقم القيد بين قوسين.
+
+- **Daniil and Anna Dzoshkov (?)** — الوالدان (№3)
+- **Ignatiy** — طفل، مواليد 1841 (№3)
+- **Ambrosiy and Pelageya Igidiovich (?)** — الوالدان (№6)
+- **Ignatiy** — طفل، مواليد 1841 (№6)
+- **Semyon and Sofia Makeyko** — الوالدان (№35)
+- **Tatiana** — طفل، مواليد 1841 (№35)
+- **Mikhail and Ulyana Lukashevich** — الوالدان (№37)
+- **Feodor** — طفل، مواليد 1841 (№37)
+- **Stepan and Feodora Kisly** — الوالدان (№38)
+- **Tatiana** — طفل، مواليد 1841 (№38)
+- **Frantsisk and Apollonia Dovol** — الوالدان (№40)
+- **Sofia** — طفل، مواليد 1841 (№40)
+- **Mikhail and Magorfana (?) Getman** — الوالدان (№50)
+- **Aleksandr** — طفل، مواليد 1841 (№50)
+- **Foma Kolenda** — عرّاب (№3, 6, 50)
+- **Feodora Leontyeva** — عرّابة (№3)
+- **Magdalena Kolendovna** — عرّابة (№6)
+- **Mikhail Lukashevich** — عرّاب (№35)
+- **Onufriy Lukashevich** — عرّاب (№37)
+- **Iosafata Sheonova (?)** — عرّابة (№35, 37)
+- **Nikolay Dzoyko** — عرّاب (№38)
+- **Teklya (?) Kislachova** — عرّابة (№38)
+- **Ignatiy Shchastny** — عرّاب (№40)
+- **Feodora Gorbachova** — عرّابة (№40)
+- **Anna Geychovna (?)** — عرّابة (№50)
+
+[المصدر](/ar/dakumenty/myshch-1841/)

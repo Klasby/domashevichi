@@ -19,3 +19,35 @@ description: "Familien aus Damaschewitschi und Stammbäume"
 - Maksym Zając (1924 für tot erklärt)
 
 [Quelle](/de/dakumenty/dziennik-1938/)
+
+## Einwohner im Kirchenbuch Nowaja Mysch 1841
+
+Nach den Taufeinträgen; Eintragsnummer in Klammern.
+
+- **Daniil and Anna Dzoshkov (?)** — Eltern (№3)
+- **Ignatiy** — Kind, geb. 1841 (№3)
+- **Ambrosiy and Pelageya Igidiovich (?)** — Eltern (№6)
+- **Ignatiy** — Kind, geb. 1841 (№6)
+- **Semyon and Sofia Makeyko** — Eltern (№35)
+- **Tatiana** — Kind, geb. 1841 (№35)
+- **Mikhail and Ulyana Lukashevich** — Eltern (№37)
+- **Feodor** — Kind, geb. 1841 (№37)
+- **Stepan and Feodora Kisly** — Eltern (№38)
+- **Tatiana** — Kind, geb. 1841 (№38)
+- **Frantsisk and Apollonia Dovol** — Eltern (№40)
+- **Sofia** — Kind, geb. 1841 (№40)
+- **Mikhail and Magorfana (?) Getman** — Eltern (№50)
+- **Aleksandr** — Kind, geb. 1841 (№50)
+- **Foma Kolenda** — Pate (№3, 6, 50)
+- **Feodora Leontyeva** — Patin (№3)
+- **Magdalena Kolendovna** — Patin (№6)
+- **Mikhail Lukashevich** — Pate (№35)
+- **Onufriy Lukashevich** — Pate (№37)
+- **Iosafata Sheonova (?)** — Patin (№35, 37)
+- **Nikolay Dzoyko** — Pate (№38)
+- **Teklya (?) Kislachova** — Patin (№38)
+- **Ignatiy Shchastny** — Pate (№40)
+- **Feodora Gorbachova** — Patin (№40)
+- **Anna Geychovna (?)** — Patin (№50)
+
+[Quelle](/de/dakumenty/myshch-1841/)

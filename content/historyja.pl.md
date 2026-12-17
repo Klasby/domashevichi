@@ -9,6 +9,7 @@ Chronologię oparto wyłącznie na źródłach podanych przy każdym punkcie. Sz
 
 <ul class="timeline">
 {{< tl y="Pierwsza połowa XIX w." scope="v" src="R. Aftanazy, *Dzieje rezydencji na dawnych kresach Rzeczypospolitej*, t. 2, s. 201" >}}Majątek Domaszewicze należy do Korbutów herbu Korczak. Wtedy też powstaje drewniany dwór z portykiem.{{< /tl >}}
+{{< tl y="1841" scope="v" src="[Księga metrykalna Nowej Myszy, 1841](/pl/dakumenty/myshch-1841/)" >}}Księga metrykalna cerkwi w Nowej Myszy: w ciągu roku ochrzczono siedmioro dzieci z Domaszewicz; wśród rodziców i chrzestnych — Łukaszewiczowie, Kiślaczowie, Kolendowie.{{< /tl >}}
 {{< tl y="1846" scope="v" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/pl/dakumenty/parki-2008/), s. 53" >}}Na mocy aktu kupna Domaszewicze przechodzą na I. Neuhof-Leya.{{< /tl >}}
 {{< tl y="Druga połowa XIX w." scope="v" src="Aftanazy, t. 2, s. 201; NHAB (Narodowe Archiwum Historyczne Białorusi), f. 147, op. 3, sygn. 18473" >}}Majątek przechodzi do rodu Neuhof-Leyów (u Aftanazego — «Lej»).{{< /tl >}}
 {{< tl y="20 listopada 1875" scope="v" src="NHAB (Narodowe Archiwum Historyczne Białorusi), f. 147, op. 3, sygn. 18473" >}}Ziemianin Iwan Osipowicz Neuhof-Ley darowuje chłopu ze wsi Domaszewicze Michaiłowi Antonowowi Kirdziukowi 4 dziesięciny ziemi z majątku.{{< /tl >}}

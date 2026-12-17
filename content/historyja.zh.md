@@ -9,6 +9,7 @@ description: "依据文献整理的达马舍维奇大事年表"
 
 <ul class="timeline">
 {{< tl y="19世纪上半叶" scope="v" src="R. Aftanazy, *Dzieje rezydencji na dawnych kresach Rzeczypospolitej*, 第2卷, 第201页" >}}达马舍维奇庄园属于科尔恰克纹章的科尔布特家族。带门廊的木结构庄园宅邸建于此时。{{< /tl >}}
+{{< tl y="1841" scope="v" src="[新梅什教区登记簿（1841年）](/zh/dakumenty/myshch-1841/)" >}}新梅什教堂登记簿：当年有七名来自达马舍维奇的儿童受洗；父母和教父母中有卢卡舍维奇、基斯拉奇、科连达等家族。{{< /tl >}}
 {{< tl y="1846" scope="v" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/zh/dakumenty/parki-2008/), 页 53" >}}根据买卖契约，达马舍维奇归I. 诺伊霍夫-莱所有。{{< /tl >}}
 {{< tl y="19世纪下半叶" scope="v" src="Aftanazy, 第2卷, 第201页; 白俄罗斯国家历史档案馆（NIAB），全宗147，目录3，案卷18473" >}}庄园转归诺伊霍夫-莱家族（阿夫塔纳齐书中写作“Lej”）。{{< /tl >}}
 {{< tl y="1875年11月20日" scope="v" src="白俄罗斯国家历史档案馆（NIAB），全宗147，目录3，案卷18473" >}}地主伊万·奥西波维奇·诺伊霍夫-莱将庄园土地4俄亩赠予达马舍维奇村农民米哈伊尔·安东诺夫·基尔久克。{{< /tl >}}

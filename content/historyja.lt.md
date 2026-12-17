@@ -9,6 +9,7 @@ Chronologija sudaryta tik pagal kiekviename punkte nurodytus šaltinius. Daugiau
 
 <ul class="timeline">
 {{< tl y="XIX a. pirmoji pusė" scope="v" src="R. Aftanazy, *Dzieje rezydencji na dawnych kresach Rzeczypospolitej*, t. 2, p. 201" >}}Damaševičių dvaras priklauso Korčako herbo Korbutams. Tuo metu pastatomas medinis dvaro namas su portiku.{{< /tl >}}
+{{< tl y="1841" scope="v" src="[Naujosios Myšės metrikų knyga, 1841](/lt/dakumenty/myshch-1841/)" >}}Naujosios Myšės cerkvės metrikų knyga: per metus pakrikštyti septyni vaikai iš Damaševičių; tarp tėvų ir krikštatėvių — Lukaševičiai, Kislačiai, Kolendos.{{< /tl >}}
 {{< tl y="1846" scope="v" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/lt/dakumenty/parki-2008/), p. 53" >}}Pagal pirkimo aktą Damaševičiai atitenka I. Neuhofui-Lėjui.{{< /tl >}}
 {{< tl y="XIX a. antroji pusė" scope="v" src="Aftanazy, t. 2, p. 201; Baltarusijos nacionalinis istorijos archyvas (NIAB), f. 147, ap. 3, b. 18473" >}}Dvaras pereina Neuhofų-Lėjų giminei (pas Aftanazį — «Lej»).{{< /tl >}}
 {{< tl y="1875 m. lapkričio 20 d." scope="v" src="Baltarusijos nacionalinis istorijos archyvas (NIAB), f. 147, ap. 3, b. 18473" >}}Dvarininkas Ivanas Osipovičius Neuhofas-Lėjus padovanoja Damaševičių valstiečiui Michailui Antonovui Kirdziukui 4 dešimtines dvaro žemės.{{< /tl >}}

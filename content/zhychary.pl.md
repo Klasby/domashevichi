@@ -19,3 +19,35 @@ description: "Rody Domaszewicz i drzewa genealogiczne"
 - Maksym Zając (uznany za zmarłego w 1924 r.)
 
 [Źródło](/pl/dakumenty/dziennik-1938/)
+
+## Mieszkańcy w księdze metrykalnej Nowej Myszy z 1841 r.
+
+Według wpisów chrztu; w nawiasie numer wpisu.
+
+- **Daniil and Anna Dzoshkov (?)** — rodzice (№3)
+- **Ignatiy** — dziecko, ur. 1841 (№3)
+- **Ambrosiy and Pelageya Igidiovich (?)** — rodzice (№6)
+- **Ignatiy** — dziecko, ur. 1841 (№6)
+- **Semyon and Sofia Makeyko** — rodzice (№35)
+- **Tatiana** — dziecko, ur. 1841 (№35)
+- **Mikhail and Ulyana Lukashevich** — rodzice (№37)
+- **Feodor** — dziecko, ur. 1841 (№37)
+- **Stepan and Feodora Kisly** — rodzice (№38)
+- **Tatiana** — dziecko, ur. 1841 (№38)
+- **Frantsisk and Apollonia Dovol** — rodzice (№40)
+- **Sofia** — dziecko, ur. 1841 (№40)
+- **Mikhail and Magorfana (?) Getman** — rodzice (№50)
+- **Aleksandr** — dziecko, ur. 1841 (№50)
+- **Foma Kolenda** — chrzestny (№3, 6, 50)
+- **Feodora Leontyeva** — chrzestna (№3)
+- **Magdalena Kolendovna** — chrzestna (№6)
+- **Mikhail Lukashevich** — chrzestny (№35)
+- **Onufriy Lukashevich** — chrzestny (№37)
+- **Iosafata Sheonova (?)** — chrzestna (№35, 37)
+- **Nikolay Dzoyko** — chrzestny (№38)
+- **Teklya (?) Kislachova** — chrzestna (№38)
+- **Ignatiy Shchastny** — chrzestny (№40)
+- **Feodora Gorbachova** — chrzestna (№40)
+- **Anna Geychovna (?)** — chrzestna (№50)
+
+[Źródło](/pl/dakumenty/myshch-1841/)

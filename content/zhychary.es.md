@@ -19,3 +19,35 @@ description: "Familias de Damashevichy y árboles genealógicos"
 - Maksym Zając (declarado fallecido en 1924)
 
 [Fuente](/es/dakumenty/dziennik-1938/)
+
+## Vecinos en el registro de Novaya Mysh de 1841
+
+Según las partidas de bautismo; número de partida entre paréntesis.
+
+- **Daniil and Anna Dzoshkov (?)** — padres (№3)
+- **Ignatiy** — hijo/a, n. 1841 (№3)
+- **Ambrosiy and Pelageya Igidiovich (?)** — padres (№6)
+- **Ignatiy** — hijo/a, n. 1841 (№6)
+- **Semyon and Sofia Makeyko** — padres (№35)
+- **Tatiana** — hijo/a, n. 1841 (№35)
+- **Mikhail and Ulyana Lukashevich** — padres (№37)
+- **Feodor** — hijo/a, n. 1841 (№37)
+- **Stepan and Feodora Kisly** — padres (№38)
+- **Tatiana** — hijo/a, n. 1841 (№38)
+- **Frantsisk and Apollonia Dovol** — padres (№40)
+- **Sofia** — hijo/a, n. 1841 (№40)
+- **Mikhail and Magorfana (?) Getman** — padres (№50)
+- **Aleksandr** — hijo/a, n. 1841 (№50)
+- **Foma Kolenda** — padrino (№3, 6, 50)
+- **Feodora Leontyeva** — madrina (№3)
+- **Magdalena Kolendovna** — madrina (№6)
+- **Mikhail Lukashevich** — padrino (№35)
+- **Onufriy Lukashevich** — padrino (№37)
+- **Iosafata Sheonova (?)** — madrina (№35, 37)
+- **Nikolay Dzoyko** — padrino (№38)
+- **Teklya (?) Kislachova** — madrina (№38)
+- **Ignatiy Shchastny** — padrino (№40)
+- **Feodora Gorbachova** — madrina (№40)
+- **Anna Geychovna (?)** — madrina (№50)
+
+[Fuente](/es/dakumenty/myshch-1841/)

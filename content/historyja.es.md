@@ -9,6 +9,7 @@ La cronología se basa solo en las fuentes indicadas en cada entrada. Más detal
 
 <ul class="timeline">
 {{< tl y="Primera mitad del siglo XIX" scope="v" src="R. Aftanazy, *Dzieje rezydencji na dawnych kresach Rzeczypospolitej*, t. 2, p. 201" >}}La finca de Damashevichy pertenece a la familia Korbut (escudo Korczak). En esta época se construye la casa señorial de madera con pórtico.{{< /tl >}}
+{{< tl y="1841" scope="v" src="[Registro parroquial de Novaya Mysh, 1841](/es/dakumenty/myshch-1841/)" >}}Registro parroquial de Novaya Mysh: durante el año fueron bautizados siete niños de Damashevichy; entre padres y padrinos figuran los Lukashévich, Kislach y Kolenda.{{< /tl >}}
 {{< tl y="1846" scope="v" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/es/dakumenty/parki-2008/), p. 53" >}}Por escritura de compraventa Damashevichy pasa a I. Neuhof-Ley.{{< /tl >}}
 {{< tl y="Segunda mitad del siglo XIX" scope="v" src="Aftanazy, t. 2, p. 201; Archivo Histórico Nacional de Bielorrusia (NIAB), f. 147, inv. 3, exp. 18473" >}}La finca pasa a la familia Neuhof-Ley («Lej» en Aftanazy).{{< /tl >}}
 {{< tl y="20 de noviembre de 1875" scope="v" src="Archivo Histórico Nacional de Bielorrusia (NIAB), f. 147, inv. 3, exp. 18473" >}}El terrateniente Iván Ósipovich Neuhof-Ley dona 4 desiatinas de tierra de la finca a Mijaíl Antónov Kirdziuk, campesino de Damashevichy.{{< /tl >}}

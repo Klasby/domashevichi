@@ -9,6 +9,7 @@ Cette chronologie ne repose que sur les sources indiquées pour chaque entrée. 
 
 <ul class="timeline">
 {{< tl y="Première moitié du XIXe siècle" scope="v" src="R. Aftanazy, *Dzieje rezydencji na dawnych kresach Rzeczypospolitej*, t. 2, p. 201" >}}Le domaine de Damachevitchy appartient à la famille Korbut (armoiries Korczak). Un manoir en bois à portique est construit à cette époque.{{< /tl >}}
+{{< tl y="1841" scope="v" src="[Registre paroissial de Novaïa Mych, 1841](/fr/dakumenty/myshch-1841/)" >}}Registre paroissial de Novaïa Mych : sept enfants de Damachevitchy baptisés dans l'année ; parmi parents et parrains, les familles Loukachevitch, Kislatch et Kolenda.{{< /tl >}}
 {{< tl y="1846" scope="v" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/fr/dakumenty/parki-2008/), p. 53" >}}Par acte d'achat, Damachevitchy passe à I. Neuhof-Ley.{{< /tl >}}
 {{< tl y="Seconde moitié du XIXe siècle" scope="v" src="Aftanazy, t. 2, p. 201 ; Archives historiques nationales du Bélarus (NIAB), f. 147, inv. 3, dossier 18473" >}}Le domaine passe à la famille Neuhof-Ley (« Lej » chez Aftanazy).{{< /tl >}}
 {{< tl y="20 novembre 1875" scope="v" src="Archives historiques nationales du Bélarus (NIAB), f. 147, inv. 3, dossier 18473" >}}Le propriétaire foncier Ivan Ossipovitch Neuhof-Ley donne 4 déciatines de terre du domaine à Mikhaïl Antonov Kirdziouk, paysan de Damachevitchy.{{< /tl >}}

@@ -9,6 +9,7 @@ Die Chronik stützt sich nur auf die bei jedem Eintrag genannten Quellen. Einzel
 
 <ul class="timeline">
 {{< tl y="Erste Hälfte des 19. Jh." scope="v" src="R. Aftanazy, *Dzieje rezydencji na dawnych kresach Rzeczypospolitej*, Bd. 2, S. 201" >}}Das Gut Damaschewitschi gehört der Familie Korbut (Wappen Korczak). In dieser Zeit entsteht das hölzerne Gutshaus mit Portikus.{{< /tl >}}
+{{< tl y="1841" scope="v" src="[Kirchenbuch Nowaja Mysch, 1841](/de/dakumenty/myshch-1841/)" >}}Kirchenbuch Nowaja Mysch: im Laufe des Jahres wurden sieben Kinder aus Damaschewitschi getauft; unter Eltern und Paten die Familien Lukaschewitsch, Kislatsch und Kolenda.{{< /tl >}}
 {{< tl y="1846" scope="v" src="[«Starinnye parki Baranovichskogo rayona» (2008)](/de/dakumenty/parki-2008/), S. 53" >}}Durch Kaufvertrag geht Damaschewitschi an I. Neuhof-Ley über.{{< /tl >}}
 {{< tl y="Zweite Hälfte des 19. Jh." scope="v" src="Aftanazy, Bd. 2, S. 201; Nationales Historisches Archiv Belarus (NIAB), F. 147, Verz. 3, Akte 18473" >}}Das Gut geht an die Familie Neuhof-Ley über (bei Aftanazy «Lej»).{{< /tl >}}
 {{< tl y="20. November 1875" scope="v" src="Nationales Historisches Archiv Belarus (NIAB), F. 147, Verz. 3, Akte 18473" >}}Der Gutsbesitzer Iwan Ossipowitsch Neuhof-Ley schenkt dem Bauern Michail Antonow Kirdsjuk aus Damaschewitschi 4 Desjatinen Land des Gutes.{{< /tl >}}

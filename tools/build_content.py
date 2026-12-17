@@ -19,7 +19,7 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     w(f'{C}/_index.{l}.md', fm(title=D['site'])+'\n'+loc(l,D['home']))
     import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra as X
     KEYS=[1800,1850,1875,1877,1895,1915,1924]
-    items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]+[(k,y,t,__import__('tr_parks').src(l)) for k,y,t in __import__('tr_parks').T[l]['e']]+[(1881,'1881',__import__('tr_sgkp').TL[l],__import__('tr_sgkp').src(l))]+[(1916.5,__import__('tr_baran').tl(l)[0],__import__('tr_baran').tl(l)[1],__import__('tr_baran').src(l))]
+    items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]+[(k,y,t,__import__('tr_parks').src(l)) for k,y,t in __import__('tr_parks').T[l]['e']]+[(1881,'1881',__import__('tr_sgkp').TL[l],__import__('tr_sgkp').src(l))]+[(1841,'1841',__import__('tr_mysh1841').tl(l),__import__('tr_mysh1841').src(l))]+[(1916.5,__import__('tr_baran').tl(l)[0],__import__('tr_baran').tl(l)[1],__import__('tr_baran').src(l))]
     items.sort(key=lambda x:x[0])
     AREA={1916.5}
     tl='\n'.join(f'{{{{< tl y={json.dumps(y,ensure_ascii=False)} scope="{"a" if k in AREA else "v"}" src={json.dumps(loc(l,s),ensure_ascii=False)} >}}}}{loc(l,t)}{{{{< /tl >}}}}' for k,y,t,s in items)
@@ -49,6 +49,8 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
             w(f'{C}/dakumenty/baranowitschi-1925.{l}.md', fm(title=t,description=dsc,weight=11)+'\n'+loc(l,body))
             import tr_sgkp; t,dsc,body=tr_sgkp.card(l)
             w(f'{C}/dakumenty/sgkp-1881.{l}.md', fm(title=t,description=dsc,weight=10)+'\n'+loc(l,body))
+            import tr_mysh1841; t,dsc,body=tr_mysh1841.card(l)
+            w(f'{C}/dakumenty/myshch-1841.{l}.md', fm(title=t,description=dsc,weight=7)+'\n'+loc(l,body))
             import tr_parks; t,dsc,body=tr_parks.card(l)
             w(f'{C}/dakumenty/parki-2008.{l}.md', fm(title=t,description=dsc,weight=9)+'\n'+loc(l,body))
         if sec=='dakumenty':
@@ -77,7 +79,7 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     for k in ['search','parents','spouses','children','siblings','grand','root','surnames','people','none','check']: D['i18n']['tree_'+k]=tr[k]
     t,d,body=D['zhychary']
     rest=body.split('\n\n',1)[1] if '\n\n' in body else ''
-    w(f'{C}/zhychary.{l}.md', fm(title=t,description=d)+'\n'+born_md(l)+loc(l,rest))
+    w(f'{C}/zhychary.{l}.md', fm(title=t,description=d)+'\n'+born_md(l)+loc(l,rest+__import__('tr_mysh1841').resid(l)))
     t,d,body=D['pra-praekt']; w(f'{C}/pra-praekt.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body))
     w(f'{ROOT}/i18n/{l}.toml', ''.join(f'{k} = {json.dumps(v,ensure_ascii=False)}\n' for k,v in {**D['i18n'],**__import__('tr_tlf').keys(l)}.items()))
     print(l,'ok')
