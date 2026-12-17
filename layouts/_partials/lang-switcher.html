@@ -1,7 +1,7 @@
 {{- /* Калі ёсць пераклад гэтай старонкі — вядзём на яго, інакш на галоўную той мовы */ -}}
 {{ $page := . }}
 <details class="lang-switcher">
-  <summary title="{{ i18n "language" }}">🌐 {{ site.Language.Label }}</summary>
+  <summary title="{{ i18n "language" }}: {{ site.Language.Label }}" aria-label="{{ i18n "language" }}"><span aria-hidden="true">🌐</span> {{ upper site.Language.Lang }}</summary>
   <ul>
   {{ range hugo.Sites }}{{ with .Language }}
     {{ $lang := .Lang }}

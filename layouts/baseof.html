@@ -19,4 +19,12 @@
 <p>{{ site.Title }} — {{ i18n "site_desc" }}. {{ i18n "project_by" }} {{ site.Params.author }}.</p>
 <p>{{ i18n "footer_rule" }} <a href="{{ "/pra-praekt/" | relLangURL }}">{{ i18n "footer_write" }}</a></p>
 </div></footer>
+<script>
+(function(){
+  var h=document.querySelector('.site-header');
+  function set(){document.documentElement.style.setProperty('--hdr',(h?h.offsetHeight:0)+'px')}
+  set(); addEventListener('resize',set);
+  document.addEventListener('click',function(e){document.querySelectorAll('details.lang-switcher[open]').forEach(function(d){if(!d.contains(e.target)) d.removeAttribute('open')})});
+})();
+</script>
 </body></html>
