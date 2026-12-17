@@ -79,7 +79,7 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     for k in ['search','parents','spouses','children','siblings','grand','root','surnames','people','none','check']: D['i18n']['tree_'+k]=tr[k]
     t,d,body=D['zhychary']
     rest=body.split('\n\n',1)[1] if '\n\n' in body else ''
-    w(f'{C}/zhychary.{l}.md', fm(title=t,description=d)+'\n'+born_md(l)+loc(l,rest+__import__('tr_mysh1841').resid(l)))
+    w(f'{C}/zhychary.{l}.md', fm(title=t,description=d)+'\n'+born_md(l)+loc(l,__import__('tr_mysh1841').resid(l).lstrip('\n')+'\n'+rest.lstrip('\n')))
     t,d,body=D['pra-praekt']; w(f'{C}/pra-praekt.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body))
     w(f'{ROOT}/i18n/{l}.toml', ''.join(f'{k} = {json.dumps(v,ensure_ascii=False)}\n' for k,v in {**D['i18n'],**__import__('tr_tlf').keys(l)}.items()))
     print(l,'ok')

@@ -9,17 +9,6 @@ description: "Damaševičių giminės ir genealoginiai medžiai"
 
 {{< born >}}
 
-## Pirmasis dokumentuotas gyventojas
-
-**Michailas Antonovas Kirdziukas**, Damaševičių kaimo valstietis. 1875 m. gavo dovanų iš dvarininko Ivano Neuhofo-Lėjaus 4 dešimtines žemės — [NIAB byla 147-3-18473](/lt/dakumenty/niab-147-3-18473/).
-
-## Gyventojai 1938 m. lenkų skelbimuose
-
-- Dawid Kisłacz (pripažintas mirusiu 1935 m.)
-- Maksym Zając (pripažintas mirusiu 1924 m.)
-
-[Šaltinis](/lt/dakumenty/dziennik-1938/)
-
 ## Gyventojai Naujosios Myšės 1841 m. metrikų knygoje
 
 Pagal krikšto įrašus; skliaustuose įrašo numeris.
@@ -60,3 +49,14 @@ Pagal krikšto įrašus; skliaustuose įrašo numeris.
 - **Maryanna Koronchukovna** — mirė 1841 (№33)
 
 [Šaltinis](/lt/dakumenty/myshch-1841/)
+
+## Žemės dovanojimas 1875 m.
+
+**Michailas Antonovas Kirdziukas**, Damaševičių kaimo valstietis. 1875 m. gavo dovanų iš dvarininko Ivano Neuhofo-Lėjaus 4 dešimtines žemės — [NIAB byla 147-3-18473](/lt/dakumenty/niab-147-3-18473/).
+
+## Gyventojai 1938 m. lenkų skelbimuose
+
+- Dawid Kisłacz (pripažintas mirusiu 1935 m.)
+- Maksym Zając (pripažintas mirusiu 1924 m.)
+
+[Šaltinis](/lt/dakumenty/dziennik-1938/)

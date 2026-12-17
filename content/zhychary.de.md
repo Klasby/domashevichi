@@ -9,17 +9,6 @@ description: "Familien aus Damaschewitschi und Stammbäume"
 
 {{< born >}}
 
-## Der erste dokumentierte Bewohner
-
-**Michail Antonow Kirdsjuk**, Bauer aus Damaschewitschi. 1875 erhielt er vom Gutsbesitzer Iwan Neuhof-Ley 4 Desjatinen Land geschenkt — [NIAB-Akte 147-3-18473](/de/dakumenty/niab-147-3-18473/).
-
-## Bewohner in polnischen Bekanntmachungen von 1938
-
-- Dawid Kisłacz (1935 für tot erklärt)
-- Maksym Zając (1924 für tot erklärt)
-
-[Quelle](/de/dakumenty/dziennik-1938/)
-
 ## Einwohner im Kirchenbuch Nowaja Mysch 1841
 
 Nach den Taufeinträgen; Eintragsnummer in Klammern.
@@ -60,3 +49,14 @@ Nach den Taufeinträgen; Eintragsnummer in Klammern.
 - **Maryanna Koronchukovna** — gest. 1841 (№33)
 
 [Quelle](/de/dakumenty/myshch-1841/)
+
+## Landschenkung 1875
+
+**Michail Antonow Kirdsjuk**, Bauer aus Damaschewitschi. 1875 erhielt er vom Gutsbesitzer Iwan Neuhof-Ley 4 Desjatinen Land geschenkt — [NIAB-Akte 147-3-18473](/de/dakumenty/niab-147-3-18473/).
+
+## Bewohner in polnischen Bekanntmachungen von 1938
+
+- Dawid Kisłacz (1935 für tot erklärt)
+- Maksym Zając (1924 für tot erklärt)
+
+[Quelle](/de/dakumenty/dziennik-1938/)

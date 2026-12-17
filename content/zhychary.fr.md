@@ -9,17 +9,6 @@ description: "Familles de Damachevitchy et arbres généalogiques"
 
 {{< born >}}
 
-## Le premier habitant documenté
-
-**Mikhaïl Antonov Kirdziouk**, paysan de Damachevitchy. En 1875, il reçut en don du propriétaire Ivan Neuhof-Ley 4 déciatines de terre — [dossier NIAB 147-3-18473](/fr/dakumenty/niab-147-3-18473/).
-
-## Habitants cités dans les avis polonais de 1938
-
-- Dawid Kisłacz (déclaré décédé en 1935)
-- Maksym Zając (déclaré décédé en 1924)
-
-[Source](/fr/dakumenty/dziennik-1938/)
-
 ## Habitants dans le registre de Novaïa Mych de 1841
 
 D'après les actes de baptême ; numéro d'acte entre parenthèses.
@@ -60,3 +49,14 @@ D'après les actes de baptême ; numéro d'acte entre parenthèses.
 - **Maryanna Koronchukovna** — † 1841 (№33)
 
 [Source](/fr/dakumenty/myshch-1841/)
+
+## Un don de terre en 1875
+
+**Mikhaïl Antonov Kirdziouk**, paysan de Damachevitchy. En 1875, il reçut en don du propriétaire Ivan Neuhof-Ley 4 déciatines de terre — [dossier NIAB 147-3-18473](/fr/dakumenty/niab-147-3-18473/).
+
+## Habitants cités dans les avis polonais de 1938
+
+- Dawid Kisłacz (déclaré décédé en 1935)
+- Maksym Zając (déclaré décédé en 1924)
+
+[Source](/fr/dakumenty/dziennik-1938/)

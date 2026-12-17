@@ -9,17 +9,6 @@ description: "Families of Damashevichy and family trees"
 
 {{< born >}}
 
-## The first documented resident
-
-**Mikhail Antonov Kirdziuk**, a peasant of Damashevichy. In 1875 he received 4 desyatinas of land as a gift from the landowner Ivan Neuhof-Ley — [NIAB file 147-3-18473](/en/dakumenty/niab-147-3-18473/).
-
-## Residents in Polish notices of 1938
-
-- Dawid Kisłacz (declared dead in 1935)
-- Maksym Zając (declared dead in 1924)
-
-[Source](/en/dakumenty/dziennik-1938/)
-
 ## Residents in the Novaya Mysh register of 1841
 
 From the baptism, marriage and death entries; entry number in brackets.
@@ -60,3 +49,14 @@ From the baptism, marriage and death entries; entry number in brackets.
 - **Maryanna Koronchukovna** — d. 1841 (№33)
 
 [Source](/en/dakumenty/myshch-1841/)
+
+## A gift of land in 1875
+
+**Mikhail Antonov Kirdziuk**, a peasant of Damashevichy. In 1875 he received 4 desyatinas of land as a gift from the landowner Ivan Neuhof-Ley — [NIAB file 147-3-18473](/en/dakumenty/niab-147-3-18473/).
+
+## Residents in Polish notices of 1938
+
+- Dawid Kisłacz (declared dead in 1935)
+- Maksym Zając (declared dead in 1924)
+
+[Source](/en/dakumenty/dziennik-1938/)

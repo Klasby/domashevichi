@@ -9,17 +9,6 @@ description: "Familias de Damashevichy y árboles genealógicos"
 
 {{< born >}}
 
-## El primer habitante documentado
-
-**Mijaíl Antónov Kirdziuk**, campesino de Damashevichy. En 1875 recibió en donación del terrateniente Iván Neuhof-Ley 4 desiatinas de tierra — [expediente NIAB 147-3-18473](/es/dakumenty/niab-147-3-18473/).
-
-## Habitantes en los avisos polacos de 1938
-
-- Dawid Kisłacz (declarado fallecido en 1935)
-- Maksym Zając (declarado fallecido en 1924)
-
-[Fuente](/es/dakumenty/dziennik-1938/)
-
 ## Vecinos en el registro de Novaya Mysh de 1841
 
 Según las partidas de bautismo; número de partida entre paréntesis.
@@ -60,3 +49,14 @@ Según las partidas de bautismo; número de partida entre paréntesis.
 - **Maryanna Koronchukovna** — m. 1841 (№33)
 
 [Fuente](/es/dakumenty/myshch-1841/)
+
+## Una donación de tierra en 1875
+
+**Mijaíl Antónov Kirdziuk**, campesino de Damashevichy. En 1875 recibió en donación del terrateniente Iván Neuhof-Ley 4 desiatinas de tierra — [expediente NIAB 147-3-18473](/es/dakumenty/niab-147-3-18473/).
+
+## Habitantes en los avisos polacos de 1938
+
+- Dawid Kisłacz (declarado fallecido en 1935)
+- Maksym Zając (declarado fallecido en 1924)
+
+[Fuente](/es/dakumenty/dziennik-1938/)

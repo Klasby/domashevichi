@@ -9,17 +9,6 @@ description: "Rody Domaszewicz i drzewa genealogiczne"
 
 {{< born >}}
 
-## Pierwszy udokumentowany mieszkaniec
-
-**Michaił Antonow Kirdziuk**, chłop ze wsi Domaszewicze. W 1875 r. otrzymał w darze od ziemianina Iwana Neuhof-Leya 4 dziesięciny ziemi — [akta NHAB 147-3-18473](/pl/dakumenty/niab-147-3-18473/).
-
-## Mieszkańcy w polskich obwieszczeniach z 1938 r.
-
-- Dawid Kisłacz (uznany za zmarłego w 1935 r.)
-- Maksym Zając (uznany za zmarłego w 1924 r.)
-
-[Źródło](/pl/dakumenty/dziennik-1938/)
-
 ## Mieszkańcy w księdze metrykalnej Nowej Myszy z 1841 r.
 
 Według wpisów chrztu; w nawiasie numer wpisu.
@@ -60,3 +49,14 @@ Według wpisów chrztu; w nawiasie numer wpisu.
 - **Maryanna Koronchukovna** — zm. 1841 (№33)
 
 [Źródło](/pl/dakumenty/myshch-1841/)
+
+## Darowizna ziemi w 1875 r.
+
+**Michaił Antonow Kirdziuk**, chłop ze wsi Domaszewicze. W 1875 r. otrzymał w darze od ziemianina Iwana Neuhof-Leya 4 dziesięciny ziemi — [akta NHAB 147-3-18473](/pl/dakumenty/niab-147-3-18473/).
+
+## Mieszkańcy w polskich obwieszczeniach z 1938 r.
+
+- Dawid Kisłacz (uznany za zmarłego w 1935 r.)
+- Maksym Zając (uznany za zmarłego w 1924 r.)
+
+[Źródło](/pl/dakumenty/dziennik-1938/)
