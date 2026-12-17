@@ -36,7 +36,10 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
             if slug=='fon-molery': return body.replace('{{< src',E['mol']+'\n\n{{< src',1)
             return body
         for i,slug in enumerate(items,1):
-            t,d,body=D[slug]; w(f'{C}/{sec}/{slug}.{l}.md', fm(title=t,description=d,weight=i)+'\n'+loc(l,extra(slug,body)))
+            t,d,body=D[slug]
+            if slug=='karta-1913':
+                import tr_karta; t,d,body=tr_karta.page(l)
+            w(f'{C}/{sec}/{slug}.{l}.md', fm(title=t,description=d,weight=i)+'\n'+loc(l,extra(slug,body)))
         if sec=='dakumenty':
             t,dsc,tag,intro,h1,h2,h3,note=E['spis']
             body=f'<span class="tag">{tag}</span> {X2.SPIS}.\n\n{intro}\n\n| {h1} | {h2} | {h3} |\n|---|---|---|\n'+''.join(f'| {a} | {b} | {c} |\n' for a,b,c in X2.ROWS)+f'\n*{note}*\n'

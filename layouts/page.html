@@ -1,1 +1,1 @@
-{{ define "main" }}<article><h1>{{ .Title }}</h1>{{ with .Params.subtitle }}<p class="lead">{{ . }}</p>{{ end }}{{ .Content }}</article>{{ end }}
+{{ define "main" }}<article>{{ if and (eq .Section "dakumenty") .Description }}<h1>{{ .Description }}</h1><p class="lead">{{ .Title }}</p>{{ else }}<h1>{{ .Title }}</h1>{{ with .Params.subtitle }}<p class="lead">{{ . }}</p>{{ end }}{{ end }}{{ .Content }}</article>{{ end }}
