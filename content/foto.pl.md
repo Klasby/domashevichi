@@ -11,7 +11,6 @@ description: "Zdjęcia Domaszewicz i okolic"
 {{< fig src="/img/1915-18-hanak.jpg" cap="Domaszewicze, dwór Leyów, 1915–1918" >}}
 {{< fig src="/img/1916-vioska.jpg" cap="Wieś Domaszewicze (dziś rejon baranowicki), 1916–1917" >}}
 {{< fig src="/img/1916-marketenderei.jpg" cap="Marketenderei w Domaszewiczach — wojskowy namiot handlowy" >}}
-{{< fig src="/img/1916-palianichycy.jpg" cap="Wieś Palaniczyce, 1916" >}}
 </div>
 
 ## Album niemieckiego oficera (Bundesarchiv, MSG 2/7780)

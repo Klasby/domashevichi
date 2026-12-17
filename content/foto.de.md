@@ -11,7 +11,6 @@ description: "Aufnahmen aus Damaschewitschi und Umgebung"
 {{< fig src="/img/1915-18-hanak.jpg" cap="Damaschewitschi, Gutshaus der Ley, 1915–1918" >}}
 {{< fig src="/img/1916-vioska.jpg" cap="Das Dorf Damaschewitschi (heute Rajon Baranawitschy), 1916–1917" >}}
 {{< fig src="/img/1916-marketenderei.jpg" cap="Marketenderei in Damaschewitschi — ein Verkaufszelt der Armee" >}}
-{{< fig src="/img/1916-palianichycy.jpg" cap="Das Dorf Palianitschyzy, 1916" >}}
 </div>
 
 ## Album eines deutschen Offiziers (Bundesarchiv, MSG 2/7780)

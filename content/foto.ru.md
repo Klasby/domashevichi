@@ -11,7 +11,6 @@ description: "Снимки Домашевичей и окрестностей"
 {{< fig src="/img/1915-18-hanak.jpg" cap="Домашевичи, усадьба Леев. 1915–1918 гг." >}}
 {{< fig src="/img/1916-vioska.jpg" cap="Деревня Домашевичи нынешнего Барановичского района. 1916–1917 гг." >}}
 {{< fig src="/img/1916-marketenderei.jpg" cap="Marketenderei в Домашевичах — военная торговая палатка" >}}
-{{< fig src="/img/1916-palianichycy.jpg" cap="Деревня Паляничицы. 1916 г." >}}
 </div>
 
 ## Альбом немецкого офицера (Bundesarchiv, MSG 2/7780)

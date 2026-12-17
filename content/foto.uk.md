@@ -11,7 +11,6 @@ description: "Світлини Дамашевичів та околиць"
 {{< fig src="/img/1915-18-hanak.jpg" cap="Дамашевичі, садиба Леїв. 1915–1918 рр." >}}
 {{< fig src="/img/1916-vioska.jpg" cap="Село Дамашевичі теперішнього Барановицького району. 1916–1917 рр." >}}
 {{< fig src="/img/1916-marketenderei.jpg" cap="Marketenderei у Дамашевичах — військовий торговий намет" >}}
-{{< fig src="/img/1916-palianichycy.jpg" cap="Село Паляничиці. 1916 р." >}}
 </div>
 
 ## Альбом німецького офіцера (Bundesarchiv, MSG 2/7780)

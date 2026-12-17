@@ -56,7 +56,8 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     t,d,h,caps=D['foto']
     import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra2 as X2
     caps=[X2.X[l]['cap']]+list(caps)
-    imgs=['aftanazy-1915','1916-sjadziba','1915-18-hanak','1916-vioska','1916-marketenderei','1916-palianichycy']
+    imgs=['aftanazy-1915','1916-sjadziba','1915-18-hanak','1916-vioska','1916-marketenderei']
+    caps=caps[:5]
     g='\n'.join(f'{{{{< fig src="/img/{im}.jpg" cap={json.dumps(c,ensure_ascii=False)} >}}}}' for im,c in zip(imgs,caps))
     import tr_album
     w(f'{C}/foto.{l}.md', fm(title=t,description=d)+f'\n## {h}\n\n<div class="gallery">\n{g}\n</div>\n\n'+tr_album.block(l))

@@ -11,7 +11,6 @@ description: "Damaševičių ir apylinkių nuotraukos"
 {{< fig src="/img/1915-18-hanak.jpg" cap="Damaševičiai, Lėjų dvaras, 1915–1918 m." >}}
 {{< fig src="/img/1916-vioska.jpg" cap="Damaševičių kaimas (dabar Baranovičių rajonas), 1916–1917 m." >}}
 {{< fig src="/img/1916-marketenderei.jpg" cap="Marketenderei Damaševičiuose — kariuomenės prekybos palapinė" >}}
-{{< fig src="/img/1916-palianichycy.jpg" cap="Palianičycų kaimas, 1916 m." >}}
 </div>
 
 ## Vokiečių karininko albumas (Bundesarchiv, MSG 2/7780)
