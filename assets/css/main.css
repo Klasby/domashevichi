@@ -78,7 +78,7 @@ blockquote{margin:1.2rem 0;padding:.4rem 1.1rem;border-inline-start:3px solid va
 :lang(zh-Hans){--serif:"Songti SC","SimSun","Noto Serif SC",serif;--sans:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
 :lang(ar){--serif:"Noto Naskh Arabic","Geeza Pro","Segoe UI",Tahoma,serif;--sans:"Segoe UI","Geeza Pro","Noto Sans Arabic",Tahoma,sans-serif}
 html:lang(ar) body{line-height:1.95}
-.timeline li:before{inset-inline-start:-7px;left:auto}
+.timeline li:before{inset-inline-start:-7px}
 .timeline li{padding-inline:1.4rem 0}
 /* дрэва */
 .tree{margin:1.5rem 0;font-family:var(--sans)}
