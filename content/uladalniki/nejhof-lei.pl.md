@@ -13,4 +13,8 @@ Aftanazy pisze, że w drugiej połowie XIX w. majątek przeszedł, zapewne po k�
 
 Szczegóły — [akta NHAB 147-3-18473](/pl/dakumenty/niab-147-3-18473/).
 
+Aftanazy przypuszcza, że z tej rodziny pochodził adiutant królewski **Karol Lee** (1741–1782), który nie pozostawił w Polsce potomka.
+
+W spisie szlachty wylegitymowanej ród **Nejhof-Lej [Neuhof-Ley]** figuruje w I części księgi genealogicznej guberni **grodzieńskiej** (nr 182).
+
 {{< src >}}NHAB (Narodowe Archiwum Historyczne Białorusi), f. 147, op. 3, sygn. 18473; R. Aftanazy, *Dzieje rezydencji…*, t. 2, s. 201.{{< /src >}}

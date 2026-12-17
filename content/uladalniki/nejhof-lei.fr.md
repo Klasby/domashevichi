@@ -13,4 +13,8 @@ Aftanazy écrit que dans la seconde moitié du XIXe siècle le domaine passa, sa
 
 Détails : [dossier NIAB 147-3-18473](/fr/dakumenty/niab-147-3-18473/).
 
+Aftanazy suppose que l'aide de camp royal **Karol Lee** (1741–1782), sans descendance en Pologne, était issu de cette famille.
+
+Dans la liste de la noblesse légitimée, la famille **Nejhof-Lej [Neuhof-Ley]** est inscrite dans la 1re partie du livre généalogique du gouvernement de **Grodno** (n° 182).
+
 {{< src >}}Archives historiques nationales du Bélarus (NIAB), f. 147, inv. 3, dossier 18473 ; R. Aftanazy, *Dzieje rezydencji…*, t. 2, p. 201.{{< /src >}}

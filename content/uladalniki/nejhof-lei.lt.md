@@ -13,4 +13,8 @@ Aftanazis rašo, kad XIX a. antrojoje pusėje dvaras, tikriausiai per moterišk�
 
 Plačiau — [NIAB byla 147-3-18473](/lt/dakumenty/niab-147-3-18473/).
 
+Aftanazis spėja, kad iš šios giminės buvo karaliaus adjutantas **Karolis Lee** (Karol Lee, 1741–1782), nepalikęs Lenkijoje palikuonių.
+
+Legitimuotos bajorijos sąraše giminė **Nejhof-Lej [Neuhof-Ley]** įrašyta į **Gardino** gubernijos genealoginės knygos I dalį (Nr. 182).
+
 {{< src >}}Baltarusijos nacionalinis istorijos archyvas (NIAB), f. 147, ap. 3, b. 18473; R. Aftanazy, *Dzieje rezydencji…*, t. 2, p. 201.{{< /src >}}

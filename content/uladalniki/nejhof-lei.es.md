@@ -13,4 +13,8 @@ Aftanazy escribe que en la segunda mitad del siglo XIX la finca pasó, probablem
 
 Detalles: [expediente NIAB 147-3-18473](/es/dakumenty/niab-147-3-18473/).
 
+Aftanazy supone que de esta familia pudo proceder el ayudante real **Karol Lee** (1741–1782), que no dejó descendencia en Polonia.
+
+En la lista de nobleza legitimada la familia **Nejhof-Lej [Neuhof-Ley]** figura en la parte 1 del libro genealógico de la gobernación de **Grodno** (n.º 182).
+
 {{< src >}}Archivo Histórico Nacional de Bielorrusia (NIAB), f. 147, inv. 3, exp. 18473; R. Aftanazy, *Dzieje rezydencji…*, t. 2, p. 201.{{< /src >}}

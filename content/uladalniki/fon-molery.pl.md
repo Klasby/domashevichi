@@ -8,4 +8,6 @@ weight: 3
 
 W lutym 1914 r. figuruje jeszcze jako właściciel majątku w wypisie starszego notariusza Mińskiego Sądu Okręgowego.
 
+W spisie szlachty wylegitymowanej figuruje ród **Mollerius**, wpisany do II części księgi genealogicznej guberni mińskiej w **1895** r. — w tym samym roku, w którym A. A. von Moller kupił Domaszewicze. Czy to ten sam ród, na razie nie wiadomo: nazwisko podano w spisie inaczej.
+
 {{< src >}}Wypis starszego notariusza Mińskiego Sądu Okręgowego, luty 1914, sprawa nr 2081.{{< /src >}}

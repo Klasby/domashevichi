@@ -25,8 +25,20 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     w(f'{C}/historyja.{l}.md', fm(title=D['hist'][0],description=D['hist'][1])+'\n'+loc(l,D['hist'][2])+'\n\n<ul class="timeline">\n'+tl+'\n</ul>\n')
     for sec,key,items in [('uladalniki','own',['korbuty','nejhof-lei','fon-molery']),('dakumenty','docs',['niab-147-3-18473','notaryus-1914','dziennik-1938','aftanazy','bundesarchiv','karta-1913'])]:
         t,body=D[key]; w(f'{C}/{sec}/_index.{l}.md', fm(title=t)+'\n'+loc(l,body))
+        import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra2 as X2
+        E=X2.X[l]; fig=f'{{{{< fig src="{X2.IMG}" cap={json.dumps(E["cap"],ensure_ascii=False)} >}}}}'
+        def extra(slug,body):
+            if slug=='aftanazy': return body.replace('\n\n',f'\n\n{fig}\n\n',1)+'\n'+E['aft']
+            if slug=='korbuty': return body.replace('{{< src','\n'+fig+'\n\n'+E['korb']+'\n\n{{< src',1)
+            if slug=='nejhof-lei': return body.replace('{{< src',E['lej']+'\n\n{{< src',1)
+            if slug=='fon-molery': return body.replace('{{< src',E['mol']+'\n\n{{< src',1)
+            return body
         for i,slug in enumerate(items,1):
-            t,d,body=D[slug]; w(f'{C}/{sec}/{slug}.{l}.md', fm(title=t,description=d,weight=i)+'\n'+loc(l,body))
+            t,d,body=D[slug]; w(f'{C}/{sec}/{slug}.{l}.md', fm(title=t,description=d,weight=i)+'\n'+loc(l,extra(slug,body)))
+        if sec=='dakumenty':
+            t,dsc,tag,intro,h1,h2,h3,note=E['spis']
+            body=f'<span class="tag">{tag}</span> {X2.SPIS}.\n\n{intro}\n\n| {h1} | {h2} | {h3} |\n|---|---|---|\n'+''.join(f'| {a} | {b} | {c} |\n' for a,b,c in X2.ROWS)+f'\n*{note}*\n'
+            w(f'{C}/dakumenty/spis-szlachty-1992.{l}.md', fm(title=t,description=dsc,weight=8)+'\n'+body)
         if sec=='dakumenty':
             import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra as X
             src=open(os.path.join(ROOT,'tools/tree/translit.py')).read().split("src=json.load")[0]
@@ -40,7 +52,9 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
             body=f'<span class="tag">{tag}</span> {X.BOOK}.\n\n{intro}\n\n- {b1}\n- {b2}\n\n## {h1}\n\n'+''.join(f'- {nm(e)}\n' for e in X.SOLDIERS)+f'\n## {h2}\n\n'+''.join(f'- {nm(e)}\n' for e in X.PARTISANS)+f'\n*{note}*\n'
             w(f'{C}/dakumenty/pamiac-2000.{l}.md', fm(title=t,description=dsc,weight=7)+'\n'+loc(l,body))
     t,d,h,caps=D['foto']
-    imgs=['1916-sjadziba','1915-18-hanak','1916-vioska','1916-marketenderei','1916-palianichycy']
+    import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra2 as X2
+    caps=[X2.X[l]['cap']]+list(caps)
+    imgs=['aftanazy-1915','1916-sjadziba','1915-18-hanak','1916-vioska','1916-marketenderei','1916-palianichycy']
     g='\n'.join(f'{{{{< fig src="/img/{im}.jpg" cap={json.dumps(c,ensure_ascii=False)} >}}}}' for im,c in zip(imgs,caps))
     w(f'{C}/foto.{l}.md', fm(title=t,description=d)+f'\n## {h}\n\n<div class="gallery">\n{g}\n</div>\n')
     import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); from tree_i18n import TR,BORN,BORN_IDS

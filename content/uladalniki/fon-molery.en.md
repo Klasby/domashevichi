@@ -8,4 +8,6 @@ weight: 3
 
 In February 1914 he is still listed as the owner in an extract from the senior notary of the Minsk District Court.
 
+The list of legitimised nobility includes a family **Mollerius**, entered in part 2 of the genealogical book of Minsk Governorate in **1895** — the same year A. A. von Moller bought Damashevichy. Whether it is the same family is not yet known: the name is spelled differently in the list.
+
 {{< src >}}Extract from the senior notary of the Minsk District Court, February 1914, case no. 2081.{{< /src >}}

@@ -13,4 +13,8 @@ Aftanazy writes that in the second half of the 19th century the estate passed, p
 
 Details: [NIAB file 147-3-18473](/en/dakumenty/niab-147-3-18473/).
 
+Aftanazy suggests that the royal adjutant **Karol Lee** (1741–1782), who left no descendants in Poland, may have come from this family.
+
+In the list of legitimised nobility the family **Nejhof-Lej [Neuhof-Ley]** is entered in part 1 of the genealogical book of **Grodno** Governorate (no. 182).
+
 {{< src >}}National Historical Archives of Belarus (NIAB), f. 147, inv. 3, file 18473; R. Aftanazy, *Dzieje rezydencji…*, vol. 2, p. 201.{{< /src >}}

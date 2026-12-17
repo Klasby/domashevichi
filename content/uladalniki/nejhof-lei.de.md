@@ -13,4 +13,8 @@ Aftanazy schreibt, dass das Gut in der zweiten Hälfte des 19. Jahrhunderts, ver
 
 Einzelheiten: [NIAB-Akte 147-3-18473](/de/dakumenty/niab-147-3-18473/).
 
+Aftanazy vermutet, dass der königliche Adjutant **Karol Lee** (1741–1782), der in Polen keine Nachkommen hinterließ, aus dieser Familie stammte.
+
+In der Liste des legitimierten Adels ist die Familie **Nejhof-Lej [Neuhof-Ley]** im 1. Teil des Adelsbuchs des Gouvernements **Grodno** eingetragen (Nr. 182).
+
 {{< src >}}Nationales Historisches Archiv Belarus (NIAB), F. 147, Verz. 3, Akte 18473; R. Aftanazy, *Dzieje rezydencji…*, Bd. 2, S. 201.{{< /src >}}
