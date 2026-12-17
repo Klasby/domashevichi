@@ -1,8 +1,9 @@
 <div class="tl-filter" role="group" aria-label="{{ i18n "tl_show" }}">
 <button type="button" data-f="v">{{ i18n "tl_village" }}</button><button type="button" data-f="all" aria-pressed="true">{{ i18n "tl_both" }}</button><button type="button" data-f="a">{{ i18n "tl_area" }}</button>
 </div>
+<p class="tl-note">{{ i18n "tl_area_note" }}</p>
 <script>
-(function(){var w=document.currentScript.previousElementSibling,bs=w.querySelectorAll('button');
+(function(){var w=document.currentScript.parentNode.querySelector('.tl-filter'),bs=w.querySelectorAll('button');
 function set(f){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===f)});
 document.querySelectorAll('.timeline li[data-scope]').forEach(function(li){li.hidden=!(f==='all'||li.dataset.scope===f)});
 try{localStorage.setItem('tlf',f)}catch(e){}}

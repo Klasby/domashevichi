@@ -10,5 +10,17 @@ L={'be':("Паказаць","У Дамашэвічах","У Дамашэвіча
 'ja':("表示","ダマシェヴィチ","ダマシェヴィチと周辺","周辺のみ","周辺の出来事"),
 'zh':("显示","达马舍维奇","达马舍维奇及周边","仅周边","周边事件"),
 'ar':("عرض","في داماشيفيتشي","في داماشيفيتشي ومحيطها","في المحيط فقط","حدث في المحيط")}
+N={'be':"«Акруга» — гэта свет вяскоўца XIX ст.: суседнія вёскі, праваслаўны прыход у Новай Мышы, дзе вянчаліся жыхары Дамашэвічаў, Стволавічы, а з 1871 г. і Баранавічы. Сюды можна было дайсьці і вярнуцца за адзін дзень.",
+'ru':"«Округа» — это мир жителя деревни в XIX в.: соседние деревни, православный приход в Новой Мыши, где венчались жители Домашевичей, Стволовичи, а с 1871 г. и Барановичи. Сюда можно было дойти и вернуться за один день.",
+'uk':"«Округа» — це світ сільського мешканця XIX ст.: сусідні села, православна парафія в Новій Миші, де вінчалися жителі Дамашевичів, Стволовичі, а з 1871 р. і Барановичі. Сюди можна було дійти й повернутися за один день.",
+'pl':"„Okolica” to świat mieszkańca wsi w XIX w.: sąsiednie wsie, parafia prawosławna w Nowej Myszy, gdzie brali ślub mieszkańcy Domaszewicz, Stołowicze, a od 1871 r. także Baranowicze. Można było tam dojść i wrócić w ciągu jednego dnia.",
+'lt':"„Apylinkės“ – tai XIX a. kaimo gyventojo pasaulis: kaimyniniai kaimai, stačiatikių parapija Naujojoje Myšėje, kur tuokdavosi Damaševičių gyventojai, Stolovičiai, o nuo 1871 m. ir Baranovičiai. Ten buvo galima nueiti ir grįžti per vieną dieną.",
+'en':"“The area” is the world of a 19th-century villager: the neighbouring villages, the Orthodox parish in Novaya Mysh where people from Damashevichy were married, Stolovichi, and from 1871 also Baranavichy. All of it could be reached on foot and back within a day.",
+'es':"«Los alrededores» son el mundo de un aldeano del siglo XIX: las aldeas vecinas, la parroquia ortodoxa de Novaya Mysh, donde se casaban los vecinos de Damashevichy, Stolovichi y, desde 1871, también Baranavichy. Se podía ir y volver a pie en un día.",
+'de':"„Umgebung“ ist die Welt eines Dorfbewohners im 19. Jh.: die Nachbardörfer, die orthodoxe Pfarrei in Nowaja Mysch, in der die Leute aus Damaschewitschi heirateten, Stolowitschi und ab 1871 auch Baranowitschi. Hin und zurück war alles an einem Tag zu Fuß erreichbar.",
+'fr':"Les « alentours », c'est le monde d'un villageois du XIXe siècle : les villages voisins, la paroisse orthodoxe de Novaïa Mych où se mariaient les habitants de Damachevitchy, Stolovitchi et, dès 1871, Baranavitchy. On pouvait s'y rendre à pied et revenir dans la journée.",
+'ja':"「周辺」とは19世紀の村人の世界です。近隣の村々、ダマシェヴィチの住民が結婚式を挙げたノヴァヤ・ムィシの正教会教区、ストロヴィチ、そして1871年以降のバラナヴィチ。いずれも徒歩で日帰りできる範囲でした。",
+'zh':"“周边”指19世纪村民的生活世界：邻近村庄、达马舍维奇村民举行婚礼的新梅什东正教堂区、斯托洛维奇，以及1871年以后的巴拉诺维奇。这些地方都可以步行当天往返。",
+'ar':"«المحيط» هو عالم القروي في القرن التاسع عشر: القرى المجاورة، والأبرشية الأرثوذكسية في نوفايا ميش حيث كان أهل داماشيفيتشي يعقدون زواجهم، وستولوفيتشي، ومنذ عام 1871 بارانافيتشي أيضاً. كان يمكن بلوغها مشياً والعودة في يوم واحد."}
 def keys(l):
-    a,b,c,d,e=L[l]; return {'tl_show':a,'tl_village':b,'tl_both':c,'tl_area':d,'tl_area_mark':e}
+    a,b,c,d,e=L[l]; return {'tl_show':a,'tl_village':b,'tl_both':c,'tl_area':d,'tl_area_mark':e,'tl_area_note':N[l]}
