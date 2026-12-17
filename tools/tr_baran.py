@@ -1,0 +1,73 @@
+# W. Vogel, «Die Kämpfe um Baranowitschi. Sommer 1916» (Schlachten des Weltkrieges, Bd. 9). Oldenburg–Berlin, 1925, S. 22–24, Skizze 4
+BIB="W. Vogel. *Die Kämpfe um Baranowitschi. Sommer 1916. Unter Benutzung der amtlichen Quellen des Reichsarchivs* (Schlachten des Weltkrieges, Bd. 9). 2. Aufl. Oldenburg i. O. – Berlin: G. Stalling, 1925"
+PG={'be':'с.','ru':'с.','uk':'с.','pl':'s.','lt':'p.','en':'pp.','es':'pp.','de':'S.','fr':'p.','ja':'pp.','zh':'页','ar':'ص'}
+def src(l): return f"[Die Kämpfe um Baranowitschi (1925)](/dakumenty/baranowitschi-1925/), {PG[l]} 22–24"
+IMG='/img/stolowitschi-1916-skizze4.jpg'
+T={
+'be':("13 чэрвеня 1916","Каля Стволавіч, за некалькі кілямэтраў ад Дамашэвічаў, ідзе бітва: нямецкая 4-я ляндвэрная дывізія адбівае наступ расейскіх 1-й і 2-й грэнадзёрскіх дывізій на Баранавічы.",
+ "Бітва каля Стволавіч 13 чэрвеня 1916 г.","«Die Kämpfe um Baranowitschi» (1925)","Кніга",
+ "Нямецкае афіцыйнае выданьне (паводле дакумэнтаў Рэйхсархіва) пра баі каля Баранавіч летам 1916 г. Аўтар — маёр Вальтэр Фогель. Самі Дамашэвічы ў кнізе не згадваюцца; тут — пра бой у ваколіцах вёскі.",
+ ["13 чэрвеня 1916 г. каля 5 гадзін раніцы расейская артылерыя пачала абстрэл пазіцый нямецкай 4-й ляндвэрнай дывізіі (сілезцы, камандзір — генэрал фон Кёніг) на Шчары.","Пасьля прыкладна 12 гадзін агню, каля 7 гадзін вечара, 1-я і 2-я грэнадзёрскія дывізіі пайшлі ў атаку васьмю хвалямі. Мэта — прарваць фронт і выйсьці на Баранавічы.","Атака была адбітая. У нямецкай гісторыі гэты дзень называюць «бітвай пры Стволавічах» (Schlacht von Stolowitschi)."],
+ "Мапа з кнігі (Skizze 4): нямецкія і расейскія пазіцыі паміж Стволавічамі, Тарчыцамі, Міхалова і Дуброўнай. Дамашэвічы — на захад ад Стволавіч, за межамі мапы."),
+'ru':("13 июня 1916","У Стволовичей, в нескольких километрах от Домашевичей, идёт бой: немецкая 4-я ландверная дивизия отбивает наступление русских 1-й и 2-й гренадерских дивизий на Барановичи.",
+ "Бой у Стволовичей 13 июня 1916 г.","«Die Kämpfe um Baranowitschi» (1925)","Книга",
+ "Немецкое официальное издание (по документам Рейхсархива) о боях у Барановичей летом 1916 г. Автор — майор Вальтер Фогель. Сами Домашевичи в книге не упоминаются; здесь — о бое в окрестностях деревни.",
+ ["13 июня 1916 г. около 5 часов утра русская артиллерия начала обстрел позиций немецкой 4-й ландверной дивизии (силезцы, командир — генерал фон Кёниг) на Щаре.","После примерно 12 часов огня, около 7 часов вечера, 1-я и 2-я гренадерские дивизии пошли в атаку восемью волнами. Цель — прорвать фронт и выйти на Барановичи.","Атака была отбита. В немецкой истории этот день называют «битвой при Стволовичах» (Schlacht von Stolowitschi)."],
+ "Карта из книги (Skizze 4): немецкие и русские позиции между Стволовичами, Торчицами, Михалово и Дубровной. Домашевичи — к западу от Стволовичей, за пределами карты."),
+'uk':("13 червня 1916","Біля Стволовичів, за кілька кілометрів від Дамашевичів, точиться бій: німецька 4-та ландверна дивізія відбиває наступ російських 1-ї та 2-ї гренадерських дивізій на Барановичі.",
+ "Бій біля Стволовичів 13 червня 1916 р.","«Die Kämpfe um Baranowitschi» (1925)","Книга",
+ "Німецьке офіційне видання (за документами Рейхсархіву) про бої біля Барановичів улітку 1916 р. Автор — майор Вальтер Фогель. Самі Дамашевичі в книзі не згадуються; тут — про бій в околицях села.",
+ ["13 червня 1916 р. близько 5 години ранку російська артилерія почала обстріл позицій німецької 4-ї ландверної дивізії (сілезці, командир — генерал фон Кеніг) на Щарі.","Після приблизно 12 годин вогню, близько 7 години вечора, 1-ша і 2-га гренадерські дивізії пішли в атаку вісьмома хвилями. Мета — прорвати фронт і вийти на Барановичі.","Атаку було відбито. У німецькій історії цей день називають «битвою під Стволовичами» (Schlacht von Stolowitschi)."],
+ "Карта з книги (Skizze 4): німецькі та російські позиції між Стволовичами, Торчицями, Міхалово і Дубровною. Дамашевичі — на захід від Стволовичів, за межами карти."),
+'pl':("13 czerwca 1916","Pod Stwołowiczami, kilka kilometrów od Domaszewicz, trwa bitwa: niemiecka 4. Dywizja Landwehry odpiera natarcie rosyjskich 1. i 2. Dywizji Grenadierów na Baranowicze.",
+ "Bitwa pod Stwołowiczami 13 czerwca 1916","„Die Kämpfe um Baranowitschi” (1925)","Książka",
+ "Niemieckie wydawnictwo oficjalne (na podstawie akt Reichsarchiv) o walkach pod Baranowiczami latem 1916. Autor — mjr Walther Vogel. Same Domaszewicze w książce nie występują; chodzi o bitwę w okolicy wsi.",
+ ["13 czerwca 1916 ok. 5 rano rosyjska artyleria rozpoczęła ostrzał pozycji niemieckiej 4. Dywizji Landwehry (Ślązacy, dowódca — gen. von König) nad Szczarą.","Po ok. 12 godzinach ognia, ok. 7 wieczorem, 1. i 2. Dywizja Grenadierów ruszyły do ataku ośmioma falami. Celem było przełamanie frontu i wyjście na Baranowicze.","Atak odparto. W historiografii niemieckiej ten dzień nazywa się „bitwą pod Stwołowiczami” (Schlacht von Stolowitschi)."],
+ "Mapa z książki (Skizze 4): pozycje niemieckie i rosyjskie między Stwołowiczami, Torczycami, Michałowem i Dubrówną. Domaszewicze leżą na zachód od Stwołowicz, poza mapą."),
+'lt':("1916 m. birželio 13 d.","Prie Stvalavičių, už kelių kilometrų nuo Damaševičių, vyksta mūšis: vokiečių 4-oji landvero divizija atremia rusų 1-osios ir 2-osios grenadierių divizijų puolimą Baranovičių link.",
+ "Mūšis prie Stvalavičių 1916 m. birželio 13 d.","„Die Kämpfe um Baranowitschi“ (1925)","Knyga",
+ "Oficialus vokiečių leidinys (pagal Reicho archyvo dokumentus) apie 1916 m. vasaros kautynes prie Baranovičių. Autorius — majoras Waltheris Vogelis. Patys Damaševičiai knygoje neminimi; čia — apie mūšį kaimo apylinkėse.",
+ ["1916 m. birželio 13 d. apie 5 val. ryto rusų artilerija pradėjo apšaudyti vokiečių 4-osios landvero divizijos (silezai, vadas — generolas fon Kenigas) pozicijas prie Ščaros.","Po maždaug 12 valandų ugnies, apie 7 val. vakaro, 1-oji ir 2-oji grenadierių divizijos aštuoniomis bangomis puolė. Tikslas — pralaužti frontą ir prasiveržti į Baranovičius.","Puolimas buvo atremtas. Vokiečių istorijoje ši diena vadinama „mūšiu prie Stvalavičių“ (Schlacht von Stolowitschi)."],
+ "Knygos žemėlapis (Skizze 4): vokiečių ir rusų pozicijos tarp Stvalavičių, Tarčycų, Michalovo ir Dubrovnos. Damaševičiai — į vakarus nuo Stvalavičių, už žemėlapio ribų."),
+'en':("13 June 1916","Near Stvolovichy, a few kilometres from Damashevichy, a battle is fought: the German 4th Landwehr Division repels the attack of the Russian 1st and 2nd Grenadier Divisions towards Baranavichy.",
+ "The battle near Stvolovichy, 13 June 1916","“Die Kämpfe um Baranowitschi” (1925)","Book",
+ "An official German account (based on Reichsarchiv records) of the fighting near Baranavichy in summer 1916, by Major Walther Vogel. Damashevichy itself is not mentioned in the book; this is about the battle in the surrounding area.",
+ ["On 13 June 1916, at about 5 a.m., Russian artillery opened fire on the positions of the German 4th Landwehr Division (Silesians, commanded by General von König) on the Shchara.","After about 12 hours of shelling, at about 7 p.m., the 1st and 2nd Grenadier Divisions attacked in eight waves, aiming to break through and advance on Baranavichy.","The attack was repulsed. German accounts call this day the “Battle of Stolowitschi”."],
+ "Map from the book (Skizze 4): German and Russian positions between Stvolovichy, Torchytsy, Mikhalovo and Dubrovna. Damashevichy lies west of Stvolovichy, beyond the edge of the map."),
+'es':("13 de junio de 1916","Cerca de Stvolóvichi, a pocos kilómetros de Damashevichy, se libra una batalla: la 4.ª División de Landwehr alemana rechaza el ataque de las divisiones de granaderos rusas 1.ª y 2.ª hacia Baránavichy.",
+ "La batalla junto a Stvolóvichi, 13 de junio de 1916","«Die Kämpfe um Baranowitschi» (1925)","Libro",
+ "Relato oficial alemán (según documentos del Reichsarchiv) de los combates cerca de Baránavichy en el verano de 1916, por el mayor Walther Vogel. Damashevichy no aparece en el libro; aquí se trata de la batalla en sus alrededores.",
+ ["El 13 de junio de 1916, hacia las 5 de la mañana, la artillería rusa abrió fuego sobre las posiciones de la 4.ª División de Landwehr alemana (silesios, al mando del general von König) en el Shchara.","Tras unas 12 horas de bombardeo, hacia las 7 de la tarde, las divisiones de granaderos 1.ª y 2.ª atacaron en ocho oleadas para romper el frente y avanzar sobre Baránavichy.","El ataque fue rechazado. Las fuentes alemanas llaman a este día la «batalla de Stolowitschi»."],
+ "Mapa del libro (Skizze 4): posiciones alemanas y rusas entre Stvolóvichi, Torchytsy, Mijálovo y Dubrovna. Damashevichy está al oeste de Stvolóvichi, fuera del mapa."),
+'de':("13. Juni 1916","Bei Stolowitschi, wenige Kilometer von Damaschewitschi, wird gekämpft: Die deutsche 4. Landwehr-Division wehrt den Angriff der russischen 1. und 2. Grenadier-Division auf Baranowitschi ab.",
+ "Die Schlacht bei Stolowitschi am 13. Juni 1916","„Die Kämpfe um Baranowitschi“ (1925)","Buch",
+ "Amtliche deutsche Darstellung (nach Unterlagen des Reichsarchivs) der Kämpfe bei Baranowitschi im Sommer 1916, bearbeitet von Major Walther Vogel. Damaschewitschi selbst wird im Buch nicht erwähnt; es geht um die Schlacht in der Umgebung des Dorfes.",
+ ["Am 13. Juni 1916 gegen 5 Uhr früh eröffnete die russische Artillerie das Feuer auf die Stellungen der 4. Landwehr-Division (Schlesier, Führer: General v. König) an der Schtschara.","Nach etwa zwölfstündigem Trommelfeuer griffen gegen 7 Uhr abends die 1. und 2. Grenadier-Division in acht Wellen an – Ziel: Durchbruch und Stoß auf Baranowitschi.","Der Angriff wurde abgewiesen; in der deutschen Darstellung heißt der Tag „Schlacht von Stolowitschi“."],
+ "Karte aus dem Buch (Skizze 4): deutsche und russische Stellungen zwischen Stolowitschi, Tortschitzy, Michalowo und Dubrowna. Damaschewitschi liegt westlich von Stolowitschi, außerhalb der Karte."),
+'fr':("13 juin 1916","Près de Stvolovitchi, à quelques kilomètres de Damachevitchy, se déroule une bataille : la 4e division de Landwehr allemande repousse l'attaque des 1re et 2e divisions de grenadiers russes vers Baranavitchy.",
+ "La bataille près de Stvolovitchi, 13 juin 1916","« Die Kämpfe um Baranowitschi » (1925)","Livre",
+ "Récit officiel allemand (d'après les archives du Reichsarchiv) des combats près de Baranavitchy à l'été 1916, par le commandant Walther Vogel. Damachevitchy n'est pas cité dans le livre ; il s'agit de la bataille dans les environs du village.",
+ ["Le 13 juin 1916, vers 5 heures du matin, l'artillerie russe ouvrit le feu sur les positions de la 4e division de Landwehr allemande (Silésiens, commandés par le général von König) sur la Chtchara.","Après environ 12 heures de bombardement, vers 19 heures, les 1re et 2e divisions de grenadiers attaquèrent en huit vagues pour percer le front et marcher sur Baranavitchy.","L'attaque fut repoussée. Les sources allemandes appellent cette journée la « bataille de Stolowitschi »."],
+ "Carte du livre (Skizze 4) : positions allemandes et russes entre Stvolovitchi, Tortchytsy, Mikhalovo et Doubrovna. Damachevitchy se trouve à l'ouest de Stvolovitchi, hors de la carte."),
+'ja':("1916年6月13日","ダマシェヴィチから数キロのストヴォロヴィチ付近で戦闘。ドイツ第4ラントヴェーア師団が、バラナヴィチへ向かうロシア第1・第2擲弾兵師団の攻撃を撃退する。",
+ "1916年6月13日のストヴォロヴィチ付近の戦い","『Die Kämpfe um Baranowitschi』（1925年）","書籍",
+ "1916年夏のバラナヴィチ周辺の戦闘に関するドイツの公式戦史（帝国公文書館の資料に基づく）。著者はヴァルター・フォーゲル少佐。本書にダマシェヴィチ自体は登場せず、村の周辺での戦闘についての記述である。",
+ ["1916年6月13日午前5時ごろ、ロシア軍砲兵がシチャラ川沿いのドイツ第4ラントヴェーア師団（シレジア兵、指揮官フォン・ケーニヒ将軍）の陣地に砲撃を開始した。","約12時間の砲撃の後、午後7時ごろ、第1・第2擲弾兵師団が8波に分かれて突撃した。目的は戦線を突破しバラナヴィチへ進むことだった。","攻撃は撃退された。ドイツの戦史ではこの日を「ストロヴィチの戦い」（Schlacht von Stolowitschi）と呼ぶ。"],
+ "本書の地図（Skizze 4）：ストヴォロヴィチ、トルチツィ、ミハロヴォ、ドゥブロヴナ間の独露両軍の陣地。ダマシェヴィチはストヴォロヴィチの西、地図の範囲外にある。"),
+'zh':("1916年6月13日","在距达马舍维奇数公里的斯特沃洛维奇附近发生战斗：德军第4后备军师击退了俄军第1、第2掷弹兵师向巴拉诺维奇的进攻。",
+ "1916年6月13日斯特沃洛维奇附近的战斗","《Die Kämpfe um Baranowitschi》（1925）","书籍",
+ "德国官方战史（依据帝国档案馆资料），记述1916年夏巴拉诺维奇附近的战斗，作者为瓦尔特·福格尔少校。书中未提到达马舍维奇本身，此处为村庄附近的战斗。",
+ ["1916年6月13日清晨约5时，俄军炮兵开始轰击德军第4后备军师（西里西亚人，师长冯·柯尼希将军）在夏拉河畔的阵地。","经过约12小时炮击，晚上约7时，俄军第1、第2掷弹兵师分八波发起冲锋，企图突破战线、直取巴拉诺维奇。","进攻被击退。德国战史称这一天为“斯托洛维奇之战”（Schlacht von Stolowitschi）。"],
+ "书中地图（Skizze 4）：斯特沃洛维奇、托尔奇齐、米哈洛沃和杜布罗夫纳之间的德俄阵地。达马舍维奇位于斯特沃洛维奇以西，在地图范围之外。"),
+'ar':("13 يونيو 1916","قرب ستفولوفيتشي، على بعد بضعة كيلومترات من داماشيفيتشي، تدور معركة: فرقة اللاندفير الرابعة الألمانية تصد هجوم فرقتي الرماة الروسيتين الأولى والثانية نحو بارانافيتشي.",
+ "المعركة قرب ستفولوفيتشي في 13 يونيو 1916","«Die Kämpfe um Baranowitschi» (1925)","كتاب",
+ "رواية ألمانية رسمية (استنادًا إلى وثائق أرشيف الرايخ) عن المعارك قرب بارانافيتشي صيف 1916، بقلم الرائد فالتر فوغل. لا يذكر الكتاب داماشيفيتشي نفسها؛ والمقصود هنا المعركة في محيط القرية.",
+ ["في 13 يونيو 1916 نحو الساعة الخامسة صباحًا بدأت المدفعية الروسية قصف مواقع فرقة اللاندفير الرابعة الألمانية (من سيليزيا، بقيادة الجنرال فون كونيغ) على نهر شتشارا.","بعد نحو 12 ساعة من القصف، قرابة السابعة مساءً، هاجمت فرقتا الرماة الأولى والثانية في ثماني موجات بهدف اختراق الجبهة والتقدم نحو بارانافيتشي.","صُدّ الهجوم. وتسمي المصادر الألمانية هذا اليوم «معركة ستولوفيتشي»."],
+ "خريطة من الكتاب (Skizze 4): المواقع الألمانية والروسية بين ستفولوفيتشي وتورتشيتسي وميخالوفو ودوبروفنا. تقع داماشيفيتشي غرب ستفولوفيتشي خارج حدود الخريطة."),
+}
+def tl(l): return T[l][0],T[l][1]
+def card(l):
+    y,tlt,d,t,tag,intro,bul,cap=T[l]
+    import json
+    body=f'<span class="tag">{tag}</span> {BIB}, {PG[l]} 22–24.\n\n{intro}\n\n'+''.join(f'- {b}\n' for b in bul)+f'\n{{{{< fig src="{IMG}" cap={json.dumps(cap,ensure_ascii=False)} >}}}}\n'
+    return t,d,body
