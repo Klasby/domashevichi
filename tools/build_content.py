@@ -19,7 +19,7 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     w(f'{C}/_index.{l}.md', fm(title=D['site'])+'\n'+loc(l,D['home']))
     import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra as X
     KEYS=[1800,1850,1875,1877,1895,1915,1924]
-    items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]+[(k,y,t,__import__('tr_parks').src(l)) for k,y,t in __import__('tr_parks').T[l]['e']]
+    items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]+[(k,y,t,__import__('tr_parks').src(l)) for k,y,t in __import__('tr_parks').T[l]['e']]+[(1881,'1881',__import__('tr_sgkp').TL[l],__import__('tr_sgkp').src(l))]
     items.sort(key=lambda x:x[0])
     tl='\n'.join(f'{{{{< tl y={json.dumps(y,ensure_ascii=False)} src={json.dumps(loc(l,s),ensure_ascii=False)} >}}}}{loc(l,t)}{{{{< /tl >}}}}' for k,y,t,s in items)
     w(f'{C}/historyja.{l}.md', fm(title=D['hist'][0],description=D['hist'][1])+'\n'+loc(l,D['hist'][2])+'\n\n<ul class="timeline">\n'+tl+'\n</ul>\n')
@@ -44,6 +44,8 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
             t,dsc,tag,intro,h1,h2,h3,note=E['spis']
             body=f'<span class="tag">{tag}</span> {X2.SPIS}.\n\n{intro}\n\n| {h1} | {h2} | {h3} |\n|---|---|---|\n'+''.join(f'| {a} | {b} | {c} |\n' for a,b,c in X2.ROWS)+f'\n*{note}*\n'
             w(f'{C}/dakumenty/spis-szlachty-1992.{l}.md', fm(title=t,description=dsc,weight=8)+'\n'+body)
+            import tr_sgkp; t,dsc,body=tr_sgkp.card(l)
+            w(f'{C}/dakumenty/sgkp-1881.{l}.md', fm(title=t,description=dsc,weight=10)+'\n'+loc(l,body))
             import tr_parks; t,dsc,body=tr_parks.card(l)
             w(f'{C}/dakumenty/parki-2008.{l}.md', fm(title=t,description=dsc,weight=9)+'\n'+loc(l,body))
         if sec=='dakumenty':
