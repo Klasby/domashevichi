@@ -22,7 +22,7 @@ description: "Families of Damashevichy and family trees"
 
 ## Residents in the Novaya Mysh register of 1841
 
-From the baptism entries; entry number in brackets.
+From the baptism, marriage and death entries; entry number in brackets.
 
 - **Daniil and Anna Dzoshkov (?)** — parents (№3)
 - **Ignatiy** — child, b. 1841 (№3)
@@ -49,5 +49,14 @@ From the baptism entries; entry number in brackets.
 - **Ignatiy Shchastny** — godfather (№40)
 - **Feodora Gorbachova** — godmother (№40)
 - **Anna Geychovna (?)** — godmother (№50)
+- **Kazimir Korabeyka (?) & Elisaveta Kislovna (?)** — married 1841 (№9)
+- **Ivan Ostapchuk & Anastasia Krishchikovna** — married 1841 (№17)
+- **Magdalina Kolendchanka** — married 1841 (№18)
+- **Nikolay Dzoyko** — marriage witness (№9, 17)
+- **Onufriy Golubitsky** — marriage witness (№9)
+- **Dominik Kalot (?)** — marriage witness (№17)
+- **Fadey Shcherbachevich** — marriage witness (№18)
+- **Agafia Dzeykovna** — d. 1841 (№35)
+- **Maryanna Koronchukovna** — d. 1841 (№33)
 
 [Source](/en/dakumenty/myshch-1841/)
