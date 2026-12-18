@@ -29,10 +29,10 @@ def src(l): return f"[{T[l][1]}](/dakumenty/myshch-1841/)"
 def tl(l): return T[l][6]
 def card(l):
     d,t,tag,intro,note,img,_=T[l]
-    rows='\n'.join(f'- **№{n}** ({dt}) — {txt} · [{img} {k}]({ARK}{a})' for n,dt,txt,a,k in E)
+    rows='\n'.join(f'- <b id="r-b{n}">№{n}</b> ({dt}) — {txt} · [{img} {k}]({ARK}{a})' for n,dt,txt,a,k in E)
     hm,hd,nm=H.get(l,EN)
-    rm='\n'.join(f'- **№{n}** ({dt}) — {txt} · [{img} {k}]({ARK2}{a})' for n,dt,txt,a,k in M)
-    rd='\n'.join(f'- **№{n}** ({dt}) — {txt} · [{img} {k}]({ARK2}{a})' for n,dt,txt,a,k in DD)
+    rm='\n'.join(f'- <b id="r-m{n}">№{n}</b> ({dt}) — {txt} · [{img} {k}]({ARK2}{a})' for n,dt,txt,a,k in M)
+    rd='\n'.join(f'- <b id="r-d{n}">№{n}</b> ({dt}) — {txt} · [{img} {k}]({ARK2}{a})' for n,dt,txt,a,k in DD)
     return t,d,f'<span class="tag">{tag}</span> {BIB}.\n\n{intro}\n\n{rows}\n\n### {hm}\n\n{rm}\n\n*{nm}*\n\n### {hd}\n\n{rd}\n\n*{note}*\n'
 
 ARK2='https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-'

@@ -18,7 +18,7 @@ Promise.all([fetch(bl.dataset.src).then(r=>r.json()),fetch(bl.dataset.extra).the
     const dt=(p.lines.find(l=>/\d/.test(l))||'');
     const parts=[[T.parents,p.parents],[T.spouses,p.spouses],[T.children,p.children],[T.siblings,sibs(p)]].map(([t,ids])=>ids.length?`<span>${esc(t)}: ${ids.map(sh).join(', ')}</span>`:'').filter(Boolean).join(' · ');
     return {k:nm(p),h:`<li id="b${p.id}"><div><b>${esc(nm(p))}</b> ${esc(dt)}${parts?`<div class="born-rel">${parts}</div>`:''}${ad.map(e=>`<div class="born-add">${esc(e.i)}</div>`).join('')}</div><div class="born-src">${[src(0)].concat(ad.map(e=>src(e.s))).join('<br>')}</div></li>`};
-  }).concat(x.people.filter(p=>p.id==null).map((p,i)=>({k:p.n,h:`<li id="x${i}"><div><b>${esc(p.n)}</b> — ${esc(p.i)}</div><div class="born-src">${src(p.s)}</div></li>`})));
+  }).concat(x.people.filter(p=>p.id==null).map((p,i)=>({k:p.n,h:`<li id="x${i}"><div><b>${esc(p.n)}</b> — ${esc(p.i)}${p.r?` (№${p.r.map(r=>`<a href="${r.u}">${esc(r.t)}</a>`).join(', ')})`:''}</div><div class="born-src">${src(p.s)}</div></li>`})));
   const key=s=>s.replace(/[()?]/g,'').trim();
   rows.sort((a,b)=>key(a.k).localeCompare(key(b.k),LANG,{sensitivity:'base'}));
   bl.innerHTML=rows.map(r=>r.h).join('');

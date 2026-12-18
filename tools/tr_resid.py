@@ -58,11 +58,13 @@ def extra(l, D):
     P=M.P; i=0
     while i<len(P):
         a,b,c,r,n=P[i]; name=nm(a,b,c); nums=', '.join(map(str,n))
+        book={'m':'m','w':'m','d':'d'}.get(r,'b')
+        refs=[{'t':str(x),'u':f'/{l}/dakumenty/myshch-1841/#r-{book}{x}'} for x in n]
         if r=='p' and i+1<len(P) and P[i+1][3]=='c':
-            ch=nm(*P[i+1][:3]); info=f'{roles["p"]}; {roles["c"]}: {ch} (№{nums})'; i+=2
+            ch=nm(*P[i+1][:3]); info=f'{roles["p"]}; {roles["c"]}: {ch}'; i+=2
         else:
-            info=f'{roles[r]} (№{nums})'; i+=1
-        people.append({'n':flip_pair(name,l),'i':info,'s':k})
+            info=f'{roles[r]}'; i+=1
+        people.append({'n':flip_pair(name,l),'i':info,'r':refs,'s':k})
     # 1875 і 1938 — з тэксту старонкі «Жыхары»
     body=D['zhychary'][2].split('\n\n',1)[1]
     m=re.search(r'\*\*(.+?)\*\*\s*[,，—]?\s*(.+?)\s*—\s*\[[^\]]+\]\((/dakumenty/[^)]+)\)',body)
