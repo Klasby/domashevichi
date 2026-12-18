@@ -51,6 +51,8 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
             w(f'{C}/dakumenty/sgkp-1881.{l}.md', fm(title=t,description=dsc,weight=10)+'\n'+loc(l,body))
             import tr_mysh1841; t,dsc,body=tr_mysh1841.card(l)
             w(f'{C}/dakumenty/myshch-1841.{l}.md', fm(title=t,description=dsc,weight=7)+'\n'+loc(l,body))
+            import tr_zvychai; t,dsc,body=tr_zvychai.card(l)
+            w(f'{C}/dakumenty/apisanne-1879.{l}.md', fm(title=t,description=dsc,weight=12)+'\n'+loc(l,body))
             import tr_parks; t,dsc,body=tr_parks.card(l)
             w(f'{C}/dakumenty/parki-2008.{l}.md', fm(title=t,description=dsc,weight=9)+'\n'+loc(l,body))
         if sec=='dakumenty':
@@ -81,5 +83,6 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     rest=body.split('\n\n',1)[1] if '\n\n' in body else ''
     w(f'{C}/zhychary.{l}.md', fm(title=t,description=d)+'\n'+born_md(l)+loc(l,__import__('tr_mysh1841').resid(l).lstrip('\n')+'\n'+rest.lstrip('\n')))
     t,d,body=D['pra-praekt']; w(f'{C}/pra-praekt.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body))
-    w(f'{ROOT}/i18n/{l}.toml', ''.join(f'{k} = {json.dumps(v,ensure_ascii=False)}\n' for k,v in {**D['i18n'],**__import__('tr_tlf').keys(l)}.items()))
+    import tr_zvychai; t,d,body=tr_zvychai.page(l); w(f'{C}/zvychai.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body))
+    w(f'{ROOT}/i18n/{l}.toml', ''.join(f'{k} = {json.dumps(v,ensure_ascii=False)}\n' for k,v in {**D['i18n'],**__import__('tr_tlf').keys(l),**__import__('tr_zvychai').keys(l)}.items()))
     print(l,'ok')

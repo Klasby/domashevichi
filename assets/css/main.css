@@ -125,3 +125,4 @@ html{scroll-padding-top:calc(var(--hdr,4.5rem) + .75rem)}
 @media(max-width:600px){.tl-filter{display:flex;flex-direction:column;border-radius:12px}.tl-filter button{text-align:start}.tl-filter button+button{border-inline-start:0;border-top:1px solid var(--line)}}
 .timeline li[hidden]{display:none}
 .tl-note{font-family:var(--sans);font-size:.88rem;opacity:.8;margin:.25rem 0 1rem;max-width:46rem}
+@media(min-width:721px){.site-header .wrap{max-width:58rem}.main-nav{gap:.85rem}}

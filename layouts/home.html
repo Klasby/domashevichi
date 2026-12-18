@@ -3,5 +3,5 @@
 <h1>{{ site.Title }}</h1>
 {{ .Content }}
 <div class="cards">
-{{ range slice "historyja:nav_history:card_history" "uladalniki:nav_owners:card_owners" "zhychary:nav_residents:card_residents" "dakumenty:nav_documents:card_documents" "foto:nav_photos:card_photos" "pra-praekt:nav_about:card_about" }}{{ $x := split . ":" }}<a class="card" href="{{ printf "/%s/" (index $x 0) | relLangURL }}"><h3>{{ i18n (index $x 1) }}</h3><p>{{ i18n (index $x 2) }}</p></a>
+{{ range slice "historyja:nav_history:card_history" "uladalniki:nav_owners:card_owners" "zhychary:nav_residents:card_residents" "zvychai:nav_customs:card_customs" "dakumenty:nav_documents:card_documents" "foto:nav_photos:card_photos" "pra-praekt:nav_about:card_about" }}{{ $x := split . ":" }}<a class="card" href="{{ printf "/%s/" (index $x 0) | relLangURL }}"><h3>{{ i18n (index $x 1) }}</h3><p>{{ i18n (index $x 2) }}</p></a>
 {{ end }}</div>{{ end }}
