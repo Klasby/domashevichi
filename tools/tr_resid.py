@@ -67,7 +67,8 @@ def extra(l, D):
     body=D['zhychary'][2].split('\n\n',1)[1]
     m=re.search(r'\*\*(.+?)\*\*\s*[,，—]?\s*(.+?)\s*—\s*\[[^\]]+\]\((/dakumenty/[^)]+)\)',body)
     srcs.append({'t':D['niab-147-3-18473'][0],'u':f'/{l}{m.group(3)}'})
-    people.append({'n':flip(m.group(1),l),'i':m.group(2).strip(' ,，،—。'),'s':len(srcs)-1})
+    # Той самы чалавек, што і ў дрэве (id 19, Кірдзюк Міхаіл Антонавіч) — пацьвердзіў аўтар, сьнежань 2026
+    people.append({'id':19,'n':flip(m.group(1),l),'i':(lambda t:t[:1].upper()+t[1:])(m.group(2).strip(' ,，،—。')),'s':len(srcs)-1})
     srcs.append({'t':D['dziennik-1938'][0],'u':f'/{l}/dakumenty/dziennik-1938/'}); k=len(srcs)-1
     for nm_,inf in re.findall(r'^- (.+?)\s*[(（](.+?)[)）]\s*$',body,re.M):
         people.append({'n':flip(nm_,l),'i':inf,'s':k})
