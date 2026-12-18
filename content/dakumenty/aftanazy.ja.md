@@ -8,6 +8,8 @@ weight: 4
 
 {{< fig src="/img/aftanazy-1915.jpg" cap="ダマシェヴィチの館の正面（1915年）。R. Aftanazy『Dzieje rezydencji…』第2巻、図294より。" >}}
 
+{{< fig src="/img/aftanazy-mapa.jpg" cap="本書の地図：バラナヴィチの北にあるダマシェヴィチ（Domaszewicze）と、同巻に記載された周辺の領地（Kroszyn、Kołdyczew、Worończa、Lachowicze など）。R. Aftanazy『Dzieje rezydencji…』第2巻の地図の一部。" >}}
+
 中規模の領地。19世紀前半にはコルチャク紋章のコルブト家に属し、のちにおそらく女系を通じて「Lej」家に移った。著者はポーチ付きの19世紀初頭の木造の館を記述し、1915年の写真を掲載している。
 
 アフタナジが挙げる文献：Pawłowicz 1888; Uruski 1910; Boniecki, 第14巻; *Polski Słownik Biograficzny*, 第16巻。

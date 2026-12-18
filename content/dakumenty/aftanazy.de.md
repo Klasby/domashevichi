@@ -8,6 +8,8 @@ weight: 4
 
 {{< fig src="/img/aftanazy-1915.jpg" cap="Das Gutshaus in Damaschewitschi von vorn, 1915. Aus: R. Aftanazy, *Dzieje rezydencji…*, Bd. 2, Abb. 294." >}}
 
+{{< fig src="/img/aftanazy-mapa.jpg" cap="Kartenskizze aus dem Buch: Damaschewitschi (Domaszewicze) nördlich von Baranawitschy, zwischen anderen im Band beschriebenen Gütern (Kroszyn, Kołdyczew, Worończa, Lachowicze u. a.). Ausschnitt der Karte aus R. Aftanazy, *Dzieje rezydencji…*, Bd. 2." >}}
+
 Ein mittelgroßes Gut. In der ersten Hälfte des 19. Jahrhunderts gehörte es den Korbut mit dem Wappen Korczak, später ging es, vermutlich über die weibliche Linie, an die Familie «Lej» über. Der Autor beschreibt das hölzerne Gutshaus vom Anfang des 19. Jahrhunderts mit Portikus und bringt ein Foto davon aus dem Jahr 1915.
 
 Aftanazy beruft sich auf: Pawłowicz 1888; Uruski 1910; Boniecki, Bd. 14; *Polski Słownik Biograficzny*, Bd. 16.

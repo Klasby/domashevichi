@@ -8,6 +8,8 @@ weight: 4
 
 {{< fig src="/img/aftanazy-1915.jpg" cap="Dwór w Domaszewiczach od frontu, 1915 r. Z książki: R. Aftanazy, *Dzieje rezydencji…*, t. 2, il. 294." >}}
 
+{{< fig src="/img/aftanazy-mapa.jpg" cap="Mapka z książki: Domaszewicze na północ od Baranowicz, wśród innych majątków opisanych w tomie (Kroszyn, Kołdyczew, Worończa, Lachowicze i in.). Fragment mapy z: R. Aftanazy, *Dzieje rezydencji…*, t. 2." >}}
+
 Średniej wielkości majątek. W pierwszej połowie XIX w. należał do Korbutów herbu Korczak, następnie, zapewne po kądzieli, przeszedł do rodziny «Lej». Autor opisuje drewniany dwór z początku XIX w. z portykiem i zamieszcza jego zdjęcie z 1915 r.
 
 Aftanazy powołuje się na: Pawłowicz 1888; Uruski 1910; Boniecki, t. 14; *Polski Słownik Biograficzny*, t. 16.

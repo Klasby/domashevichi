@@ -8,6 +8,8 @@ weight: 4
 
 {{< fig src="/img/aftanazy-1915.jpg" cap="达马舍维奇庄园宅邸正面，1915年。引自 R. Aftanazy《Dzieje rezydencji…》第2卷，图294。" >}}
 
+{{< fig src="/img/aftanazy-mapa.jpg" cap="书中地图：巴拉诺维奇以北的达马舍维奇（Domaszewicze），以及该卷所述的周边庄园（Kroszyn、Kołdyczew、Worończa、Lachowicze 等）。地图局部，引自 R. Aftanazy《Dzieje rezydencji…》第2卷。" >}}
+
 一座中等规模的庄园。19世纪上半叶属于科尔恰克纹章的科尔布特家族，后来很可能经由女系转归“Lej”家族。作者描述了这座19世纪初带门廊的木结构宅邸，并刊有其1915年的照片。
 
 阿夫塔纳齐引用的文献：Pawłowicz 1888; Uruski 1910; Boniecki, 第14卷; *Polski Słownik Biograficzny*, 第16卷。

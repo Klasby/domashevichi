@@ -8,6 +8,8 @@ weight: 4
 
 {{< fig src="/img/aftanazy-1915.jpg" cap="بيت ضيعة داماشيفيتشي من الواجهة، 1915. من كتاب R. Aftanazy، *Dzieje rezydencji…*، المجلد 2، الصورة 294." >}}
 
+{{< fig src="/img/aftanazy-mapa.jpg" cap="خريطة من الكتاب: داماشيفيتشي (Domaszewicze) شمال بارانافيتشي، بين الضياع الأخرى الموصوفة في المجلد (Kroszyn وKołdyczew وWorończa وLachowicze وغيرها). جزء من الخريطة في R. Aftanazy، *Dzieje rezydencji…*، المجلد 2." >}}
+
 ضيعة متوسطة الحجم. كانت في النصف الأول من القرن التاسع عشر لآل كوربوت من شعار كورتشاك، ثم انتقلت، على الأرجح عبر خط الإناث، إلى عائلة «Lej». يصف المؤلف القصر الخشبي ذا الرواق من مطلع القرن التاسع عشر وينشر صورته من عام 1915.
 
 يستند أفتانازي إلى: Pawłowicz 1888؛ Uruski 1910؛ Boniecki، المجلد 14؛ *Polski Słownik Biograficzny*، المجلد 16.

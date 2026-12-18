@@ -8,6 +8,8 @@ weight: 4
 
 {{< fig src="/img/aftanazy-1915.jpg" cap="The Damashevichy manor house from the front, 1915. From R. Aftanazy, *Dzieje rezydencji…*, vol. 2, fig. 294." >}}
 
+{{< fig src="/img/aftanazy-mapa.jpg" cap="Map from the book: Damashevichy (Domaszewicze), north of Baranavichy, among other estates described in the volume (Kroszyn, Kołdyczew, Worończa, Lachowicze and others). Detail of the map in R. Aftanazy, *Dzieje rezydencji…*, vol. 2." >}}
+
 A medium-sized estate. In the first half of the 19th century it belonged to the Korbuts of the Korczak coat of arms, and later, probably through the female line, it passed to the «Lej» family. The author describes the early 19th-century wooden manor house with a portico and includes a photograph of it from 1915.
 
 Aftanazy cites: Pawłowicz 1888; Uruski 1910; Boniecki, vol. 14; *Polski Słownik Biograficzny*, vol. 16.

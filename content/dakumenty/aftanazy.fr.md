@@ -8,6 +8,8 @@ weight: 4
 
 {{< fig src="/img/aftanazy-1915.jpg" cap="Le manoir de Damachevitchy, vue de face, 1915. D'après R. Aftanazy, *Dzieje rezydencji…*, t. 2, ill. 294." >}}
 
+{{< fig src="/img/aftanazy-mapa.jpg" cap="Carte du livre : Damachevitchy (Domaszewicze), au nord de Baranavitchy, parmi d’autres domaines décrits dans le volume (Kroszyn, Kołdyczew, Worończa, Lachowicze, etc.). Extrait de la carte de R. Aftanazy, *Dzieje rezydencji…*, t. 2." >}}
+
 Un domaine de taille moyenne. Dans la première moitié du XIXe siècle, il appartenait aux Korbut, armoiries Korczak, puis passa, sans doute par les femmes, à la famille « Lej ». L'auteur décrit le manoir en bois du début du XIXe siècle à portique et en publie une photographie de 1915.
 
 Aftanazy cite : Pawłowicz 1888 ; Uruski 1910 ; Boniecki, t. 14 ; *Polski Słownik Biograficzny*, t. 16.

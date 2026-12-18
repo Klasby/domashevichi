@@ -8,6 +8,8 @@ weight: 4
 
 {{< fig src="/img/aftanazy-1915.jpg" cap="Damaševičių dvaras iš priekio, 1915 m. Iš knygos: R. Aftanazy, *Dzieje rezydencji…*, t. 2, il. 294." >}}
 
+{{< fig src="/img/aftanazy-mapa.jpg" cap="Schema iš knygos: Damaševičiai (Domaszewicze) – į šiaurę nuo Baranovičių, tarp kitų tome aprašytų dvarų (Krošinas, Koldyčevas, Voronča, Liachovičiai ir kt.). Žemėlapio fragmentas iš: R. Aftanazy, *Dzieje rezydencji…*, t. 2." >}}
+
 Vidutinio dydžio dvaras. XIX a. pirmojoje pusėje priklausė Korčako herbo Korbutams, vėliau, tikriausiai per moterišką liniją, perėjo «Lej» giminei. Autorius aprašo XIX a. pradžios medinį dvaro namą su portiku ir pateikia jo 1915 m. nuotrauką.
 
 Aftanazis remiasi: Pawłowicz 1888; Uruski 1910; Boniecki, t. 14; *Polski Słownik Biograficzny*, t. 16.
