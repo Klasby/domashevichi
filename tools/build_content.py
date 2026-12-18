@@ -12,7 +12,8 @@ def w(path,text):
 def born_md(l):
     import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); from tree_i18n import BORN,BORN_IDS
     h,src,names=BORN[l]
-    return f'## {h}\n\n<p class="born-note">{src}</p>\n\n{{{{< born >}}}}\n\n'
+    import tr_resid
+    return f'## {h}\n\n<p class="born-note">{tr_resid.NOTE[l]} {src}</p>\n\n{{{{< born >}}}}\n'
 for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     l=os.path.basename(f)[:-3]
     sp=importlib.util.spec_from_file_location(l,f); m=importlib.util.module_from_spec(sp); sp.loader.exec_module(m); D=m.D
@@ -80,8 +81,8 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     tr=TR[l]
     for k in ['search','parents','spouses','children','siblings','grand','root','surnames','people','none','check']: D['i18n']['tree_'+k]=tr[k]
     t,d,body=D['zhychary']
-    rest=body.split('\n\n',1)[1] if '\n\n' in body else ''
-    w(f'{C}/zhychary.{l}.md', fm(title=t,description=d)+'\n'+born_md(l)+loc(l,__import__('tr_mysh1841').resid(l).lstrip('\n')+'\n'+rest.lstrip('\n')))
+    import tr_resid; tr_resid.write(ROOT,l,D); D['i18n']['source']=D['i18n'].get('source') or tr_resid.SRC_H[l]
+    w(f'{C}/zhychary.{l}.md', fm(title=t,description=d)+'\n'+born_md(l))
     t,d,body=D['pra-praekt']; w(f'{C}/pra-praekt.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body))
     import tr_zvychai; t,d,body=tr_zvychai.page(l); w(f'{C}/zvychai.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body))
     w(f'{ROOT}/i18n/{l}.toml', ''.join(f'{k} = {json.dumps(v,ensure_ascii=False)}\n' for k,v in {**D['i18n'],**__import__('tr_tlf').keys(l),**__import__('tr_zvychai').keys(l)}.items()))
