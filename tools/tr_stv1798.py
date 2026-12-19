@@ -40,13 +40,14 @@ def row(r,img):
 def card(l):
     t,d,tag,intro,hb,hd,note,img,_=T[l]
     rb='\n'.join(row(r,img) for r in B); rd='\n'.join(row(r,img) for r in D)
-    return t,d,f'<span class="tag">{tag}</span> {BIB}.\n\n{intro}\n\n### {hb}\n\n{rb}\n\n### {hd}\n\n{rd}\n\n*{note}*\n'
+    import tr_stv_area
+    return t,d,f'<span class="tag">{tag}</span> {BIB}.\n\n{intro}\n\n### {hb}\n\n{rb}\n\n### {hd}\n\n{rd}\n\n*{note} {N2[l]}*\n'+tr_stv_area.section(l)
 # Жыхары: (be, лацінка/польская форма, роля, год, узрост)
 P=[('Станіслаў і Кацярына Буйкі','Stanisław and Katarzyna Bujko','p','1798',None),
 ('Стэфан Буйка','Stefan Bujko','c','1798',None),
 ('Станіслаў і Кацярына (з Тараевічаў) Буйкі','Stanisław and Katarzyna (née Tarajewicz) Bujko','p','1801',None),('Альжбета Буйка','Elżbieta Bujko','c','1801',None),
 ('Рыгор і Барбара Галубіцкія','Grzegorz and Barbara Hołubicki','p','1799',None),('Уршуля Галубіцкая','Urszula Hołubicka','c','1799',None),
-('Юзэф і Альжбета Ліноўскія','Józef and Elżbieta Linowski','p','1799',None),('Кацярына Ліноўская','Katarzyna Linowska','c','1799',None),
+('Юзэф і Альжбета Ліноўскія (?)','Józef and Elżbieta Linowski (?)','p','1799',None),('Кацярына Ліноўская','Katarzyna Linowska','c','1799',None),
 ('Міхал і Марыяна Бродоўскія','Michał and Marianna Brodowski','p','1799',None),('Міхал Бродоўскі','Michał Brodowski','c','1799',None),
 ('Юзэф і Ганна Плаўскія','Józef and Anna Pławski','p','1800',None),('Антоні Плаўскі','Antoni Pławski','c','1800',None),
 ('Міхал Русакоўскі і Тэрэза Галатоўнёўна (?)','Michał Rusakowski and Teresa Hołotowniówna (?)','p','1801',None),('Тэадор Русакоўскі','Teodor Rusakowski','c','1801',None),
@@ -82,3 +83,16 @@ def people(l):
         info=f'{R_[r]} {y}'+(f', {AGE[l].format(a)}' if a else '')
         out.append((nm,info)); i+=1
     return out
+
+N2={'be':'Запіс 28.IV.1799 (Кацярына Ліноўская) у другой копіі кнігі (здымак 214) аднесены да Дурнёвічаў.',
+'ru':'Запись 28.IV.1799 (Екатерина Линовская) во второй копии книги (снимок 214) отнесена к Дурневичам.',
+'uk':'Запис 28.IV.1799 (Катерина Ліновська) у другій копії книги (знімок 214) віднесено до Дурневичів.',
+'pl':'Wpis z 28.IV.1799 (Katarzyna Linowska) w drugiej kopii księgi (skan 214) przypisano do Durniewicz.',
+'lt':'1799-04-28 įrašas (Kotryna Linovska) antroje knygos kopijoje (vaizdas 214) priskirtas Durnevičiams.',
+'en':'In the second copy of the book (image 214) the entry of 28.IV.1799 (Katarzyna Linowska) is assigned to Durniewicze.',
+'es':'En la segunda copia del libro (imagen 214) la partida del 28.IV.1799 (Katarzyna Linowska) figura en Durniewicze.',
+'de':'In der zweiten Abschrift (Aufnahme 214) steht der Eintrag vom 28.IV.1799 (Katarzyna Linowska) unter Durniewicze.',
+'fr':"Dans la seconde copie du registre (image 214), l'acte du 28.IV.1799 (Katarzyna Linowska) est rattaché à Durniewicze.",
+'ja':'1799年4月28日の記録（カタジナ・リノフスカ）は、もう一方の写し（画像214）ではドゥルニェヴィチェとされている。',
+'zh':'1799年4月28日的记录（卡塔日娜·利诺夫斯卡）在另一份副本（图像214）中记在杜尔涅维奇村名下。',
+'ar':'في النسخة الثانية من السجل (الصورة 214) يُنسب قيد 28.IV.1799 (كاتاجينا لينوفسكا) إلى دورنيفيتشه.'}
