@@ -7,6 +7,8 @@ weight: 6
 
 <span class="tag">Registro parroquial</span> Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084.
 
+**Parte inaccesible.** Los registros de la iglesia católica de Stvolovichy de 1797–1798 (FamilySearch: Volume 604-11/27, pp. 521–549) están en la película DGS 007761994, pero no pueden consultarse desde casa: FamilySearch muestra estas imágenes solo en sus centros (en Vilna — Ateities g. 83) y en bibliotecas afiliadas. Estas páginas aún no se han revisado.
+
 Registros de la iglesia parroquial católica de Stvolovichy (distrito de Novogrúdok, decanato de Slonim) desde el 1 de septiembre de 1798. Bautizaron el vicario Mateusz Ułatowski, el párroco Ignacy Staszewski y, en 1800–1801, Dominik Chrzczonowicz. Abajo, todas las partidas halladas de Damashevichy (fecha, traducción y texto original en latín):
 
 ### Bautismos

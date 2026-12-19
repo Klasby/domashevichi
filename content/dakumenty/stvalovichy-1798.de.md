@@ -7,6 +7,8 @@ weight: 6
 
 <span class="tag">Kirchenbuch</span> Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084.
 
+**Nicht zugänglicher Teil.** Die Kirchenbücher von Stwolowitschy für 1797–1798 (FamilySearch: Volume 604-11/27, S. 521–549) liegen auf dem Film DGS 007761994, lassen sich aber nicht von zu Hause ansehen: FamilySearch zeigt diese Aufnahmen nur in seinen Zentren (in Vilnius — Ateities g. 83) und in Partnerbibliotheken. Diese Seiten sind noch nicht durchgesehen.
+
 Matrikeln der römisch-katholischen Pfarrkirche Stwolowitschi (Kreis Nowogrudok, Dekanat Slonim) ab 1. September 1798. Getauft haben Vikar Mateusz Ułatowski, Pfarrer Ignacy Staszewski und 1800–1801 Dominik Chrzczonowicz. Unten alle gefundenen Einträge aus Damaschewitschi (Datum, Übersetzung und lateinischer Originaltext):
 
 ### Taufen

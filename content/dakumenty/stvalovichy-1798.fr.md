@@ -7,6 +7,8 @@ weight: 6
 
 <span class="tag">Registre paroissial</span> Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084.
 
+**Partie inaccessible.** Les registres de l’église catholique de Stvolovitchy pour 1797–1798 (FamilySearch : Volume 604-11/27, p. 521–549) se trouvent sur le film DGS 007761994, mais ils ne sont pas consultables à domicile : FamilySearch ne montre ces images que dans ses centres (à Vilnius — Ateities g. 83) et dans les bibliothèques affiliées. Ces pages n’ont pas encore été examinées.
+
 Registres de l'église paroissiale catholique de Stvolovitchi (district de Novogroudok, doyenné de Slonim) à partir du 1er septembre 1798. Baptêmes par le vicaire Mateusz Ułatowski, le curé Ignacy Staszewski et, en 1800–1801, Dominik Chrzczonowicz. Ci-dessous, tous les actes trouvés pour Damachevitchy (date, traduction et texte latin original) :
 
 ### Baptêmes

@@ -7,6 +7,8 @@ weight: 6
 
 <span class="tag">Metrikų knyga</span> Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084.
 
+**Neprieinama dalis.** Stvalovičių bažnyčios 1797–1798 m. metrikos (FamilySearch: Volume 604-11/27, p. 521–549) yra filme DGS 007761994, bet iš namų jų nepažiūrėsi: FamilySearch šiuos vaizdus rodo tik savo centruose (Vilniuje — Ateities g. 83) ir filialų bibliotekose. Šie puslapiai dar neperžiūrėti.
+
 Stalovičių Romos katalikų parapinės bažnyčios (Naugarduko apskr., Slonimo dekanatas) metrikos nuo 1798 m. rugsėjo 1 d. Krikštijo vikaras Motiejus Ulatovskis, klebonas Ignotas Staševskis, 1800–1801 m. — Dominykas Chščonovičius. Žemiau — visi rasti įrašai iš Damaševičių (data, vertimas ir originalus lotyniškas tekstas):
 
 ### Krikštai

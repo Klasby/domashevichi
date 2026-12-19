@@ -13,3 +13,5 @@ weight: 6
 - **8.IV.1801** · 洗礼 — **ダマシェヴィチ.** 1801年4月8日。私、同人（イグナツィ・デニセヴィチ — A・クラチコ注）は、正式な夫婦バジリ・キシラチ(?)とクリスティナの娘カタジナに洗礼を授けた。代父母はイェジ・キルジュクとクリスティナ・ボロヴァ(?)。 · [画像 672](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9M-1SCW-5) · [画像 668](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9M-1SCQ-W)<br><span class="orig">ラテン語原文: «Anno 1801 die 8 Aprilis Ego idem baptizavi Infantem nomine Catharinam filiam Basilii Kiślacz (?) et Christinae LLC. Levantes Georgius Kirdziuk et Christina Borowa (?)»</span>
 
 *(?) は読みが不確かな箇所。1799年の結婚は簿冊の写し2部の両方に記載。1801年に洗礼を受けたカタジナの両親バジリ・キシラチ(?)とクリスティナは、1799年に結婚した夫婦とみられる。*
+
+**閲覧できない部分。** ノヴァヤ・ムイシュ教会の1797年の記録のもう一つの写し（FamilySearch: Volume 604-11/27、375–385頁）はフィルム DGS 007761994 にあるが、自宅からは見られない。FamilySearch はこれらの画像を自らのセンター（ヴィリニュスでは Ateities g. 83）と提携図書館でのみ公開している。これらの頁はまだ調べていない。1797年のもう一つの写し（DGS 007790322、100–105頁）は調査済みで、ダマシェヴィチは見当たらない。

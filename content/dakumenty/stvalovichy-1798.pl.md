@@ -7,6 +7,8 @@ weight: 6
 
 <span class="tag">Księga metrykalna</span> Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084.
 
+**Część niedostępna.** Metryki kościoła w Stwołowiczach za lata 1797–1798 (FamilySearch: Volume 604-11/27, s. 521–549) znajdują się na filmie DGS 007761994, ale nie można ich obejrzeć z domu: FamilySearch udostępnia te skany tylko w swoich centrach (w Wilnie — Ateities g. 83) i w bibliotekach afiliowanych. Te strony nie zostały jeszcze przejrzane.
+
 Metryki rzymskokatolickiego kościoła parafialnego w Stwołowiczach (powiat nowogródzki, dekanat słonimski) od 1 września 1798 r. Chrzcili wikariusz Mateusz Ułatowski, proboszcz Ignacy Staszewski, w latach 1800–1801 — Dominik Chrzczonowicz. Poniżej wszystkie odnalezione wpisy z Domaszewicz (data, przekład i oryginalny tekst łaciński):
 
 ### Chrzty

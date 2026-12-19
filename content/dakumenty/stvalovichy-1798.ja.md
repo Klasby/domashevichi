@@ -7,6 +7,8 @@ weight: 6
 
 <span class="tag">教区簿冊</span> Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084.
 
+**閲覧できない部分。** ストヴァロヴィチ教会の1797–1798年の記録（FamilySearch: Volume 604-11/27、521–549頁）はフィルム DGS 007761994 にあるが、自宅からは見られない。FamilySearch はこれらの画像を自らのセンター（ヴィリニュスでは Ateities g. 83）と提携図書館でのみ公開している。これらの頁はまだ調べていない。
+
 1798年9月1日以降のストヴォロヴィチ・ローマカトリック教区教会（ノヴォグルドク郡、スロニム首席司祭区）の記録。洗礼を授けたのは助任司祭マテウシュ・ウワトフスキ、主任司祭イグナツィ・スタシェフスキ、1800–1801年はドミニク・フシチョノヴィチ。以下はダマシェヴィチ関係の全記録（日付、翻訳、ラテン語原文）：
 
 ### 洗礼

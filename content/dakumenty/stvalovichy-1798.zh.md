@@ -7,6 +7,8 @@ weight: 6
 
 <span class="tag">教区登记簿</span> Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084.
 
+**无法查阅的部分。** 斯特沃洛维奇天主教堂1797–1798年的登记簿（FamilySearch：Volume 604-11/27，第521–549页）在胶片 DGS 007761994 上，但无法在家查看：FamilySearch 仅在其中心（维尔纽斯：Ateities g. 83）和附属图书馆提供这些影像。这些页面尚未查阅。
+
 斯托沃洛维奇罗马天主教堂区教堂（新格鲁多克县、斯洛尼姆总铎区）自1798年9月1日起的登记。施洗者为副本堂马特乌什·乌瓦托夫斯基、本堂伊格纳齐·斯塔舍夫斯基，1800–1801年为多米尼克·赫什乔诺维奇。以下为全部查到的达马舍维奇记录（日期、译文及拉丁文原文）：
 
 ### 洗礼
