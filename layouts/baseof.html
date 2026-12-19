@@ -11,7 +11,7 @@
 <body>
 <header class="site-header"><div class="wrap header-row">
 <a class="logo" href="{{ "/" | relLangURL }}">{{ site.Title }}</a>
-<nav class="main-nav">{{ $p := .RelPermalink }}{{ range slice "historyja:nav_history" "uladalniki:nav_owners" "zhychary:nav_residents" "zvychai:nav_customs" "dakumenty:nav_documents" "krynicy:nav_sources" "foto:nav_photos" "pra-praekt:nav_about" }}{{ $x := split . ":" }}{{ $u := printf "/%s/" (index $x 0) | relLangURL }}<a href="{{ $u }}"{{ if hasPrefix $p $u }} class="on"{{ end }}>{{ i18n (index $x 1) }}</a>{{ end }}</nav>
+<nav class="main-nav">{{ $p := .RelPermalink }}{{ range slice "historyja:nav_history" "padzei:nav_events" "uladalniki:nav_owners" "zhychary:nav_residents" "zvychai:nav_customs" "dakumenty:nav_documents" "krynicy:nav_sources" "foto:nav_photos" "pra-praekt:nav_about" }}{{ $x := split . ":" }}{{ $u := printf "/%s/" (index $x 0) | relLangURL }}<a href="{{ $u }}"{{ if hasPrefix $p $u }} class="on"{{ end }}>{{ i18n (index $x 1) }}</a>{{ end }}</nav>
 {{ partial "lang-switcher.html" . }}
 </div></header>
 <main class="wrap">{{ block "main" . }}{{ end }}</main>

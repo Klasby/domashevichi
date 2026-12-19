@@ -146,3 +146,4 @@ html{scroll-padding-top:calc(var(--hdr,4.5rem) + .75rem)}
 .timeline .tl-t{font-size:1.05rem;margin:.05rem 0 .1rem}
 .tl-body{padding-top:.5rem}
 .timeline li:has(>.tl-d){padding-bottom:1rem}
+@media(min-width:1000px){.site-header .wrap{max-width:72rem}}

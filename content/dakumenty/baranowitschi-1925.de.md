@@ -8,8 +8,4 @@ weight: 11
 
 Amtliche deutsche Darstellung (nach Unterlagen des Reichsarchivs) der Kämpfe bei Baranowitschi im Sommer 1916, bearbeitet von Major Walther Vogel. Damaschewitschi selbst wird im Buch nicht erwähnt; es geht um die Schlacht in der Umgebung des Dorfes.
 
-- Am 13. Juni 1916 gegen 5 Uhr früh eröffnete die russische Artillerie das Feuer auf die Stellungen der 4. Landwehr-Division (Schlesier, Führer: General v. König) an der Schtschara.
-- Nach etwa zwölfstündigem Trommelfeuer griffen gegen 7 Uhr abends die 1. und 2. Grenadier-Division in acht Wellen an – Ziel: Durchbruch und Stoß auf Baranowitschi.
-- Der Angriff wurde abgewiesen; in der deutschen Darstellung heißt der Tag „Schlacht von Stolowitschi“.
-
-{{< fig src="/img/stolowitschi-1916-skizze4.jpg" cap="Karte aus dem Buch (Skizze 4): deutsche und russische Stellungen zwischen Stolowitschi, Tortschitzy, Michalowo und Dubrowna. Damaschewitschi liegt westlich von Stolowitschi, außerhalb der Karte." >}}
+Die Schlacht ausführlich, mit der Karte aus dem Buch: [Der Erste Weltkrieg: die Front bei Damaschewitschi (1915–1918)](/de/padzei/1915-1918-front/).

@@ -8,8 +8,4 @@ weight: 11
 
 Niemieckie wydawnictwo oficjalne (na podstawie akt Reichsarchiv) o walkach pod Baranowiczami latem 1916. Autor — mjr Walther Vogel. Same Domaszewicze w książce nie występują; chodzi o bitwę w okolicy wsi.
 
-- 13 czerwca 1916 ok. 5 rano rosyjska artyleria rozpoczęła ostrzał pozycji niemieckiej 4. Dywizji Landwehry (Ślązacy, dowódca — gen. von König) nad Szczarą.
-- Po ok. 12 godzinach ognia, ok. 7 wieczorem, 1. i 2. Dywizja Grenadierów ruszyły do ataku ośmioma falami. Celem było przełamanie frontu i wyjście na Baranowicze.
-- Atak odparto. W historiografii niemieckiej ten dzień nazywa się „bitwą pod Stwołowiczami” (Schlacht von Stolowitschi).
-
-{{< fig src="/img/stolowitschi-1916-skizze4.jpg" cap="Mapa z książki (Skizze 4): pozycje niemieckie i rosyjskie między Stwołowiczami, Torczycami, Michałowem i Dubrówną. Domaszewicze leżą na zachód od Stwołowicz, poza mapą." >}}
+Szczegółowo o bitwie i mapa z książki — na stronie [I wojna światowa: front pod Domaszewiczami (1915–1918)](/pl/padzei/1915-1918-front/).

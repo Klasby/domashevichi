@@ -22,6 +22,19 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     KEYS=[1800,1850,1875,1877,1895,1915,1924]
     items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]+[(k,y,t,__import__('tr_parks').src(l)) for k,y,t in __import__('tr_parks').T[l]['e']]+[(1881,'1881',__import__('tr_sgkp').TL[l],__import__('tr_sgkp').src(l))]+[(1841,'1841',__import__('tr_mysh1841').tl(l),__import__('tr_mysh1841').src(l))]+[(1859,'1859',__import__('tr_snm1859').tl(l),__import__('tr_snm1859').src(l))]+__import__('tr_area').items(l)+[(k,y,t,s) for k,y,t,s,sc in __import__('tr_area2').items(l)]+[(1916.5,__import__('tr_baran').tl(l)[0],__import__('tr_baran').tl(l)[1],__import__('tr_baran').src(l))]+__import__('tr_zyskar').items(l)
     items.sort(key=lambda x:x[0])
+    # Разьдзел «Падзеі»: артыкулы з поўнымі тэкстамі; у храналёгіі — коратка + спасылка
+    import tr_padzei as PZ, tr_zyskar as ZY, tr_baran as BR
+    full={k:(y,__import__('tr_titles').title(l,k),t,s) for k,y,t,s in items}
+    zc=ZY.C[l][3]; zh=PZ.G[l][3]
+    def zblock(sec,idx,ps): return f'## {zh}\n\n'+''.join(f'- {zc[sec][2][i]}\n' for i in idx)+'\n{{< src >}}'+ZY.src(l,*ps)+'{{< /src >}}'
+    bt=BR.T[l]
+    EXTRA={'zy_stv':zblock(0,[0,1,2,3],(340,341)),'zy_1771':zblock(0,[4],(340,341)),'zy_bar':zblock(2,[0,1,2,3],(333,)),
+      'vogel':f'## {bt[3]}\n\n'+''.join(f'- {b}\n' for b in bt[6])+f'\n{{{{< fig src="{BR.IMG}" cap={json.dumps(bt[7],ensure_ascii=False)} >}}}}\n\n{{{{< src >}}}}'+BR.src(l)+'{{< /src >}}'}
+    pt,pintro=PZ.index(l); w(f'{C}/padzei/_index.{l}.md', fm(title=pt)+'\n'+loc(l,pintro)+'\n')
+    for slug,wt,ks,ex in PZ.ART:
+        t,d,body=PZ.article(l,slug,full,EXTRA)
+        w(f'{C}/padzei/{slug}.{l}.md', fm(title=t,description=d,weight=wt)+'\n'+loc(l,body))
+    items=[(k,y,(PZ.SHORT[k][l] if k in PZ.SHORT else t)+(' '+PZ.link(l,PZ.KEY2ART[k]) if k in PZ.KEY2ART else ''),s) for k,y,t,s in items]
     AREA={1916.5}|__import__('tr_area').KEYS|__import__('tr_area2').KEYS|__import__('tr_zyskar').KEYS
     tl='\n'.join(f'{{{{< tl y={json.dumps(y,ensure_ascii=False)} t={json.dumps(__import__('tr_titles').title(l,k),ensure_ascii=False)} scope="{"a" if k in AREA else "v"}" src={json.dumps(loc(l,s),ensure_ascii=False)} >}}}}{loc(l,t)}{{{{< /tl >}}}}' for k,y,t,s in items)
     w(f'{C}/historyja.{l}.md', fm(title=D['hist'][0],description=D['hist'][1])+'\n'+loc(l,D['hist'][2])+'\n\n{{< tlfilter >}}\n\n<ul class="timeline">\n'+tl+'\n</ul>\n')
@@ -49,6 +62,7 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
             body=f'<span class="tag">{tag}</span> {X2.SPIS}.\n\n{intro}\n\n| {h1} | {h2} | {h3} |\n|---|---|---|\n'+''.join(f'| {a} | {b} | {c} |\n' for a,b,c in X2.ROWS)+f'\n*{note}*\n'
             w(f'{C}/dakumenty/spis-szlachty-1992.{l}.md', fm(title=t,description=dsc,weight=8)+'\n'+body)
             import tr_baran; t,dsc,body=tr_baran.card(l)
+            body=body.split('\n- ',1)[0].rstrip()+'\n\n'+__import__('tr_padzei').G[l][4]+' ['+__import__('tr_padzei').A['1915-1918-front'][l][0]+'](/padzei/1915-1918-front/).\n'
             w(f'{C}/dakumenty/baranowitschi-1925.{l}.md', fm(title=t,description=dsc,weight=11)+'\n'+loc(l,body))
             import tr_sgkp; t,dsc,body=tr_sgkp.card(l)
             w(f'{C}/dakumenty/sgkp-1881.{l}.md', fm(title=t,description=dsc,weight=10)+'\n'+loc(l,body))
@@ -94,7 +108,7 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     w(f'{C}/zhychary.{l}.md', fm(title=t,description=d)+'\n'+born_md(l))
     t,d,body=D['pra-praekt']; w(f'{C}/pra-praekt.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body))
     import tr_zvychai; t,d,body=tr_zvychai.page(l); w(f'{C}/zvychai.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body.rstrip()+'\n'+__import__('tr_zyskar').zvychai(l)))
-    w(f'{ROOT}/i18n/{l}.toml', ''.join(f'{k} = {json.dumps(v,ensure_ascii=False)}\n' for k,v in {**D['i18n'],**__import__('tr_tlf').keys(l),**__import__('tr_zvychai').keys(l),'nav_sources':__import__('tr_krynicy').H[l]['title']}.items()))
+    w(f'{ROOT}/i18n/{l}.toml', ''.join(f'{k} = {json.dumps(v,ensure_ascii=False)}\n' for k,v in {**D['i18n'],**__import__('tr_tlf').keys(l),**__import__('tr_zvychai').keys(l),'nav_sources':__import__('tr_krynicy').H[l]['title'],'nav_events':__import__('tr_padzei').G[l][0]}.items()))
     print(l,'ok')
 # Старонка «Крыніцы» (зьбіраецца з першых радкоў старонак у content/dakumenty)
 import tr_krynicy
