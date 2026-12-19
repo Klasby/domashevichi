@@ -92,3 +92,9 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     import tr_zvychai; t,d,body=tr_zvychai.page(l); w(f'{C}/zvychai.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body))
     w(f'{ROOT}/i18n/{l}.toml', ''.join(f'{k} = {json.dumps(v,ensure_ascii=False)}\n' for k,v in {**D['i18n'],**__import__('tr_tlf').keys(l),**__import__('tr_zvychai').keys(l)}.items()))
     print(l,'ok')
+# Старонка «Крыніцы» (зьбіраецца з першых радкоў старонак у content/dakumenty)
+import tr_krynicy
+for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
+    l=os.path.basename(f)[:-3]
+    t,dsc,body=tr_krynicy.page(l,C)
+    w(f'{C}/krynicy.{l}.md', fm(title=t,description=dsc)+'\n'+loc(l,body))
