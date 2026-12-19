@@ -37,6 +37,10 @@ description: "本站使用的全部信息来源"
 
 - **二俄里地图，图幅XIX-20（1913）**: 俄罗斯帝国军用地形图，每英寸2俄里（1:84 000），图幅XIX-20“明斯克省，新格鲁多克县和斯卢茨克县”。1913年9月印制（“Печатано в IX-1913 г.”）。. — [详情](/zh/dakumenty/karta-1913/)
 
+## 其他
+
+- Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084. — [详情](/zh/dakumenty/stvalovichy-1798/)
+
 ## 家族资料
 
 - 阿利亚克桑德尔·克拉奇科家族的家谱——[居民](/zh/zhychary/)名单的来源。

@@ -37,6 +37,10 @@ Aquí se reúnen todas las fuentes en las que se basa el sitio. Cada hecho, nomb
 
 - Mapa topográfico militar del Imperio ruso, 2 verstas por pulgada (1:84 000), hoja XIX-20 «Gobernación de Minsk, distritos de Novogrudok y Slutsk». Impreso en septiembre de 1913 («Печатано в IX-1913 г.»). — [detalles](/es/dakumenty/karta-1913/)
 
+## Otros
+
+- Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084. — [detalles](/es/dakumenty/stvalovichy-1798/)
+
 ## Fuentes familiares
 
 - El árbol genealógico de la familia de Aliaksandr Klachko: fuente de la lista de [habitantes](/es/zhychary/).

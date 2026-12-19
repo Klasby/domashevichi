@@ -20,7 +20,7 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     w(f'{C}/_index.{l}.md', fm(title=D['site'])+'\n'+loc(l,D['home']))
     import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra as X
     KEYS=[1800,1850,1875,1877,1895,1915,1924]
-    items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]+[(k,y,t,__import__('tr_parks').src(l)) for k,y,t in __import__('tr_parks').T[l]['e']]+[(1881,'1881',__import__('tr_sgkp').TL[l],__import__('tr_sgkp').src(l))]+[(1841,'1841',__import__('tr_mysh1841').tl(l),__import__('tr_mysh1841').src(l))]+[(1859,'1859',__import__('tr_snm1859').tl(l),__import__('tr_snm1859').src(l))]+__import__('tr_area').items(l)+[(k,y,t,s) for k,y,t,s,sc in __import__('tr_area2').items(l)]+[(1916.5,__import__('tr_baran').tl(l)[0],__import__('tr_baran').tl(l)[1],__import__('tr_baran').src(l))]+__import__('tr_zyskar').items(l)
+    items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]+[(k,y,t,__import__('tr_parks').src(l)) for k,y,t in __import__('tr_parks').T[l]['e']]+[(1881,'1881',__import__('tr_sgkp').TL[l],__import__('tr_sgkp').src(l))]+[(1798,'1798–1801',__import__('tr_stv1798').tl(l),__import__('tr_stv1798').src(l))]+[(1841,'1841',__import__('tr_mysh1841').tl(l),__import__('tr_mysh1841').src(l))]+[(1859,'1859',__import__('tr_snm1859').tl(l),__import__('tr_snm1859').src(l))]+__import__('tr_area').items(l)+[(k,y,t,s) for k,y,t,s,sc in __import__('tr_area2').items(l)]+[(1916.5,__import__('tr_baran').tl(l)[0],__import__('tr_baran').tl(l)[1],__import__('tr_baran').src(l))]+__import__('tr_zyskar').items(l)
     items.sort(key=lambda x:x[0])
     # Разьдзел «Падзеі»: артыкулы з поўнымі тэкстамі; у храналёгіі — коратка + спасылка
     import tr_padzei as PZ, tr_zyskar as ZY, tr_baran as BR
@@ -66,6 +66,8 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
             w(f'{C}/dakumenty/baranowitschi-1925.{l}.md', fm(title=t,description=dsc,weight=11)+'\n'+loc(l,body))
             import tr_sgkp; t,dsc,body=tr_sgkp.card(l)
             w(f'{C}/dakumenty/sgkp-1881.{l}.md', fm(title=t,description=dsc,weight=10)+'\n'+loc(l,body))
+            import tr_stv1798; t,dsc,body=tr_stv1798.card(l)
+            w(f'{C}/dakumenty/stvalovichy-1798.{l}.md', fm(title=t,description=dsc,weight=6)+'\n'+loc(l,body))
             import tr_mysh1841; t,dsc,body=tr_mysh1841.card(l)
             w(f'{C}/dakumenty/myshch-1841.{l}.md', fm(title=t,description=dsc,weight=7)+'\n'+loc(l,body))
             import tr_snm1859; t,dsc,body=tr_snm1859.card(l)

@@ -37,6 +37,10 @@ Voici toutes les sources sur lesquelles repose le site. Chaque événement, nom 
 
 - Carte topographique militaire de l'Empire russe, 2 verstes au pouce (1:84 000), feuille XIX-20 « Gouvernement de Minsk, districts de Novogroudok et de Sloutsk ». Imprimée en septembre 1913 (« Печатано в IX-1913 г. »). — [détails](/fr/dakumenty/karta-1913/)
 
+## Autres
+
+- Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084. — [détails](/fr/dakumenty/stvalovichy-1798/)
+
 ## Sources familiales
 
 - L'arbre généalogique de la famille d'Aliaksandr Klachko — source de la liste des [habitants](/fr/zhychary/).

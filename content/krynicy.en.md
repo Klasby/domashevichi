@@ -37,6 +37,10 @@ All the sources the site is based on are collected here. Every event, name or nu
 
 - **Two-verst map, sheet XIX-20 (1913)**: Military topographic map of the Russian Empire, 2 versts to the inch (1:84,000), sheet XIX-20 “Minsk Governorate, Novogrudok and Slutsk districts”. Printed in September 1913 (“Печатано в IX-1913 г.”). — [details](/en/dakumenty/karta-1913/)
 
+## Other
+
+- Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084. — [details](/en/dakumenty/stvalovichy-1798/)
+
 ## Family sources
 
 - The family tree of Aliaksandr Klachko's family — the source for the list of [residents](/en/zhychary/).

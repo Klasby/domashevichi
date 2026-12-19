@@ -54,3 +54,4 @@ def title(l, k):
     return _T[k][LANGS.index(l)]
 
 import tr_zyskar as _Z; _T.update(_Z.titles())
+import tr_stv1798 as _S; _T.update(_S.titles())

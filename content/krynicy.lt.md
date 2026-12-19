@@ -37,6 +37,10 @@ description: "Visi svetainėje panaudoti informacijos šaltiniai"
 
 - **Dviejų varstų žemėlapis, lapas XIX-20 (1913)**: Rusijos imperijos karinis topografinis žemėlapis, 2 varstai colyje (1:84 000), lapas XIX-20 „Minsko gub., Naugarduko ir Slucko apskritys“. Išspausdintas 1913 m. rugsėjį („Печатано в IX-1913 г.“). — [plačiau](/lt/dakumenty/karta-1913/)
 
+## Kita
+
+- Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084. — [plačiau](/lt/dakumenty/stvalovichy-1798/)
+
 ## Šeimos šaltiniai
 
 - Aliaksandro Klačkos giminės genealoginis medis — [gyventojų](/lt/zhychary/) sąrašo šaltinis.

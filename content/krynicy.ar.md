@@ -37,6 +37,10 @@ description: "جميع مصادر المعلومات المستخدمة في ا�
 
 - خريطة طبوغرافية عسكرية للإمبراطورية الروسية، فرستان لكل بوصة (1:84000)، اللوحة XIX-20 «محافظة مينسك، قضاءا نوفوغرودوك وسلوتسك». طُبعت في سبتمبر 1913 («Печатано в IX-1913 г.»). — [التفاصيل](/ar/dakumenty/karta-1913/)
 
+## أخرى
+
+- Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084. — [التفاصيل](/ar/dakumenty/stvalovichy-1798/)
+
 ## مصادر عائلية
 
 - شجرة عائلة أليكساندر كلاتشكو — مصدر قائمة [السكان](/ar/zhychary/).

@@ -37,6 +37,10 @@ Hier sind alle Quellen gesammelt, auf denen die Website beruht. Jedes Ereignis, 
 
 - **Zweiwerst-Karte, Blatt XIX-20 (1913)**: Militärtopographische Karte des Russischen Reiches, 2 Werst pro Zoll (1:84 000), Blatt XIX-20 „Gouvernement Minsk, Kreise Nowogrudok und Sluzk“. Gedruckt im September 1913 („Печатано в IX-1913 г.“). — [mehr](/de/dakumenty/karta-1913/)
 
+## Sonstiges
+
+- Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084. — [mehr](/de/dakumenty/stvalovichy-1798/)
+
 ## Familienquellen
 
 - Der Stammbaum der Familie von Aliaksandr Klachko — Quelle für die Liste der [Einwohner](/de/zhychary/).

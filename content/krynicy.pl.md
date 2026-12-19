@@ -37,6 +37,10 @@ Tu zebrano wszystkie źródła, na których opiera się strona. Każde wydarzeni
 
 - **Mapa dwuwiorstowa, arkusz XIX-20 (1913)**: Rosyjska mapa wojskowo-topograficzna, 2 wiorsty na cal (1:84 000), arkusz XIX-20 „Gubernia mińska, powiaty nowogródzki i słucki”. Wydrukowana we wrześniu 1913 r. („Печатано в IX-1913 г.”). — [więcej](/pl/dakumenty/karta-1913/)
 
+## Inne
+
+- Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084. — [więcej](/pl/dakumenty/stvalovichy-1798/)
+
 ## Źródła rodzinne
 
 - Drzewo genealogiczne rodu Aleksandra Kłaczki — źródło dla listy [mieszkańców](/pl/zhychary/).

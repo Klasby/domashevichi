@@ -37,6 +37,10 @@ description: "サイトで使用したすべての情報源"
 
 - **2ヴェルスタ地図 図葉XIX-20（1913年）**: ロシア帝国の軍用地形図。1インチ＝2ヴェルスタ（1:84,000）、図葉XIX-20「ミンスク県 ノヴォグルドク郡・スルツク郡」。1913年9月印刷（「Печатано в IX-1913 г.」）。. — [詳細](/ja/dakumenty/karta-1913/)
 
+## その他
+
+- Metrica Baptisatorum, Matrimoniorum et Mortuorum Ecclesiae Parochialis Stvolovicensis, 1798–1801; FamilySearch, DGS 007791084. — [詳細](/ja/dakumenty/stvalovichy-1798/)
+
 ## 家族の資料
 
 - アリャクサンドル・クラチコ家の家系図 — [住民](/ja/zhychary/)一覧の出典。

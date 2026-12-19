@@ -65,6 +65,10 @@ def extra(l, D):
         else:
             info=f'{roles[r]}'; i+=1
         people.append({'n':flip_pair(name,l),'i':info,'r':refs,'s':k})
+    # 1798–1801, Сталовіцкі касьцёл
+    import tr_stv1798 as S
+    srcs.append({'t':S.T[l][0],'u':f'/{l}/dakumenty/stvalovichy-1798/'}); k=len(srcs)-1
+    for n_,inf in S.people(l): people.append({'n':flip_pair(n_,l),'i':inf,'s':k})
     # 1875 і 1938 — з тэксту старонкі «Жыхары»
     body=D['zhychary'][2].split('\n\n',1)[1]
     m=re.search(r'\*\*(.+?)\*\*\s*[,，—]?\s*(.+?)\s*—\s*\[[^\]]+\]\((/dakumenty/[^)]+)\)',body)
