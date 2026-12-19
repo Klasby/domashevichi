@@ -1,6 +1,6 @@
 ---
 title: "Kościół w Stwołowiczach, 1798–1801"
-description: "1798–1801: chrzty i zgony mieszkańców Domaszewicz w kościele stwołowickim"
+description: "1798–1801: metryki kościoła w Stwołowiczach"
 weight: 6
 ---
 

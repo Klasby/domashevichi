@@ -1,6 +1,6 @@
 ---
 title: "„Pamiać. Baranavičy. Baranavicki rajon“ (2000)"
-description: "Historisch-dokumentarische Chronik: Artikel über das Dorf und Listen der Gefallenen"
+description: "Chronik «Gedächtnis»: Dorf und Gefallene"
 weight: 7
 ---
 

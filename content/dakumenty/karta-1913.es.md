@@ -1,6 +1,6 @@
 ---
 title: "Mapa de dos verstas, hoja XIX-20 (1913)"
-description: "Damashevichy en el mapa de dos verstas de 1913"
+description: "Mapa de 1913"
 weight: 6
 ---
 

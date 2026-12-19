@@ -1,6 +1,6 @@
 ---
 title: "《Starinnye parki Baranovichskogo rayona》（2008）"
-description: "达马舍维奇湖畔的旧庄园公园"
+description: "旧庄园公园"
 weight: 9
 ---
 

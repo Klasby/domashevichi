@@ -1,6 +1,6 @@
 ---
 title: "Księga metrykalna Nowej Myszy, 1841"
-description: "1841: siedmioro dzieci z Domaszewicz ochrzczonych w cerkwi w Nowej Myszy"
+description: "1841: metryki cerkwi w Nowej Myszy"
 weight: 7
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Mapa dwuwiorstowa, arkusz XIX-20 (1913)"
-description: "Domaszewicze na mapie dwuwiorstowej z 1913 r."
+description: "Mapa z 1913 r."
 weight: 6
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Žalinauskaitė, «Chodkevičių giminės Šklovo-Myšo atšaka» (2019)"
-description: "Графський титул Ходкевичів «на Шклові й Миші» (1555)"
+description: "Ходкевичі — графи «на Шклові й Миші»"
 weight: 13
 ---
 

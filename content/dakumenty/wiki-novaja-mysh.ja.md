@@ -1,6 +1,6 @@
 ---
 title: "Wikipedia「Новая Мышь」"
-description: "ムィシがホドキェヴィチ家に移った年（1563年）"
+description: "ムィシがホトキェヴィチ家の手に（1563年）"
 weight: 14
 ---
 

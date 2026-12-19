@@ -1,6 +1,6 @@
 ---
 title: "Dziennik Urzędowy Ministerstwa Sprawiedliwości (1938)"
-description: "Городищенський суд шукає спадкоємців Давида Кіслача й Максима Заяця"
+description: "Городищенський суд — спадкоємці Д. Кіслача й М. Заяця"
 weight: 3
 ---
 

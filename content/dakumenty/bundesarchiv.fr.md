@@ -1,6 +1,6 @@
 ---
 title: "Bundesarchiv, MSG 2/7780 (1915–1916)"
-description: "L'album photo d'un officier allemand avec des vues de Damachevitchy"
+description: "Album photo d'un officier allemand"
 weight: 5
 ---
 

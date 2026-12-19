@@ -1,6 +1,6 @@
 ---
 title: "Registre paroissial de Novaïa Mych, 1841"
-description: "1841 : sept enfants de Damachevitchy baptisés à l'église de Novaïa Mych"
+description: "1841 : registres de l'église de Novaïa Mych"
 weight: 7
 ---
 

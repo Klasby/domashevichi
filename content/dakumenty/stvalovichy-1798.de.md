@@ -1,6 +1,6 @@
 ---
 title: "Kirche Stwolowitschi, 1798–1801"
-description: "1798–1801: Taufen und Sterbefälle von Einwohnern aus Damaschewitschi in der katholischen Kirche Stwolowitschi"
+description: "1798–1801: Kirchenbücher von Stwolowitschy"
 weight: 6
 ---
 

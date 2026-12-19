@@ -1,6 +1,6 @@
 ---
 title: "«Die Kämpfe um Baranowitschi» (1925)"
-description: "Бой у Стволовичей 13 июня 1916 г."
+description: "Бой у Стволовичей, 1916"
 weight: 11
 ---
 

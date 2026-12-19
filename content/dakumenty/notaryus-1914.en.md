@@ -1,6 +1,6 @@
 ---
 title: "Extract from the notary of the Minsk District Court (1914)"
-description: "The Damashevichy estate with the Kozi Haj farmstead — owner A. A. von Moller"
+description: "L. V. Muravyova — A. A. von Moller — the Damashevichy estate"
 weight: 2
 ---
 

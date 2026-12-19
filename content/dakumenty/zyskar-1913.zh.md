@@ -1,6 +1,6 @@
 ---
 title: "«Nasze kościoły» (1913)"
-description: "1913年斯特沃洛维奇、新梅什与旧梅什、巴拉诺维奇和克罗申的天主教堂"
+description: "1913年周边的天主教堂"
 weight: 9
 ---
 

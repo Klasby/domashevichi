@@ -1,6 +1,6 @@
 ---
 title: "R. Aftanazy, «Dzieje rezydencji…», t. 2"
-description: "El artículo «Domaszewicze» sobre la finca y sus propietarios"
+description: "La mansión y sus propietarios"
 weight: 4
 ---
 

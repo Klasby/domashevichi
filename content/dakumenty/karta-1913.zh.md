@@ -1,6 +1,6 @@
 ---
 title: "二俄里地图，图幅XIX-20（1913）"
-description: "1913年二俄里地图上的达马舍维奇"
+description: "1913年地图"
 weight: 6
 ---
 

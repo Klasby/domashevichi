@@ -1,6 +1,6 @@
 ---
 title: "“Starinnye parki Baranovichskogo rayona” (2008)"
-description: "The former manor park on the shore of Lake Damashevichy"
+description: "Park of the former manor"
 weight: 9
 ---
 

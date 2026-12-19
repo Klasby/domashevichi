@@ -1,6 +1,6 @@
 ---
 title: "認定貴族名簿（1992年）"
-description: "系譜簿に見えるノイホフ＝ライ家、コルブト家、モラー家（Mollerius）"
+description: "系譜書のノイホフ＝ライ家、コルブト家、モラー家"
 weight: 8
 ---
 

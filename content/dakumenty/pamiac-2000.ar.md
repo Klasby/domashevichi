@@ -1,6 +1,6 @@
 ---
 title: "«Pamiać. Baranavičy. Baranavicki rajon» (2000)"
-description: "حولية تاريخية وثائقية: مادة عن القرية وقوائم الضحايا"
+description: "حولية «الذاكرة»: القرية والضحايا"
 weight: 7
 ---
 

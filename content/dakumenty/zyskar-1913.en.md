@@ -1,6 +1,6 @@
 ---
 title: "«Nasze kościoły» (1913)"
-description: "The Catholic churches of Stvolovichy, Novaya and Staraya Mysh, Baranavichy and Kroshyn in 1913"
+description: "Churches of the area in 1913"
 weight: 9
 ---
 

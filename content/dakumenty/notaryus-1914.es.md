@@ -1,6 +1,6 @@
 ---
 title: "Extracto del notario del Tribunal de Distrito de Minsk (1914)"
-description: "La finca de Damashevichy con la granja de Kozi Haj — propietario A. A. von Moller"
+description: "L. V. Muraviova — A. A. von Moller — finca de Damashevichy"
 weight: 2
 ---
 

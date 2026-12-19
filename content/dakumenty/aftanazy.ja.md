@@ -1,6 +1,6 @@
 ---
 title: "R・アフタナジ『Dzieje rezydencji…』第2巻"
-description: "館とその所有者に関する項目「Domaszewicze」"
+description: "屋敷とその所有者"
 weight: 4
 ---
 

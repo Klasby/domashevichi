@@ -1,6 +1,6 @@
 ---
 title: "«Starinnye parki Baranovichskogo rayona» (2008)"
-description: "حديقة الضيعة السابقة على ضفة بحيرة داماشيفيتشي"
+description: "حديقة القصر السابق"
 weight: 9
 ---
 

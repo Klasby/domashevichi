@@ -1,6 +1,6 @@
 ---
 title: "Opisanie tserkveï i prikhodov Minskoï eparkhii (1879)"
-description: "Paroisse de Stvolovitchi : Damachevitchy parmi 21 villages ; coutumes des paroissiens"
+description: "Paroisse de Stvolovitchy : villages et coutumes"
 weight: 12
 ---
 

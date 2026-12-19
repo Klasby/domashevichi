@@ -1,6 +1,6 @@
 ---
 title: "R. Aftanazy, « Dzieje rezydencji… », t. 2"
-description: "L'article « Domaszewicze » sur le manoir et ses propriétaires"
+description: "Le manoir et ses propriétaires"
 weight: 4
 ---
 

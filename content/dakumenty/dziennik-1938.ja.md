@@ -1,6 +1,6 @@
 ---
 title: "Dziennik Urzędowy Ministerstwa Sprawiedliwości（1938年）"
-description: "ホロディシュチェ裁判所がダヴィド・キスワチとマクシム・ザヨンツの相続人を捜す"
+description: "ホロディシュチェ裁判所 — D・キスワチとM・ザヨンツの相続人"
 weight: 3
 ---
 

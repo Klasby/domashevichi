@@ -1,6 +1,6 @@
 ---
 title: "„Die Kämpfe um Baranowitschi” (1925)"
-description: "Bitwa pod Stwołowiczami 13 czerwca 1916"
+description: "Bitwa pod Stwołowiczami, 1916"
 weight: 11
 ---
 

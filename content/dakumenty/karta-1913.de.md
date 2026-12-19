@@ -1,6 +1,6 @@
 ---
 title: "Zweiwerst-Karte, Blatt XIX-20 (1913)"
-description: "Damaschewitschi auf der Zweiwerst-Karte von 1913"
+description: "Karte von 1913"
 weight: 6
 ---
 

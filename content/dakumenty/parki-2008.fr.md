@@ -1,6 +1,6 @@
 ---
 title: "« Starinnye parki Baranovichskogo rayona » (2008)"
-description: "Le parc de l'ancien domaine au bord du lac de Damachevitchy"
+description: "Parc de l'ancien manoir"
 weight: 9
 ---
 

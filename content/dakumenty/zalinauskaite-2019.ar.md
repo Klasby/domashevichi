@@ -1,6 +1,6 @@
 ---
 title: "Žalinauskaitė، «Chodkevičių giminės Šklovo-Myšo atšaka» (2019)"
-description: "لقب الكونت لآل خودكيفيتش «شكلوف وميش» (1555)"
+description: "آل خودكيفيتش — كونتات «شكلوف وميش»"
 weight: 13
 ---
 

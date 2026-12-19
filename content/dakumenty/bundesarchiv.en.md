@@ -1,6 +1,6 @@
 ---
 title: "Bundesarchiv, MSG 2/7780 (1915–1916)"
-description: "A German officer's photo album with pictures of Damashevichy"
+description: "A German officer's photo album"
 weight: 5
 ---
 

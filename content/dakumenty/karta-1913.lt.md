@@ -1,6 +1,6 @@
 ---
 title: "Dviejų varstų žemėlapis, lapas XIX-20 (1913)"
-description: "Damaševičiai 1913 m. dviejų varstų žemėlapyje"
+description: "1913 m. žemėlapis"
 weight: 6
 ---
 

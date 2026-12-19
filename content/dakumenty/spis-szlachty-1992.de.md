@@ -1,6 +1,6 @@
 ---
 title: "Liste des legitimierten Adels (1992)"
-description: "Neuhof-Ley, Korbut und Moller (Mollerius) in den Adelsbüchern der Gouvernements"
+description: "Neuhof-Ley, Korbut, Moller in den Adelsbüchern"
 weight: 8
 ---
 

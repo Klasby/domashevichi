@@ -1,6 +1,6 @@
 ---
 title: "Naujosios Myšės metrikų knyga, 1841"
-description: "1841: septyni vaikai iš Damaševičių pakrikštyti Naujosios Myšės cerkvėje"
+description: "1841: Naujosios Myšės cerkvės metrikai"
 weight: 7
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Описание церквей и приходов Минской епархии (1879)"
-description: "Parafia stwołowicka: Domaszewicze wśród 21 wsi; obyczaje parafian"
+description: "Parafia stwołowicka: wsie i zwyczaje"
 weight: 12
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "《Die Kämpfe um Baranowitschi》（1925）"
-description: "1916年6月13日斯特沃洛维奇附近的战斗"
+description: "斯特沃洛维奇附近之战，1916"
 weight: 11
 ---
 

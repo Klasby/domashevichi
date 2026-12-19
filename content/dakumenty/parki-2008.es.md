@@ -1,6 +1,6 @@
 ---
 title: "«Starinnye parki Baranovichskogo rayona» (2008)"
-description: "El parque de la antigua finca a orillas del lago de Damashevichy"
+description: "Parque de la antigua mansión"
 weight: 9
 ---
 

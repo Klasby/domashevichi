@@ -1,6 +1,6 @@
 ---
 title: "Bundesarchiv, MSG 2/7780 (1915–1916)"
-description: "ألبوم صور لضابط ألماني فيه مشاهد من داماشيفيتشي"
+description: "ألبوم صور ضابط ألماني"
 weight: 5
 ---
 

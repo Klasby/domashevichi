@@ -1,6 +1,6 @@
 ---
 title: "Stvolovichy church, 1798–1801"
-description: "1798–1801: baptisms and deaths of Damashevichy residents at the Stvolovichy Catholic church"
+description: "1798–1801: Stvolovichy church registers"
 weight: 6
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Wikipédia : « Новая Мышь »"
-description: "Quand Mych passa aux Chodkiewicz (1563)"
+description: "Mych passe aux Chodkiewicz (1563)"
 weight: 14
 ---
 

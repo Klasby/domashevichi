@@ -1,6 +1,6 @@
 ---
 title: "Novaya Mysh parish register, 1841"
-description: "1841: seven children from Damashevichy baptised at the Novaya Mysh church"
+description: "1841: Novaya Mysh church registers"
 weight: 7
 ---
 

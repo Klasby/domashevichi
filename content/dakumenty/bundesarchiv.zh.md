@@ -1,6 +1,6 @@
 ---
 title: "Bundesarchiv, MSG 2/7780（1915–1916）"
-description: "一位德国军官的相册，收有达马舍维奇的照片"
+description: "一名德国军官的相册"
 weight: 5
 ---
 

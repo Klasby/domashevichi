@@ -1,6 +1,6 @@
 ---
 title: "Dziennik Urzędowy Ministerstwa Sprawiedliwości（1938）"
-description: "霍罗迪谢法院寻找达维德·基斯瓦奇和马克西姆·扎永茨的继承人"
+description: "霍罗迪谢法院 — D. 基斯瓦奇和M. 扎永茨的继承人"
 weight: 3
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Описание церквей и приходов Минской епархии (1879)"
-description: "Stvalavičių parapija: Damaševičiai tarp 21 kaimo; parapijiečių papročiai"
+description: "Stvalavičių parapija: kaimai ir papročiai"
 weight: 12
 ---
 

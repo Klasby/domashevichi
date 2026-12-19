@@ -1,6 +1,6 @@
 ---
 title: "„Starinnye parki Baranovichskogo rayona“ (2008)"
-description: "Buvusio dvaro parkas prie Damaševičių ežero"
+description: "Buvusio dvaro parkas"
 weight: 9
 ---
 

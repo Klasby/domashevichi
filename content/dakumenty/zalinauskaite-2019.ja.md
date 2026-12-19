@@ -1,6 +1,6 @@
 ---
 title: "Žalinauskaitė「Chodkevičių giminės Šklovo-Myšo atšaka」（2019年）"
-description: "ホドキェヴィチ家の「シュクロウとムィシの伯爵」称号（1555年）"
+description: "ホトキェヴィチ家 — 「シクロウとムィシの」伯爵"
 weight: 13
 ---
 

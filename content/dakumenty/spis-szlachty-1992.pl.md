@@ -1,6 +1,6 @@
 ---
 title: "Spis szlachty wylegitymowanej (1992)"
-description: "Neuhof-Leyowie, Korbutowie, Mollerowie (Mollerius) w księgach genealogicznych guberni"
+description: "Neuhof-Leyowie, Korbutowie, Mollerowie w księgach genealogicznych"
 weight: 8
 ---
 

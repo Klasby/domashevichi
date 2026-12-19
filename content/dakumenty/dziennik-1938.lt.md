@@ -1,6 +1,6 @@
 ---
 title: "Dziennik Urzędowy Ministerstwa Sprawiedliwości (1938)"
-description: "Haradziščės teismas ieško Dawido Kisłaczo ir Maksymo Zająco įpėdinių"
+description: "Haradziščės teismas — D. Kisłaczo ir M. Zająco įpėdiniai"
 weight: 3
 ---
 

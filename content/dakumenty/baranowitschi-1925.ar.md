@@ -1,6 +1,6 @@
 ---
 title: "«Die Kämpfe um Baranowitschi» (1925)"
-description: "المعركة قرب ستفولوفيتشي في 13 يونيو 1916"
+description: "معركة قرب ستفولوفيتشي، 1916"
 weight: 11
 ---
 

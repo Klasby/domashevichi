@@ -1,6 +1,6 @@
 ---
 title: "ر. أفتانازي، «Dzieje rezydencji…»، المجلد 2"
-description: "مادة «Domaszewicze» عن القصر ومُلّاكه"
+description: "القصر ومُلّاكه"
 weight: 4
 ---
 

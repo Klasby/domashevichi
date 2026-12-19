@@ -1,6 +1,6 @@
 ---
 title: "Žalinauskaitė, « Chodkevičių giminės Šklovo-Myšo atšaka » (2019)"
-description: "Le titre de comte des Chodkiewicz « de Chklov et de Mych » (1555)"
+description: "Les Chodkiewicz, comtes «de Chklov et Mych»"
 weight: 13
 ---
 

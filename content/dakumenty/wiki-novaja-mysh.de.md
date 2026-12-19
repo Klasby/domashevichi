@@ -1,6 +1,6 @@
 ---
 title: "Wikipedia: „Новая Мышь“"
-description: "Wann Mysch an die Chodkiewicz kam (1563)"
+description: "Mysch geht an die Chodkiewicz (1563)"
 weight: 14
 ---
 

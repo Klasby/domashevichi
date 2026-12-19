@@ -1,6 +1,6 @@
 ---
 title: "„Starinnye parki Baranovichskogo rayona“ (2008)"
-description: "Der Park des einstigen Gutshofs am Damaschewitschi-See"
+description: "Park des ehemaligen Gutshofs"
 weight: 9
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "R. Aftanazy, «Dzieje rezydencji…», t. 2"
-description: "Hasło «Domaszewicze» o dworze i jego właścicielach"
+description: "Dwór i jego właściciele"
 weight: 4
 ---
 

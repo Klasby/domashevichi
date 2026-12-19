@@ -1,6 +1,6 @@
 ---
 title: "Bundesarchiv, MSG 2/7780（1915–1916年）"
-description: "ダマシェヴィチの写真を含むドイツ人将校のアルバム"
+description: "ドイツ人将校の写真アルバム"
 weight: 5
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Bundesarchiv, MSG 2/7780 (1915–1916)"
-description: "Album fotograficzny niemieckiego oficera ze zdjęciami Domaszewicz"
+description: "Album fotograficzny niemieckiego oficera"
 weight: 5
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "„Starinnye parki Baranovichskogo rayona” (2008)"
-description: "Park dawnego dworu nad jeziorem Domaszewickim"
+description: "Park dawnego dworu"
 weight: 9
 ---
 

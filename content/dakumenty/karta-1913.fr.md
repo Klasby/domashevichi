@@ -1,6 +1,6 @@
 ---
 title: "Carte à deux verstes, feuille XIX-20 (1913)"
-description: "Damachevitchy sur la carte à deux verstes de 1913"
+description: "Carte de 1913"
 weight: 6
 ---
 

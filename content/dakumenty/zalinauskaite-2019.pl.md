@@ -1,6 +1,6 @@
 ---
 title: "Žalinauskaitė, „Chodkevičių giminės Šklovo-Myšo atšaka” (2019)"
-description: "Tytuł hrabiowski Chodkiewiczów „na Szkłowie i Myszy” (1555)"
+description: "Chodkiewiczowie — hrabiowie «na Szkłowie i Myszy»"
 weight: 13
 ---
 

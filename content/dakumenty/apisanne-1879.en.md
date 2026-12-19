@@ -1,6 +1,6 @@
 ---
 title: "Opisanie tserkvei i prikhodov Minskoi eparkhii (1879)"
-description: "Stvolovichy parish: Damashevichy among 21 villages; parishioners' customs"
+description: "Stvolovichy parish: villages and customs"
 weight: 12
 ---
 

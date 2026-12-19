@@ -1,6 +1,6 @@
 ---
 title: "«Nasze kościoły» (1913)"
-description: "Kościoły Stwołowicz, Nowej i Starej Myszy, Baranowicz i Kroszyna w 1913 r."
+description: "Kościoły okolicy w 1913 r."
 weight: 9
 ---
 

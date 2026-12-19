@@ -1,6 +1,6 @@
 ---
 title: "Wikipedia: “Новая Мышь”"
-description: "When Mysh passed to the Chodkiewiczes (1563)"
+description: "Mysh passes to the Chodkiewicz family (1563)"
 weight: 14
 ---
 

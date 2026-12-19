@@ -1,6 +1,6 @@
 ---
 title: "R. 阿夫塔纳齐《Dzieje rezydencji…》第2卷"
-description: "关于庄园及其主人的条目“Domaszewicze”"
+description: "庄园宅邸及其主人"
 weight: 4
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Žalinauskaitė, „Chodkevičių giminės Šklovo-Myšo atšaka“ (2019)"
-description: "Der Grafentitel der Chodkiewicz „auf Schklou und Mysch“ (1555)"
+description: "Die Chodkiewicz — Grafen «auf Schklow und Mysch»"
 weight: 13
 ---
 

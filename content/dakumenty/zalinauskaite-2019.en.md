@@ -1,6 +1,6 @@
 ---
 title: "Žalinauskaitė, “Chodkevičių giminės Šklovo-Myšo atšaka” (2019)"
-description: "The Chodkiewicz title of count “of Shklow and Mysh” (1555)"
+description: "The Chodkiewiczs — counts «of Shklov and Mysh»"
 weight: 13
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Žalinauskaitė, „Chodkevičių giminės Šklovo-Myšo atšaka“ (2019)"
-description: "Chodkevičių „Šklovo ir Myšės“ grafų titulas (1555)"
+description: "Chodkevičiai — grafai «Šklove ir Myšėje»"
 weight: 13
 ---
 

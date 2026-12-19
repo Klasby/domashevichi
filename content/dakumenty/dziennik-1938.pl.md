@@ -1,6 +1,6 @@
 ---
 title: "Dziennik Urzędowy Ministerstwa Sprawiedliwości (1938)"
-description: "Sąd w Horodyszczu poszukuje spadkobierców Dawida Kisłacza i Maksyma Zająca"
+description: "Sąd w Horodyszczu — spadkobiercy D. Kisłacza i M. Zająca"
 weight: 3
 ---
 

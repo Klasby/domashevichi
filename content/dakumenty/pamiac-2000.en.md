@@ -1,6 +1,6 @@
 ---
 title: "'Pamiać. Baranavičy. Baranavicki rajon' (2000)"
-description: "Historical and documentary chronicle: an entry on the village and lists of the fallen"
+description: "«Memory» chronicle: the village and the fallen"
 weight: 7
 ---
 

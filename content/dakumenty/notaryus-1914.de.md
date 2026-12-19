@@ -1,6 +1,6 @@
 ---
 title: "Auszug des Notars des Minsker Bezirksgerichts (1914)"
-description: "Gut Damaschewitschi mit Vorwerk Kosi Haj — Besitzer A. A. von Moller"
+description: "L. W. Murawjowa — A. A. von Moller — Gut Damaschewitschi"
 weight: 2
 ---
 

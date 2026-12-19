@@ -1,6 +1,6 @@
 ---
 title: "Stalovičių bažnyčia, 1798–1801"
-description: "1798–1801: Damaševičių gyventojų krikštai ir mirtys Stalovičių bažnyčioje"
+description: "1798–1801: Stvalavičių bažnyčios metrikai"
 weight: 6
 ---
 

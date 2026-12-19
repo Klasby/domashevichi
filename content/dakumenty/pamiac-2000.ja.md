@@ -1,6 +1,6 @@
 ---
 title: "『Pamiać. Baranavičy. Baranavicki rajon』（2000年）"
-description: "歴史記録年代記：村の項目と戦没者名簿"
+description: "年代記『記憶』：村と戦没者"
 weight: 7
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "„Pamiać. Baranawiczy. Baranawicki rajon” (2000)"
-description: "Kronika historyczno-dokumentalna: artykuł o wsi i listy poległych"
+description: "Kronika «Pamięć»: wieś i polegli"
 weight: 7
 ---
 

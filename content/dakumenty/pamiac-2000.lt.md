@@ -1,6 +1,6 @@
 ---
 title: "„Pamiać. Baranavičy. Baranavicki rajon“ (2000)"
-description: "Istorinė dokumentinė kronika: straipsnis apie kaimą ir žuvusiųjų sąrašai"
+description: "Kronika «Atmintis»: kaimas ir žuvusieji"
 weight: 7
 ---
 

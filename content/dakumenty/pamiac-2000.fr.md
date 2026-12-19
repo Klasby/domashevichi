@@ -1,6 +1,6 @@
 ---
 title: "« Pamiać. Baranavičy. Baranavicki rajon » (2000)"
-description: "Chronique historique et documentaire : article sur le village et listes des morts"
+description: "Chronique «Mémoire» : le village et les morts"
 weight: 7
 ---
 

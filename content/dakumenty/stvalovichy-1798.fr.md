@@ -1,6 +1,6 @@
 ---
 title: "Église de Stvolovitchi, 1798–1801"
-description: "1798–1801 : baptêmes et décès d'habitants de Damachevitchy à l'église catholique de Stvolovitchi"
+description: "1798–1801 : registres de l'église de Stvolovitchy"
 weight: 6
 ---
 

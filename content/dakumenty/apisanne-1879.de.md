@@ -1,6 +1,6 @@
 ---
 title: "Opisanie zerkwei i prichodow Minskoi eparchii (1879)"
-description: "Pfarrei Stwolowitschi: Damaschewitschi unter 21 Dörfern; Bräuche der Gemeinde"
+description: "Pfarrei Stwolowitschy: Dörfer und Bräuche"
 weight: 12
 ---
 

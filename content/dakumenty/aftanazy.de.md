@@ -1,6 +1,6 @@
 ---
 title: "R. Aftanazy, «Dzieje rezydencji…», Bd. 2"
-description: "Der Artikel «Domaszewicze» über das Gut und seine Besitzer"
+description: "Der Gutshof und seine Besitzer"
 weight: 4
 ---
 

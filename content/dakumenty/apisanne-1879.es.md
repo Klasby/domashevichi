@@ -1,6 +1,6 @@
 ---
 title: "Opisanie tserkvei i prijodov Minskoi eparjii (1879)"
-description: "Parroquia de Stvolóvichi: Damashevichy entre 21 aldeas; costumbres de los feligreses"
+description: "Parroquia de Stvolóvichy: aldeas y costumbres"
 weight: 12
 ---
 

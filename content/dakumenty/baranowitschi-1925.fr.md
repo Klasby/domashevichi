@@ -1,6 +1,6 @@
 ---
 title: "« Die Kämpfe um Baranowitschi » (1925)"
-description: "La bataille près de Stvolovitchi, 13 juin 1916"
+description: "Bataille près de Stvolovitchy, 1916"
 weight: 11
 ---
 

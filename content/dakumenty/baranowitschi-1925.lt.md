@@ -1,6 +1,6 @@
 ---
 title: "„Die Kämpfe um Baranowitschi“ (1925)"
-description: "Mūšis prie Stvalavičių 1916 m. birželio 13 d."
+description: "Mūšis prie Stvalavičių, 1916"
 weight: 11
 ---
 

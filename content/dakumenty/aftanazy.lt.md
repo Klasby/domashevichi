@@ -1,6 +1,6 @@
 ---
 title: "R. Aftanazy, «Dzieje rezydencji…», t. 2"
-description: "Straipsnis «Domaszewicze» apie dvarą ir jo savininkus"
+description: "Dvaras ir jo savininkai"
 weight: 4
 ---
 

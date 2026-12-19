@@ -1,6 +1,6 @@
 ---
 title: "合法贵族名册（1992）"
-description: "各省贵族谱册中的诺伊霍夫-莱、科尔布特和莫勒（Mollerius）家族"
+description: "家谱册中的诺伊霍夫-莱、科尔布特、莫勒家族"
 weight: 8
 ---
 

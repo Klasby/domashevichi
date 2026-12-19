@@ -1,6 +1,6 @@
 ---
 title: "Legitimuotos bajorijos sąrašas (1992)"
-description: "Neuhofai-Lėjai, Korbutai, Moleriai (Mollerius) gubernijų genealoginėse knygose"
+description: "Neuhofai-Lėjai, Korbutai, Moleriai genealogijos knygose"
 weight: 8
 ---
 

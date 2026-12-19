@@ -1,6 +1,6 @@
 ---
 title: "Extrait du notaire du tribunal d'arrondissement de Minsk (1914)"
-description: "Le domaine de Damachevitchy et la ferme de Kozi Haï — propriétaire A. A. von Moller"
+description: "L. V. Mouraviova — A. A. von Moller — domaine de Damachevitchy"
 weight: 2
 ---
 

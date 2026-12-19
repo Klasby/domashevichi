@@ -1,6 +1,6 @@
 ---
 title: "«Nasze kościoły» (1913)"
-description: "Las iglesias católicas de Stvolóvichi, Novaya y Staraya Mysh, Baránavichy y Kroshyn en 1913"
+description: "Iglesias de la zona en 1913"
 weight: 9
 ---
 

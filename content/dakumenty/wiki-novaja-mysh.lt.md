@@ -1,6 +1,6 @@
 ---
 title: "Vikipedija: „Новая Мышь“"
-description: "Kada Myšė atiteko Chodkevičiams (1563)"
+description: "Myšė atitenka Chodkevičiams (1563)"
 weight: 14
 ---
 

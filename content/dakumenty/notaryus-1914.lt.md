@@ -1,6 +1,6 @@
 ---
 title: "Minsko apygardos teismo notaro išrašas (1914)"
-description: "Damaševičių dvaras su Kozi Hajaus palivarku — savininkas A. A. fon Moleris"
+description: "L. V. Muravjova — A. A. fon Moleris — Damaševičių dvaras"
 weight: 2
 ---
 

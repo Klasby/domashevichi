@@ -1,6 +1,6 @@
 ---
 title: "Two-verst map, sheet XIX-20 (1913)"
-description: "Damashevichy on the 1913 two-verst map"
+description: "1913 map"
 weight: 6
 ---
 

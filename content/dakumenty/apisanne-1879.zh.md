@@ -1,6 +1,6 @@
 ---
 title: "Opisanie tserkvei i prikhodov Minskoi eparkhii（1879）"
-description: "斯特沃洛维奇堂区：21个村庄之一的达马舍维奇；堂区居民的习俗"
+description: "斯特沃洛维奇教区：村庄与习俗"
 weight: 12
 ---
 

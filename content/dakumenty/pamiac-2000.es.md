@@ -1,6 +1,6 @@
 ---
 title: "«Pamiać. Baranavičy. Baranavicki rajon» (2000)"
-description: "Crónica histórico-documental: artículo sobre la aldea y listas de caídos"
+description: "Crónica «Memoria»: la aldea y los caídos"
 weight: 7
 ---
 

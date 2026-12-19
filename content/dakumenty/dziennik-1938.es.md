@@ -1,6 +1,6 @@
 ---
 title: "Dziennik Urzędowy Ministerstwa Sprawiedliwości (1938)"
-description: "El tribunal de Horodyszcze busca a los herederos de Dawid Kisłacz y Maksym Zając"
+description: "Tribunal de Horodyszcze — herederos de D. Kisłacz y M. Zając"
 weight: 3
 ---
 

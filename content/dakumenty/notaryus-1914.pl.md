@@ -1,6 +1,6 @@
 ---
 title: "Wypis notariusza Mińskiego Sądu Okręgowego (1914)"
-description: "Majątek Domaszewicze z folwarkiem Kozi Gaj — właściciel A. A. von Moller"
+description: "L. W. Murawjowa — A. A. von Moller — majątek Domaszewicze"
 weight: 2
 ---
 

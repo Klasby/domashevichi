@@ -1,6 +1,6 @@
 ---
 title: "«Nasze kościoły» (1913)"
-description: "Stvalavičių, Naujosios ir Senosios Myšės, Baranovičių ir Krošino bažnyčios 1913 m."
+description: "Apylinkių bažnyčios 1913 m."
 weight: 9
 ---
 

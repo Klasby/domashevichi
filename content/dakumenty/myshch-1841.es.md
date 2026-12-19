@@ -1,6 +1,6 @@
 ---
 title: "Registro parroquial de Novaya Mysh, 1841"
-description: "1841: siete niños de Damashevichy bautizados en la iglesia de Novaya Mysh"
+description: "1841: registros de la iglesia de Novaya Mysh"
 weight: 7
 ---
 

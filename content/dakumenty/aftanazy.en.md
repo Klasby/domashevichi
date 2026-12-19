@@ -1,6 +1,6 @@
 ---
 title: "R. Aftanazy, «Dzieje rezydencji…», vol. 2"
-description: "The entry «Domaszewicze» on the manor and its owners"
+description: "The manor and its owners"
 weight: 4
 ---
 

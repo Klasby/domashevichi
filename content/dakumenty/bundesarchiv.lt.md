@@ -1,6 +1,6 @@
 ---
 title: "Bundesarchiv, MSG 2/7780 (1915–1916)"
-description: "Vokiečių karininko nuotraukų albumas su Damaševičių vaizdais"
+description: "Vokiečių karininko fotoalbumas"
 weight: 5
 ---
 

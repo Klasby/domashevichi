@@ -1,6 +1,6 @@
 ---
 title: "Žalinauskaitė《Chodkevičių giminės Šklovo-Myšo atšaka》（2019）"
-description: "霍德凯维奇家族的“什克洛夫与梅什伯爵”头衔（1555）"
+description: "霍德凯维奇家族——「什克洛夫与梅什」伯爵"
 weight: 13
 ---
 

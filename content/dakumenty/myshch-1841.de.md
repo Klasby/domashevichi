@@ -1,6 +1,6 @@
 ---
 title: "Kirchenbuch Nowaja Mysch, 1841"
-description: "1841: sieben Kinder aus Damaschewitschi in der Kirche von Nowaja Mysch getauft"
+description: "1841: Kirchenbücher von Nowaja Mysch"
 weight: 7
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Dziennik Urzędowy Ministerstwa Sprawiedliwości (1938)"
-description: "محكمة هوروديشتشه تبحث عن ورثة داويد كيسواتش وماكسيم زايونتس"
+description: "محكمة هوروديشتشه — ورثة د. كيسواتش وم. زايونتس"
 weight: 3
 ---
 

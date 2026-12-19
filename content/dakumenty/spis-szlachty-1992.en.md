@@ -1,6 +1,6 @@
 ---
 title: "List of legitimised nobility (1992)"
-description: "The Neuhof-Leys, Korbuts and Mollers (Mollerius) in the governorates' genealogical books"
+description: "Neuhof-Ley, Korbut, Moller in the genealogy books"
 weight: 8
 ---
 

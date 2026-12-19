@@ -1,6 +1,6 @@
 ---
 title: "Wikipedia: „Новая Мышь”"
-description: "Kiedy Mysz przeszła do Chodkiewiczów (1563)"
+description: "Mysz przechodzi do Chodkiewiczów (1563)"
 weight: 14
 ---
 

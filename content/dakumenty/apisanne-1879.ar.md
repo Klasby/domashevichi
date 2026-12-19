@@ -1,6 +1,6 @@
 ---
 title: "Opisanie tserkvei i prikhodov Minskoi eparkhii (1879)"
-description: "أبرشية ستفولوفيتشي: داماشيفيتشي بين 21 قرية؛ عادات أبناء الأبرشية"
+description: "أبرشية ستفولوفيتشي: القرى والعادات"
 weight: 12
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "『Starinnye parki Baranovichskogo rayona』（2008年）"
-description: "ダマシェヴィチ湖畔の旧屋敷の公園"
+description: "旧屋敷の公園"
 weight: 9
 ---
 

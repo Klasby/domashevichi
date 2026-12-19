@@ -1,6 +1,6 @@
 ---
 title: "Opisanie tserkvei i prikhodov Minskoi eparkhii（1879年）"
-description: "ストヴォロヴィチ教区：21の村の一つとしてのダマシェヴィチ／教区民の風習"
+description: "ストヴォロヴィチ教区：村と慣習"
 weight: 12
 ---
 

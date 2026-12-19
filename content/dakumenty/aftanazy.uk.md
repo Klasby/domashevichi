@@ -1,6 +1,6 @@
 ---
 title: "Р. Афтаназі, «Dzieje rezydencji…», т. 2"
-description: "Стаття «Domaszewicze» про садибу та її власників"
+description: "Садиба та її власники"
 weight: 4
 ---
 

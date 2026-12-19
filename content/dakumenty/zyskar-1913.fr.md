@@ -1,6 +1,6 @@
 ---
 title: "«Nasze kościoły» (1913)"
-description: "Les églises catholiques de Stvolovitchi, Novaïa et Staraïa Mych, Baranavitchy et Krochyn en 1913"
+description: "Églises des environs en 1913"
 weight: 9
 ---
 

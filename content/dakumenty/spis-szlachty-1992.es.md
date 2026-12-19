@@ -1,6 +1,6 @@
 ---
 title: "Lista de nobleza legitimada (1992)"
-description: "Los Neuhof-Ley, Korbut y Moller (Mollerius) en los libros genealógicos"
+description: "Neuhof-Ley, Korbut, Moller en los libros genealógicos"
 weight: 8
 ---
 
