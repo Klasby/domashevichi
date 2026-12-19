@@ -1,7 +1,8 @@
 ---
 title: "Baranavitchy : du village à la ville de cheminots"
 description: "Des Suédois en 1706 aux 25 000 habitants de 1912"
-weight: 4
+weight: 3
+years: "1706–1912"
 ---
 
 Baranavitchy, aujourd'hui chef-lieu de district, fut longtemps un simple village. La ville est née de la gare ouverte en 1871 — et comptait déjà 25 000 habitants 40 ans plus tard.

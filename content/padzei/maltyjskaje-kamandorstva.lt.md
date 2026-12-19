@@ -1,7 +1,8 @@
 ---
 title: "Maltos ordino komandorija Stvalavičiuose (1609–1795)"
 description: "Radvilos, Maltos riteriai ir Stvalavičių bažnyčia"
-weight: 2
+weight: 1
+years: "1609–1795"
 ---
 
 Beveik du šimtmečius kaimyniniai Stvalavičiai buvo Maltos ordino komandorijos, kuriai vadovavo Radvilos, centras. Įkūrimo metus šaltiniai nurodo skirtingai: 1609 („Pamiać“) arba 1616 („Nasze kościoły“).

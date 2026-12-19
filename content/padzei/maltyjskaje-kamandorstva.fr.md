@@ -1,7 +1,8 @@
 ---
 title: "La commanderie de Malte à Stvolovitchi (1609–1795)"
 description: "Les Radziwiłł, les chevaliers de Malte et l'église de Stvolovitchi"
-weight: 2
+weight: 1
+years: "1609–1795"
 ---
 
 Pendant près de deux siècles, le bourg voisin de Stvolovitchi fut le siège d'une commanderie de l'ordre de Malte dirigée par les Radziwiłł. Les sources divergent sur l'année de fondation : 1609 (« Pamiać ») ou 1616 (« Nasze kościoły »).

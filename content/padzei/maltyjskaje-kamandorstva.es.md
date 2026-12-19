@@ -1,7 +1,8 @@
 ---
 title: "La encomienda de Malta en Stvolóvichi (1609–1795)"
 description: "Los Radziwiłł, los caballeros de Malta y la iglesia de Stvolóvichi"
-weight: 2
+weight: 1
+years: "1609–1795"
 ---
 
 Durante casi dos siglos, la vecina Stvolóvichi fue sede de una encomienda de la Orden de Malta dirigida por los Radziwiłł. Las fuentes discrepan sobre el año de fundación: 1609 («Pamiać») o 1616 («Nasze kościoły»).

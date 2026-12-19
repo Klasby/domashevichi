@@ -1,7 +1,8 @@
 ---
 title: "Baranavichy: from a village to a railway town"
 description: "From the Swedes in 1706 to 25,000 inhabitants in 1912"
-weight: 4
+weight: 3
+years: "1706–1912"
 ---
 
 Baranavichy, now a district centre, was long an ordinary village. The town grew out of the railway station opened in 1871 — and within 40 years it had 25,000 inhabitants.

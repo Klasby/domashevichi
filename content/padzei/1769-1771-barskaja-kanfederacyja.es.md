@@ -1,7 +1,8 @@
 ---
 title: "La Confederación de Bar: combates en Mysh y Stvolóvichi (1769–1771)"
 description: "Confederados contra tropas reales y zaristas; Suvórov derrota al hetman Ogiński"
-weight: 3
+weight: 4
+years: "1769–1771"
 ---
 
 La Confederación de Bar, levantamiento de la nobleza de la Mancomunidad contra el dominio ruso, pasó dos veces por los alrededores de Damashevichy: en Mysh en 1769 y en Stvolóvichi en 1771.

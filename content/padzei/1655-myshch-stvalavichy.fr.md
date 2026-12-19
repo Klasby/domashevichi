@@ -1,7 +1,8 @@
 ---
 title: "Le raid de Troubetskoï : Mych et Stvolovitchi incendiés (1655)"
 description: "Guerre de la Moscovie contre la République des Deux Nations : Mych et Stvolovitchi rasés"
-weight: 1
+weight: 2
+years: "1655"
 ---
 
 En août 1655, pendant la guerre de la Moscovie contre la République des Deux Nations, les troupes du voïvode Alexeï Troubetskoï détruisirent les deux bourgs les plus proches de Damachevitchy. Ci-dessous, le récit du livre « Pamiać », y compris le rapport de Troubetskoï lui-même au tsar.

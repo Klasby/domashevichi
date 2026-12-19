@@ -1,7 +1,8 @@
 ---
 title: "Baranowitschi: vom Dorf zur Eisenbahnerstadt"
 description: "Von den Schweden 1706 bis zu 25 000 Einwohnern 1912"
-weight: 4
+weight: 3
+years: "1706–1912"
 ---
 
 Baranowitschi, heute Bezirkszentrum, war lange ein gewöhnliches Dorf. Die Stadt wuchs aus dem 1871 eröffneten Bahnhof – und hatte schon 40 Jahre später 25 000 Einwohner.

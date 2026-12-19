@@ -1,7 +1,8 @@
 ---
 title: "La Confédération de Bar : combats à Mych et à Stvolovitchi (1769–1771)"
 description: "Confédérés contre troupes royales et tsaristes ; Souvorov bat l'hetman Ogiński"
-weight: 3
+weight: 4
+years: "1769–1771"
 ---
 
 La Confédération de Bar — soulèvement de la noblesse de la République contre la domination russe — atteignit deux fois les environs de Damachevitchy : à Mych en 1769 et à Stvolovitchi en 1771.

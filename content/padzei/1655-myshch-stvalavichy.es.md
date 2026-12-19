@@ -1,7 +1,8 @@
 ---
 title: "La incursión de Trubetskói: el incendio de Mysh y Stvolóvichi (1655)"
 description: "Guerra entre Moscovia y la Mancomunidad: Mysh y Stvolóvichi arrasadas"
-weight: 1
+weight: 2
+years: "1655"
 ---
 
 En agosto de 1655, durante la guerra entre Moscovia y la Mancomunidad de Polonia-Lituania, las tropas del voivoda Alekséi Trubetskói destruyeron los dos pueblos más cercanos a Damashevichy. Abajo, el relato del libro «Pamiać», incluido el informe del propio Trubetskói al zar.

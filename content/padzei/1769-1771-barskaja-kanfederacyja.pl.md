@@ -1,7 +1,8 @@
 ---
 title: "Konfederacja barska: walki pod Myszą i w Stwołowiczach (1769–1771)"
 description: "Konfederaci przeciw wojskom królewskim i carskim; Suworow rozbija hetmana Ogińskiego"
-weight: 3
+weight: 4
+years: "1769–1771"
 ---
 
 Konfederacja barska — zryw szlachty Rzeczypospolitej przeciw wpływom rosyjskim — dwukrotnie przeszła przez okolice Domaszewicz: w 1769 r. pod Myszą i w 1771 r. w Stwołowiczach.

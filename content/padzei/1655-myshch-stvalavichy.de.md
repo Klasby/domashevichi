@@ -1,7 +1,8 @@
 ---
 title: "Trubezkois Feldzug: Mysch und Stwolowitschi niedergebrannt (1655)"
 description: "Krieg Moskaus gegen Polen-Litauen: Mysch und Stwolowitschi bis auf den Grund zerstört"
-weight: 1
+weight: 2
+years: "1655"
 ---
 
 Im August 1655, im Krieg des Moskauer Staates gegen Polen-Litauen, vernichteten Truppen des Wojewoden Alexei Trubezkoi die beiden Damaschewitschi am nächsten gelegenen Städtchen. Unten die Darstellung aus dem Buch „Pamiać“, einschließlich Trubezkois eigenem Bericht an den Zaren.

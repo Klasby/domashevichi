@@ -1,7 +1,8 @@
 ---
 title: "The Bar Confederation: fighting at Mysh and Stvolovichy (1769–1771)"
 description: "Confederates against royal and tsarist troops; Suvorov defeats Hetman Ogiński"
-weight: 3
+weight: 4
+years: "1769–1771"
 ---
 
 The Bar Confederation — a rising of the Commonwealth's nobility against Russian domination — twice reached the area around Damashevichy: at Mysh in 1769 and at Stvolovichy in 1771.

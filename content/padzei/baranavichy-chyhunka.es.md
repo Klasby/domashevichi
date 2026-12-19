@@ -1,7 +1,8 @@
 ---
 title: "Baránavichy: de aldea a ciudad ferroviaria"
 description: "De los suecos en 1706 a 25 000 habitantes en 1912"
-weight: 4
+weight: 3
+years: "1706–1912"
 ---
 
 Baránavichy, hoy capital de distrito, fue durante mucho tiempo una aldea corriente. La ciudad nació de la estación de ferrocarril abierta en 1871 y en solo 40 años alcanzó los 25 000 habitantes.

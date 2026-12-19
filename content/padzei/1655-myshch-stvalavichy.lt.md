@@ -1,7 +1,8 @@
 ---
 title: "Trubeckojaus žygis: Myšės ir Stvalavičių sudeginimas (1655)"
 description: "Maskvos ir Respublikos karas: Myšė ir Stvalavičiai sudeginti iki pamatų"
-weight: 1
+weight: 2
+years: "1655"
 ---
 
 1655 m. rugpjūtį, Maskvos valstybės ir Abiejų Tautų Respublikos karo metu, vaivados Aleksejaus Trubeckojaus būriai sunaikino du artimiausius Damaševičiams miestelius. Žemiau — aprašymas iš knygos „Pamiać“, įskaitant paties Trubeckojaus pranešimą carui.

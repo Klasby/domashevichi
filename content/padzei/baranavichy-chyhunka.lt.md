@@ -1,7 +1,8 @@
 ---
 title: "Baranovičiai: nuo kaimo iki geležinkeliečių miesto"
 description: "Nuo švedų 1706 m. iki 25 000 gyventojų 1912 m."
-weight: 4
+weight: 3
+years: "1706–1912"
 ---
 
 Baranovičiai, dabar rajono centras, ilgai buvo paprastas kaimas. Miestas išaugo iš 1871 m. atidarytos geležinkelio stoties ir jau po 40 metų turėjo 25 000 gyventojų.

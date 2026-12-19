@@ -1,7 +1,8 @@
 ---
 title: "Trubetskoy's raid: the burning of Mysh and Stvolovichy (1655)"
 description: "The Muscovite–Polish-Lithuanian war: Mysh and Stvolovichy burned to the ground"
-weight: 1
+weight: 2
+years: "1655"
 ---
 
 In August 1655, during the war between Muscovy and the Polish-Lithuanian Commonwealth, troops under Voivode Aleksey Trubetskoy destroyed the two small towns nearest to Damashevichy. Below is the account from the book “Pamiać”, including Trubetskoy's own report to the tsar.

@@ -1,7 +1,8 @@
 ---
 title: "Baranowicze: od wsi do miasta kolejarzy"
 description: "Od Szwedów w 1706 r. do 25 000 mieszkańców w 1912 r."
-weight: 4
+weight: 3
+years: "1706–1912"
 ---
 
 Baranowicze, dziś ośrodek rejonu, długo były zwykłą wsią. Miasto wyrosło ze stacji kolejowej otwartej w 1871 r. — i już po 40 latach liczyło 25 000 mieszkańców.

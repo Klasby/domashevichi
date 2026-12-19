@@ -1,7 +1,8 @@
 ---
 title: "Wyprawa Trubeckiego: spalenie Myszy i Stwołowicz (1655)"
 description: "Wojna Moskwy z Rzecząpospolitą: Mysz i Stwołowicze spalone doszczętnie"
-weight: 1
+weight: 2
+years: "1655"
 ---
 
 W sierpniu 1655 r., w czasie wojny państwa moskiewskiego z Rzecząpospolitą, oddziały wojewody Aleksego Trubeckiego zniszczyły dwa najbliższe Domaszewiczom miasteczka. Poniżej opis z książki „Pamiać”, w tym raport samego Trubeckiego dla cara.

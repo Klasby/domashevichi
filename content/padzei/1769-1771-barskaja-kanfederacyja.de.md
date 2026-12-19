@@ -1,7 +1,8 @@
 ---
 title: "Die Konföderation von Bar: Kämpfe bei Mysch und Stwolowitschi (1769–1771)"
 description: "Konföderierte gegen königliche und zaristische Truppen; Suworow schlägt Hetman Ogiński"
-weight: 3
+weight: 4
+years: "1769–1771"
 ---
 
 Die Konföderation von Bar – ein Aufstand des Adels der Rzeczpospolita gegen die russische Vorherrschaft – erreichte zweimal die Gegend um Damaschewitschi: 1769 bei Mysch und 1771 bei Stwolowitschi.

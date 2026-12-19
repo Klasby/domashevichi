@@ -1,7 +1,8 @@
 ---
 title: "The Maltese commandery in Stvolovichy (1609–1795)"
 description: "The Radziwiłłs, the Knights of Malta and the church in Stvolovichy"
-weight: 2
+weight: 1
+years: "1609–1795"
 ---
 
 For almost two centuries neighbouring Stvolovichy was the seat of a commandery of the Order of Malta, headed by the Radziwiłłs. Sources differ on the founding year: 1609 (“Pamiać”) or 1616 (“Nasze kościoły”).

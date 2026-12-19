@@ -1,7 +1,8 @@
 ---
 title: "Baro konfederacija: kautynės prie Myšės ir Stvalavičiuose (1769–1771)"
 description: "Konfederatai prieš karaliaus ir caro kariuomenę; Suvorovas sumuša etmoną Oginskį"
-weight: 3
+weight: 4
+years: "1769–1771"
 ---
 
 Baro konfederacija — Respublikos bajorų sukilimas prieš Rusijos įtaką — du kartus palietė Damaševičių apylinkes: 1769 m. prie Myšės ir 1771 m. Stvalavičiuose.

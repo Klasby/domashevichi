@@ -1,7 +1,8 @@
 ---
 title: "Komandoria maltańska w Stwołowiczach (1609–1795)"
 description: "Radziwiłłowie, kawalerowie maltańscy i kościół w Stwołowiczach"
-weight: 2
+weight: 1
+years: "1609–1795"
 ---
 
 Przez blisko dwa stulecia sąsiednie Stwołowicze były siedzibą komandorii zakonu maltańskiego, którą kierowali Radziwiłłowie. Rok założenia źródła podają różnie: 1609 („Pamiać”) lub 1616 („Nasze kościoły”).

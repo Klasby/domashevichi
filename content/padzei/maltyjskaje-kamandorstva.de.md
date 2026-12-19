@@ -1,7 +1,8 @@
 ---
 title: "Die Malteserkommende in Stwolowitschi (1609–1795)"
 description: "Die Radziwiłł, die Malteserritter und die Kirche in Stwolowitschi"
-weight: 2
+weight: 1
+years: "1609–1795"
 ---
 
 Fast zwei Jahrhunderte lang war das benachbarte Stwolowitschi Sitz einer Kommende des Malteserordens unter Führung der Radziwiłł. Das Gründungsjahr geben die Quellen unterschiedlich an: 1609 („Pamiać“) oder 1616 („Nasze kościoły“).
