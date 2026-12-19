@@ -196,3 +196,24 @@ details.fold>summary:hover>*{color:var(--accent)}
 details.fold>summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .fold-body{padding-bottom:.6rem}
 .fold-body details.fold:last-child{border-bottom:0}
+
+/* выпадаючыя падменю ў галоўнай навігацыі */
+.main-nav{align-items:center}
+.nav-dd{position:relative;display:inline-flex;align-items:center;gap:.1rem}
+.dd-btn{display:inline-flex;align-items:center;justify-content:center;padding:.3rem .2rem;margin:0;border:0;background:none;color:var(--muted);cursor:pointer;border-radius:.3rem;line-height:0}
+.dd-btn:hover,.nav-dd.open .dd-btn{color:var(--accent)}
+.dd-btn svg{transition:transform .15s}
+.nav-dd.open .dd-btn svg{transform:rotate(180deg)}
+.dd-panel{display:none;position:absolute;top:100%;inset-inline-start:-.8rem;z-index:30;margin-top:.55rem;min-width:16rem;max-width:26rem;max-height:calc(100vh - var(--hdr,4.5rem) - 1.5rem);overflow-y:auto;padding:.4rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);white-space:normal}
+.dd-panel::before{content:"";position:absolute}
+.nav-dd.open .dd-panel{display:block}
+@media(hover:hover){.nav-dd:hover .dd-panel,.nav-dd:focus-within .dd-panel{display:block}.nav-dd:hover::after{content:"";position:absolute;top:100%;inset-inline:0;height:.7rem}}
+.main-nav .dd-panel a{display:block;padding:.4rem .6rem;border-radius:.4rem;color:var(--fg);font-size:.88rem;line-height:1.35}
+.main-nav .dd-panel a:hover{background:var(--chip);color:var(--fg)}
+.main-nav .dd-panel a[aria-current]{background:var(--accent-tint,var(--chip));color:var(--accent-dark);font-weight:600}
+.main-nav .dd-panel a.dd-all{font-weight:600;color:var(--accent);border-bottom:1px solid var(--line);border-radius:.4rem .4rem 0 0;margin-bottom:.25rem}
+@media(max-width:760px){
+  .dd-panel{position:fixed;top:100%;inset-inline:.75rem;margin-top:0;min-width:0;max-width:none;max-height:calc(100vh - var(--hdr,6rem) - 1rem)}
+  .nav-dd:hover .dd-panel,.nav-dd:focus-within .dd-panel{display:none}
+  .nav-dd.open .dd-panel{display:block}
+}
