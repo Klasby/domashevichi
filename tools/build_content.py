@@ -20,9 +20,9 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     w(f'{C}/_index.{l}.md', fm(title=D['site'])+'\n'+loc(l,D['home']))
     import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra as X
     KEYS=[1800,1850,1875,1877,1895,1915,1924]
-    items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]+[(k,y,t,__import__('tr_parks').src(l)) for k,y,t in __import__('tr_parks').T[l]['e']]+[(1881,'1881',__import__('tr_sgkp').TL[l],__import__('tr_sgkp').src(l))]+[(1841,'1841',__import__('tr_mysh1841').tl(l),__import__('tr_mysh1841').src(l))]+[(1859,'1859',__import__('tr_snm1859').tl(l),__import__('tr_snm1859').src(l))]+__import__('tr_area').items(l)+[(k,y,t,s) for k,y,t,s,sc in __import__('tr_area2').items(l)]+[(1916.5,__import__('tr_baran').tl(l)[0],__import__('tr_baran').tl(l)[1],__import__('tr_baran').src(l))]
+    items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]+[(k,y,t,__import__('tr_parks').src(l)) for k,y,t in __import__('tr_parks').T[l]['e']]+[(1881,'1881',__import__('tr_sgkp').TL[l],__import__('tr_sgkp').src(l))]+[(1841,'1841',__import__('tr_mysh1841').tl(l),__import__('tr_mysh1841').src(l))]+[(1859,'1859',__import__('tr_snm1859').tl(l),__import__('tr_snm1859').src(l))]+__import__('tr_area').items(l)+[(k,y,t,s) for k,y,t,s,sc in __import__('tr_area2').items(l)]+[(1916.5,__import__('tr_baran').tl(l)[0],__import__('tr_baran').tl(l)[1],__import__('tr_baran').src(l))]+__import__('tr_zyskar').items(l)
     items.sort(key=lambda x:x[0])
-    AREA={1916.5}|__import__('tr_area').KEYS|__import__('tr_area2').KEYS
+    AREA={1916.5}|__import__('tr_area').KEYS|__import__('tr_area2').KEYS|__import__('tr_zyskar').KEYS
     tl='\n'.join(f'{{{{< tl y={json.dumps(y,ensure_ascii=False)} t={json.dumps(__import__('tr_titles').title(l,k),ensure_ascii=False)} scope="{"a" if k in AREA else "v"}" src={json.dumps(loc(l,s),ensure_ascii=False)} >}}}}{loc(l,t)}{{{{< /tl >}}}}' for k,y,t,s in items)
     w(f'{C}/historyja.{l}.md', fm(title=D['hist'][0],description=D['hist'][1])+'\n'+loc(l,D['hist'][2])+'\n\n{{< tlfilter >}}\n\n<ul class="timeline">\n'+tl+'\n</ul>\n')
     for sec,key,items in [('uladalniki','own',['korbuty','nejhof-lei','fon-molery']),('dakumenty','docs',['niab-147-3-18473','notaryus-1914','dziennik-1938','aftanazy','bundesarchiv','karta-1913'])]:
@@ -60,6 +60,10 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
             w(f'{C}/dakumenty/apisanne-1879.{l}.md', fm(title=t,description=dsc,weight=12)+'\n'+loc(l,body))
             import tr_parks; t,dsc,body=tr_parks.card(l)
             w(f'{C}/dakumenty/parki-2008.{l}.md', fm(title=t,description=dsc,weight=9)+'\n'+loc(l,body))
+            import tr_zyskar
+            t,dsc,body=tr_zyskar.card(l); w(f'{C}/dakumenty/zyskar-1913.{l}.md', fm(title=t,description=dsc,weight=9)+'\n'+loc(l,body))
+            t,dsc,body=tr_zyskar.card_thesis(l); w(f'{C}/dakumenty/zalinauskaite-2019.{l}.md', fm(title=t,description=dsc,weight=13)+'\n'+loc(l,body))
+            t,dsc,body=tr_zyskar.card_wiki(l); w(f'{C}/dakumenty/wiki-novaja-mysh.{l}.md', fm(title=t,description=dsc,weight=14)+'\n'+loc(l,body))
         if sec=='dakumenty':
             import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra as X
             src=open(os.path.join(ROOT,'tools/tree/translit.py')).read().split("src=json.load")[0]
@@ -89,7 +93,7 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     import tr_resid; tr_resid.write(ROOT,l,D); D['i18n']['source']=D['i18n'].get('source') or tr_resid.SRC_H[l]
     w(f'{C}/zhychary.{l}.md', fm(title=t,description=d)+'\n'+born_md(l))
     t,d,body=D['pra-praekt']; w(f'{C}/pra-praekt.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body))
-    import tr_zvychai; t,d,body=tr_zvychai.page(l); w(f'{C}/zvychai.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body))
+    import tr_zvychai; t,d,body=tr_zvychai.page(l); w(f'{C}/zvychai.{l}.md', fm(title=t,description=d)+'\n'+loc(l,body.rstrip()+'\n'+__import__('tr_zyskar').zvychai(l)))
     w(f'{ROOT}/i18n/{l}.toml', ''.join(f'{k} = {json.dumps(v,ensure_ascii=False)}\n' for k,v in {**D['i18n'],**__import__('tr_tlf').keys(l),**__import__('tr_zvychai').keys(l),'nav_sources':__import__('tr_krynicy').H[l]['title']}.items()))
     print(l,'ok')
 # Старонка «Крыніцы» (зьбіраецца з першых радкоў старонак у content/dakumenty)

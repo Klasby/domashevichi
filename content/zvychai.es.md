@@ -37,3 +37,14 @@ En 1879 Damashevichy pertenecía a la parroquia ortodoxa de la iglesia de San Al
 *Un arshín equivale a unos 71 cm.*
 
 {{< src >}}[Opisanie tserkvei i prijodov Minskoi eparjii, vol. IX (1879)](/es/dakumenty/apisanne-1879/), pp. 175–177{{< /src >}}
+
+## La Navidad en la parroquia católica de Novaya Mysh (1913)
+
+En 1913 la parroquia católica de la vecina Novaya Mysh tenía 5000 fieles. Los autores de «Nasze kościoły» anotaron allí estas costumbres:
+
+- En la iglesia se canta muy bien, algo que, según los autores, por desgracia no es frecuente en Bielorrusia.
+- En Año Nuevo, los cantores de villancicos recorren pueblos y aldeas con una estrella.
+- También se ha conservado el tradicional belén de títeres (batlieika).
+- En la noche de Año Nuevo todo el pueblo brilla con las estrellitas que se llevan por las calles, y el canto de villancicos no cesa. De casa en casa van con la estrella chicos y chicas, y hasta los mayores forman sus propios grupos.
+
+{{< src >}}[«Nasze kościoły» (1913)](/es/dakumenty/zyskar-1913/), p. [341](/img/zyskar-1913/s-341.jpg), [342](/img/zyskar-1913/s-342.jpg){{< /src >}}

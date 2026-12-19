@@ -37,3 +37,14 @@ In 1879 Damashevichy belonged to the Orthodox parish of St Alexander Nevsky chur
 *An arshin is about 71 cm.*
 
 {{< src >}}[Opisanie tserkvei i prikhodov Minskoi eparkhii, vol. IX (1879)](/en/dakumenty/apisanne-1879/), pp. 175–177{{< /src >}}
+
+## Christmas in the Catholic parish of Novaya Mysh (1913)
+
+In 1913 the Catholic parish in neighbouring Novaya Mysh had 5,000 faithful. The authors of “Nasze kościoły” recorded these customs there:
+
+- The singing in church is beautiful — which, the authors note, is unfortunately rare in Belarus.
+- At New Year, carollers go round the small towns and villages with a star.
+- The traditional nativity puppet theatre (batlejka) has also survived.
+- On New Year's night the whole town glitters with the little stars carried through the streets, and the carol singing never stops. Boys and girls go from house to house with the star, and even the older people form their own groups.
+
+{{< src >}}[«Nasze kościoły» (1913)](/en/dakumenty/zyskar-1913/), p. [341](/img/zyskar-1913/s-341.jpg), [342](/img/zyskar-1913/s-342.jpg){{< /src >}}

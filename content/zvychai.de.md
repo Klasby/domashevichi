@@ -37,3 +37,14 @@ description: "Bräuche der Pfarrei Stwolowitschi, zu der Damaschewitschi 1879 ge
 *Ein Arschin entspricht etwa 71 cm.*
 
 {{< src >}}[Opisanie zerkwei i prichodow Minskoi eparchii, H. IX (1879)](/de/dakumenty/apisanne-1879/), S. 175–177{{< /src >}}
+
+## Weihnachten in der katholischen Pfarrei Nowaja Mysch (1913)
+
+Die katholische Pfarrei im benachbarten Nowaja Mysch zählte 1913 5000 Gläubige. Die Autoren von „Nasze kościoły“ hielten dort folgende Bräuche fest:
+
+- In der Kirche wird schön gesungen – was in Belarus, wie die Autoren bemerken, leider selten ist.
+- Zu Neujahr ziehen Sternsinger mit einem Stern durch die Städtchen und Dörfer.
+- Auch das traditionelle Krippenspiel (Batlejka) hat sich erhalten.
+- In der Neujahrsnacht glitzert der ganze Ort von den Sternchen, die durch die Straßen getragen werden, und das Singen der Kolenden hört nicht auf. Burschen und Mädchen ziehen mit dem Stern von Haus zu Haus, und selbst die Älteren bilden eigene Gruppen.
+
+{{< src >}}[«Nasze kościoły» (1913)](/de/dakumenty/zyskar-1913/), S. [341](/img/zyskar-1913/s-341.jpg), [342](/img/zyskar-1913/s-342.jpg){{< /src >}}

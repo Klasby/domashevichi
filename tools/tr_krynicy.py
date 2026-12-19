@@ -3,7 +3,7 @@ import os, re, json
 GROUP = {  # slug -> група
  'niab-147-3-18473':'arch','myshch-1841':'arch','snm-1859':'arch','notaryus-1914':'arch','bundesarchiv':'arch',
  'sgkp-1881':'ref','apisanne-1879':'ref','spis-szlachty-1992':'ref',
- 'aftanazy':'books','baranowitschi-1925':'books','pamiac-2000':'books','parki-2008':'books',
+ 'aftanazy':'books','zyskar-1913':'books','zalinauskaite-2019':'books','wiki-novaja-mysh':'ref','baranowitschi-1925':'books','pamiac-2000':'books','parki-2008':'books',
  'dziennik-1938':'press','karta-1913':'maps'}
 ORDER = ['arch','ref','books','press','maps','other','family']
 H = {

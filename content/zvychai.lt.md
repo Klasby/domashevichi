@@ -37,3 +37,14 @@ description: "Stvalavičių parapijos, kuriai 1879 m. priklausė Damaševičiai,
 *Aršinas — apie 71 cm.*
 
 {{< src >}}[Описание церквей и приходов Минской епархии, IX sąs. (1879)](/lt/dakumenty/apisanne-1879/), p. 175–177{{< /src >}}
+
+## Kalėdos Naujosios Myšės katalikų parapijoje (1913)
+
+Kaimyninės Naujosios Myšės katalikų parapijoje 1913 m. buvo 5000 tikinčiųjų. Knygos „Nasze kościoły“ autoriai čia užrašė tokius papročius:
+
+- Bažnyčioje gražiai giedama — Baltarusijoje, kaip pažymi autoriai, tai, deja, nedažnas reiškinys.
+- Naujųjų metų proga po miestelius ir kaimus vaikšto kalėdotojai su žvaigžde.
+- Išliko ir tradicinė prakartėlė (batleika).
+- Naujųjų metų naktį visas miestelis spindi nuo gatvėmis nešiojamų žvaigždučių, o kalėdinės giesmės nenutyla. Nuo namų prie namų su žvaigžde eina vaikinai ir merginos, į būrius susiburia net vyresnieji.
+
+{{< src >}}[«Nasze kościoły» (1913)](/lt/dakumenty/zyskar-1913/), p. [341](/img/zyskar-1913/s-341.jpg), [342](/img/zyskar-1913/s-342.jpg){{< /src >}}

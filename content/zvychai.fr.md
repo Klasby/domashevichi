@@ -37,3 +37,14 @@ En 1879, Damachevitchy faisait partie de la paroisse orthodoxe de l'église Sain
 *Une archine vaut environ 71 cm.*
 
 {{< src >}}[Opisanie tserkveï i prikhodov Minskoï eparkhii, fasc. IX (1879)](/fr/dakumenty/apisanne-1879/), p. 175–177{{< /src >}}
+
+## Noël dans la paroisse catholique de Novaïa Mych (1913)
+
+En 1913, la paroisse catholique de la voisine Novaïa Mych comptait 5 000 fidèles. Les auteurs de « Nasze kościoły » y ont noté ces coutumes :
+
+- On chante très bien à l'église — ce qui, notent les auteurs, est malheureusement rare en Biélorussie.
+- Au Nouvel An, des chanteurs de noëls parcourent bourgs et villages avec une étoile.
+- La crèche traditionnelle de marionnettes (batleïka) s'est elle aussi conservée.
+- La nuit du Nouvel An, tout le bourg scintille des petites étoiles portées dans les rues, et les noëls ne cessent pas. Garçons et filles vont de maison en maison avec l'étoile, et même les plus âgés forment leurs propres groupes.
+
+{{< src >}}[«Nasze kościoły» (1913)](/fr/dakumenty/zyskar-1913/), p. [341](/img/zyskar-1913/s-341.jpg), [342](/img/zyskar-1913/s-342.jpg){{< /src >}}

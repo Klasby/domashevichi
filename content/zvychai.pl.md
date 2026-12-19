@@ -37,3 +37,14 @@ W 1879 r. Domaszewicze należały do prawosławnej parafii cerkwi św. Aleksandr
 *Arszyn — około 71 cm.*
 
 {{< src >}}[Описание церквей и приходов Минской епархии, z. IX (1879)](/pl/dakumenty/apisanne-1879/), s. 175–177{{< /src >}}
+
+## Boże Narodzenie w parafii katolickiej w Nowej Myszy (1913)
+
+Parafia katolicka w sąsiedniej Nowej Myszy liczyła w 1913 r. 5000 wiernych. Autorzy „Naszych kościołów” odnotowali tu takie zwyczaje:
+
+- W kościele ładnie śpiewają — na Białej Rusi, jak zaznaczają autorzy, zjawisko niestety nieczęste.
+- Na Nowy Rok chodzą po miasteczkach i wsiach kolędnicy z gwiazdą.
+- Zachowała się też tradycyjna szopka.
+- W noc noworoczną całe miasteczko błyszczy od gwiazdeczek noszonych po ulicach, a śpiew kolęd nie ustaje. Od domu do domu chodzą z gwiazdą chłopcy i dziewczęta, a nawet starsi tworzą swoje grupy.
+
+{{< src >}}[«Nasze kościoły» (1913)](/pl/dakumenty/zyskar-1913/), s. [341](/img/zyskar-1913/s-341.jpg), [342](/img/zyskar-1913/s-342.jpg){{< /src >}}
