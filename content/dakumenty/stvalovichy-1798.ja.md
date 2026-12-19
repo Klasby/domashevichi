@@ -28,7 +28,7 @@ weight: 6
 - **29.XI.1799** — **ダマシェヴィチ.** 29日。貴族 Kazimierz Borkowski死去、70歳。秘跡を受けた。教区墓地に埋葬。 · [画像 225](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9S-JQC8-Z)<br><span class="orig">ラテン語原文: «Domaszewicze. Die 29. Mortuus est G. D. Casimirus Borkowski Annorum Vitae 70, Munitus Sacramentis. Sepultus in Coemeterio Parochiali.»</span>
 - **14.XII.1799** — **ダマシェヴィチ.** 14日。Katarzyna Pławska死去、60歳。秘跡を受けた。教区墓地に埋葬。 · [画像 225](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9S-JQC8-Z)<br><span class="orig">ラテン語原文: «Domaszewicze. Die 14. Mortua est Catharina Pławska Annorum Vitae 60, Munita Sacramentis. Sepulta in Coemeterio Parochiali.»</span>
 
-*(?) は読みが不確かな箇所。代父母は他村の住民の可能性もある。1月と4月の記録の1801年はページ順による。村のカトリック信徒はストヴォロヴィチ教区に属していた。この簿冊には村名が繰り返し現れるが、確認したノヴァヤ・ムィシ教会1798–1800年の記録（FamilySearch, DGS 007791028）には見えない。 1799年4月28日の記録（カタジナ・リノフスカ）は、もう一方の写し（画像214）ではドゥルニェヴィチェとされている。*
+*(?) は読みが不確かな箇所。代父母は他村の住民の可能性もある。1月と4月の記録の1801年はページ順による。ダマシェヴィチのカトリック信徒の多く（ブイコ、プワフスキ、ホウビツキ、ルサコフスキ家）はストヴォロヴィチ教区に属したが、ノヴァヤ・ムィシのカトリック教会で結婚・洗礼を受けた住民もいる（[ノヴァヤ・ムィシ・カトリック教会（1799–1801年）](/ja/dakumenty/myshch-kasciol-1799/)参照）。 1799年4月28日の記録（カタジナ・リノフスカ）は、もう一方の写し（画像214）ではドゥルニェヴィチェとされている。*
 
 ## 近隣の村：ストヴォロヴィチ、ザオシエ、ドロホブィリ
 

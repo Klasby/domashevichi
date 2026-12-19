@@ -69,6 +69,9 @@ def extra(l, D):
     import tr_stv1798 as S
     srcs.append({'t':S.T[l][0],'u':f'/{l}/dakumenty/stvalovichy-1798/'}); k=len(srcs)-1
     for n_,inf in S.people(l): people.append({'n':flip_pair(n_,l),'i':inf,'s':k})
+    import tr_mysh_cath as MC
+    srcs.append({'t':MC.T[l][0],'u':f'/{l}/dakumenty/myshch-kasciol-1799/'}); k=len(srcs)-1
+    for n_,inf in MC.people(l): people.append({'n':flip_pair(n_,l),'i':inf,'s':k})
     # 1875 і 1938 — з тэксту старонкі «Жыхары»
     body=D['zhychary'][2].split('\n\n',1)[1]
     m=re.search(r'\*\*(.+?)\*\*\s*[,，—]?\s*(.+?)\s*—\s*\[[^\]]+\]\((/dakumenty/[^)]+)\)',body)

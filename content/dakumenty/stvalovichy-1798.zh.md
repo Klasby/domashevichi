@@ -28,7 +28,7 @@ weight: 6
 - **29.XI.1799** — **达马舍维奇.** 29日。贵族 Kazimierz Borkowski去世，享年70岁，已领受圣事。葬于教区墓地。 · [图像 225](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9S-JQC8-Z)<br><span class="orig">拉丁文原文: «Domaszewicze. Die 29. Mortuus est G. D. Casimirus Borkowski Annorum Vitae 70, Munitus Sacramentis. Sepultus in Coemeterio Parochiali.»</span>
 - **14.XII.1799** — **达马舍维奇.** 14日。Katarzyna Pławska去世，享年60岁，已领受圣事。葬于教区墓地。 · [图像 225](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9S-JQC8-Z)<br><span class="orig">拉丁文原文: «Domaszewicze. Die 14. Mortua est Catharina Pławska Annorum Vitae 60, Munita Sacramentis. Sepulta in Coemeterio Parochiali.»</span>
 
-*(?) 表示辨读不确定。教父母也可能住在别的村子。1月和4月两条记录的年份1801年依页序推定。该村天主教徒属于斯托沃洛维奇堂区：此处村名反复出现，而在已查阅的新梅什教堂1798–1800年登记页（FamilySearch, DGS 007791028）中没有。 1799年4月28日的记录（卡塔日娜·利诺夫斯卡）在另一份副本（图像214）中记在杜尔涅维奇村名下。*
+*(?) 表示辨读不确定。教父母也可能住在别的村子。1月和4月两条记录的年份1801年依页序推定。达马舍维奇的天主教徒大多（布伊科、普瓦夫斯基、霍乌比茨基、鲁萨科夫斯基等家）属于斯托沃洛维奇堂区；也有村民在新梅什天主教堂结婚和为子女施洗（见[新梅什天主教堂（1799–1801年）](/zh/dakumenty/myshch-kasciol-1799/)）。 1799年4月28日的记录（卡塔日娜·利诺夫斯卡）在另一份副本（图像214）中记在杜尔涅维奇村名下。*
 
 ## 邻村：斯托沃洛维奇、扎奥谢、多罗霍贝利
 

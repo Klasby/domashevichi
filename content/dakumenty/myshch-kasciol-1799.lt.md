@@ -1,0 +1,15 @@
+---
+title: "Naujosios Myšės bažnyčia, 1799–1801"
+description: "1799–1801: Naujosios Myšės bažnyčios metrikos"
+weight: 6
+---
+
+<span class="tag">Metrikų knyga</span> Metryki Kościoła Parafialnego Nowo-Myskiego, 1797–1801; FamilySearch, DGS 007791028.
+
+Naujosios Myšės Romos katalikų parapinės bažnyčios (Slonimo dekanatas) metrikos. Kaimo pavadinimas nurodytas skiltyje „Nazwiska Mieysca“ arba paraštėje — „Domaszewicze“. Tuokė ir krikštijo kunigas Ignotas Denisevičius. Žemiau — visi rasti įrašai iš Damaševičių:
+
+- **23.VI.1799** · santuoka — **Damaševičiai.** Aš, tas pats (Ignotas Denisevičius, — A. Klačka), po trijų skelbimų, neradęs kanoninių kliūčių, palaiminau teisėtą santuoką tarp Andriaus Serasnio (?), jaunuolio, ir Marijonos Hetmančykovnos (?), merginos. Liudytojai — Simonas Kaleda ir Teodoras Harbačius. · [vaizdas 638](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9M-1S7F-T) · [vaizdas 643](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9M-1S91-8)<br><span class="orig">Originalas lotyniškai: «Ego idem qui supra benedixi Matrimonium legitime contractum … inter Andream Sierasny (?) Juvenem et Mariannam Hetmanczykówna (?) Virginem. Testes Simon Kaleda et Theodorus Harbacz»</span>
+- **21.VII.1799** · santuoka — **Damaševičiai.** Aš, tas pats, po trijų skelbimų, neradęs kanoninių kliūčių, patvirtinau teisėtą santuoką tarp Bazilijaus Kislačiaus (?), jaunuolio, ir Kristinos Leonovičienės, našlės. Liudytojai — Ignotas Urypčykas (?) ir Benediktas Urypčykas (?). · [vaizdas 638](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9M-1S7F-T)<br><span class="orig">Originalas lotyniškai: «Ego idem qui supra confirmavi Matrimonium legitime contractum … inter Basilium Kiślacz (?) Juvenem et Christinam Leonowiczowa Viduam. Testibus Ignatio Urypczyk (?) et Benedicto Urypczyk (?)»</span>
+- **8.IV.1801** · krikštas — **Damaševičiai.** 1801 m. balandžio 8 d. Aš, tas pats (Ignotas Denisevičius, — A. Klačka), pakrikštijau kūdikį vardu Kotryna, teisėtų sutuoktinių Bazilijaus Kislačiaus (?) ir Kristinos dukterį. Krikštatėviai — Jurgis Kirdziukas ir Kristina Borova (?). · [vaizdas 672](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9M-1SCW-5) · [vaizdas 668](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS9M-1SCQ-W)<br><span class="orig">Originalas lotyniškai: «Anno 1801 die 8 Aprilis Ego idem baptizavi Infantem nomine Catharinam filiam Basilii Kiślacz (?) et Christinae LLC. Levantes Georgius Kirdziuk et Christina Borowa (?)»</span>
+
+*Ženklas (?) — nepatikimas skaitymas. 1799 m. santuoka įrašyta dviejose knygos kopijose. Bazilijus Kislačius (?) ir Kristina, 1801 m. pakrikštytos Kotrynos tėvai, greičiausiai ta pati pora, susituokusi 1799 m.*
