@@ -179,3 +179,9 @@ html{scroll-padding-top:calc(var(--hdr,4.5rem) + .75rem)}
 .born-body{padding:0 0 .7rem .9rem;border-inline-start:2px solid var(--line);margin-bottom:.4rem}
 .born-body .born-src{margin-top:.3rem}
 .born-src::before{content:none}
+/* Уладальнікі: назва і апісаньне ў адзін радок */
+.list-uladalniki a{display:flex;align-items:baseline;gap:.25rem .7rem;flex-wrap:wrap}
+.list-uladalniki a b{flex:none}
+.list-uladalniki a b:has(.ev-y)+span{padding-inline-start:0;display:inline}
+.list-uladalniki a>span::before{content:"— ";color:var(--muted)}
+@media(max-width:600px){.list-uladalniki a{display:block}.list-uladalniki a>span{display:block}.list-uladalniki a>span::before{content:none}}
