@@ -168,3 +168,14 @@ html{scroll-padding-top:calc(var(--hdr,4.5rem) + .75rem)}
 .list a b:has(.ev-y){display:flex;align-items:baseline}.list a b .ev-y{flex:none}@media(max-width:600px){.list a b:has(.ev-y){display:block}.list a b .ev-y{min-width:0}}
 .list a b .ev-y{min-width:7.2rem}.list a b:has(.ev-y)+span{padding-inline-start:7.8rem}@media(max-width:600px){.list a b .ev-y{min-width:0}.list a b:has(.ev-y)+span{padding-inline-start:0}}
 .orig{display:block;font-family:var(--sans);font-size:.8rem;color:var(--muted);font-style:italic;margin:.15rem 0 .35rem}
+/* Жыхары: разгортваны сьпіс */
+.born li{display:block;padding:0;border-bottom:1px solid var(--line)}
+.born-d>summary{list-style:none;cursor:pointer;padding:.55rem 1.8rem .55rem 0;position:relative}
+.born-d>summary::-webkit-details-marker{display:none}
+.born-d>summary::after{content:"";position:absolute;inset-inline-end:.4rem;top:.95rem;width:.45rem;height:.45rem;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg);transition:transform .15s}
+.born-d[open]>summary::after{transform:rotate(-135deg);top:1.15rem}
+.born-d>summary:hover b{color:var(--accent)}
+.born-d>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.born-body{padding:0 0 .7rem .9rem;border-inline-start:2px solid var(--line);margin-bottom:.4rem}
+.born-body .born-src{margin-top:.3rem}
+.born-src::before{content:none}

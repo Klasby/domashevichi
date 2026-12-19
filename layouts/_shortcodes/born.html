@@ -1,4 +1,3 @@
-<div class="born-head" aria-hidden="true"><span></span><span>{{ i18n "source" }}</span></div>
 <ol class="born" id="born-list" data-src="/data/born.{{ site.Language.Lang }}.json" data-extra="/data/extra.{{ site.Language.Lang }}.json" data-lang="{{ site.Language.Lang }}"
  data-t='{{ dict "parents" (i18n "tree_parents") "spouses" (i18n "tree_spouses") "children" (i18n "tree_children") "siblings" (i18n "tree_siblings") "source" (i18n "source") | jsonify }}'></ol>
 <script>
@@ -17,12 +16,12 @@ Promise.all([fetch(bl.dataset.src).then(r=>r.json()),fetch(bl.dataset.extra).the
     const ad=A[p.id]||[];
     const dt=(p.lines.find(l=>/\d/.test(l))||'');
     const parts=[[T.parents,p.parents],[T.spouses,p.spouses],[T.children,p.children],[T.siblings,sibs(p)]].map(([t,ids])=>ids.length?`<span>${esc(t)}: ${ids.map(sh).join(', ')}</span>`:'').filter(Boolean).join(' · ');
-    return {k:nm(p),h:`<li id="b${p.id}"><div><b>${esc(nm(p))}</b> ${esc(dt)}${parts?`<div class="born-rel">${parts}</div>`:''}${ad.map(e=>`<div class="born-add">${esc(e.i)}</div>`).join('')}</div><div class="born-src">${[src(0)].concat(ad.map(e=>src(e.s))).join('<br>')}</div></li>`};
-  }).concat(x.people.filter(p=>p.id==null).map((p,i)=>({k:p.n,h:`<li id="x${i}"><div><b>${esc(p.n)}</b> — ${esc(p.i)}${p.r?` (№${p.r.map(r=>`<a href="${r.u}">${esc(r.t)}</a>`).join(', ')})`:''}</div><div class="born-src">${src(p.s)}</div></li>`})));
+    return {k:nm(p),h:`<li id="b${p.id}"><details class="born-d"><summary><b>${esc(nm(p))}</b> ${esc(dt)}</summary><div class="born-body">${parts?`<div class="born-rel">${parts}</div>`:''}${ad.map(e=>`<div class="born-add">${esc(e.i)}</div>`).join('')}<div class="born-src">${esc(T.source)}: ${[src(0)].concat(ad.map(e=>src(e.s))).join('; ')}</div></div></details></li>`};
+  }).concat(x.people.filter(p=>p.id==null).map((p,i)=>({k:p.n,h:`<li id="x${i}"><details class="born-d"><summary><b>${esc(p.n)}</b> — ${esc(p.i)}</summary><div class="born-body">${p.r?`<div class="born-add">№${p.r.map(r=>`<a href="${r.u}">${esc(r.t)}</a>`).join(', ')}</div>`:''}<div class="born-src">${esc(T.source)}: ${src(p.s)}</div></div></details></li>`})));
   const key=s=>s.replace(/[()?]/g,'').trim();
   rows.sort((a,b)=>key(a.k).localeCompare(key(b.k),LANG,{sensitivity:'base'}));
   bl.innerHTML=rows.map(r=>r.h).join('');
-  if(location.hash){const t=document.querySelector(location.hash); if(t) t.scrollIntoView();}
+  const go=()=>{if(!location.hash)return;const t=document.getElementById(location.hash.slice(1));if(t&&bl.contains(t)){const dd=t.querySelector('details');if(dd)dd.open=true;t.scrollIntoView();}};go();addEventListener('hashchange',go);
 });
 })();
 </script>
