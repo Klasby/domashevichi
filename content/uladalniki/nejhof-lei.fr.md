@@ -2,6 +2,7 @@
 title: "Neuhof-Ley"
 description: "Ivan Ossipovitch et Flora Pavlovna Neuhof-Ley, années 1870"
 weight: 2
+years: "1875–1877"
 ---
 
 Aftanazy écrit que dans la seconde moitié du XIXe siècle le domaine passa, sans doute par les femmes, à la famille peu connue « Lej ». Le dossier d'archives de 1875–1877 donne le nom exact de la famille : **Neuhof-Ley**.

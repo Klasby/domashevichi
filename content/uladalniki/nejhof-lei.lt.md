@@ -2,6 +2,7 @@
 title: "Neuhofai-Lėjai"
 description: "Ivanas Osipovičius ir Flora Pavlovna Neuhof-Ley, XIX a. 8-asis dešimtmetis"
 weight: 2
+years: "1875–1877"
 ---
 
 Aftanazis rašo, kad XIX a. antrojoje pusėje dvaras, tikriausiai per moterišką liniją, perėjo mažai žinomai «Lej» giminei. 1875–1877 m. archyvinė byla nurodo tikslų giminės vardą — **Neuhof-Ley**.

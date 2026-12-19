@@ -2,6 +2,7 @@
 title: "Neuhof-Leyowie"
 description: "Iwan Osipowicz i Flora Pawłowna Neuhof-Ley, lata 70. XIX w."
 weight: 2
+years: "1875–1877"
 ---
 
 Aftanazy pisze, że w drugiej połowie XIX w. majątek przeszedł, zapewne po kądzieli, do mało znanej rodziny «Lej». Akta archiwalne z lat 1875–1877 podają dokładne nazwisko rodu — **Neuhof-Ley**.

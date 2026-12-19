@@ -2,6 +2,7 @@
 title: "Korbut"
 description: "Propriétaires dans la première moitié du XIXe siècle"
 weight: 1
+years: "1re moitié XIXe s."
 ---
 
 Selon Roman Aftanazy, Damachevitchy appartenait dans la première moitié du XIXe siècle à la famille Korbut, armoiries Korczak, dite Karaffa, « z Siedliszcza ».

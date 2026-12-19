@@ -2,6 +2,7 @@
 title: "Korbut"
 description: "Besitzer in der ersten Hälfte des 19. Jh."
 weight: 1
+years: "1. H. 19. Jh."
 ---
 
 Nach Roman Aftanazy gehörte Damaschewitschi in der ersten Hälfte des 19. Jahrhunderts der Familie Korbut mit dem Wappen Korczak, genannt Karaffa, «z Siedliszcza».

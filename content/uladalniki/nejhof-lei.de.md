@@ -2,6 +2,7 @@
 title: "Neuhof-Ley"
 description: "Iwan Ossipowitsch und Flora Pawlowna Neuhof-Ley, 1870er Jahre"
 weight: 2
+years: "1875–1877"
 ---
 
 Aftanazy schreibt, dass das Gut in der zweiten Hälfte des 19. Jahrhunderts, vermutlich über die weibliche Linie, an die wenig bekannte Familie «Lej» überging. Die Archivakte von 1875–1877 nennt den genauen Namen: **Neuhof-Ley**.

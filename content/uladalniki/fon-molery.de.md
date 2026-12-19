@@ -1,7 +1,8 @@
 ---
 title: "Von Moller"
 description: "Alexander Alexandrowitsch von Moller, Besitzer ab 1895"
-weight: 3
+weight: 5
+years: "1895–1914"
 ---
 
 **Alexander Alexandrowitsch von Moller**, Podessaul des Donkosakenheeres, wurde durch einen am 6. Juli 1895 bestätigten Kaufvertrag (Nr. 39) Besitzer des Gutes Damaschewitschi mit dem Vorwerk Kosi Haj. Verkäuferin war **Ljubow Wassiljewna Murawjowa**, Ehefrau eines Hofrats.

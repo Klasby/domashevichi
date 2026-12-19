@@ -1,7 +1,8 @@
 ---
 title: "Von Mollers"
 description: "Alexander Alexandrovich von Moller, owner from 1895"
-weight: 3
+weight: 5
+years: "1895–1914"
 ---
 
 **Alexander Alexandrovich von Moller**, a podesaul of the Don Cossack Host, became owner of the Damashevichy estate with the Kozi Haj farmstead under a purchase deed approved on 6 July 1895 (no. 39). The seller was **Lyubov Vasilyevna Muravyova**, wife of a court councillor.

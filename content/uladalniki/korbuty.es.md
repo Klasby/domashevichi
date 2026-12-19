@@ -2,6 +2,7 @@
 title: "Korbut"
 description: "Propietarios en la primera mitad del siglo XIX"
 weight: 1
+years: "1.ª mitad s. XIX"
 ---
 
 Según Roman Aftanazy, en la primera mitad del siglo XIX Damashevichy pertenecía a la familia Korbut, del escudo Korczak, llamada Karaffa, «z Siedliszcza».

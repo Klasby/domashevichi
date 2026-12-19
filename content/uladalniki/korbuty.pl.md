@@ -2,6 +2,7 @@
 title: "Korbutowie"
 description: "Właściciele w pierwszej połowie XIX w."
 weight: 1
+years: "I poł. XIX w."
 ---
 
 Według Romana Aftanazego w pierwszej połowie XIX w. Domaszewicze należały do Korbutów herbu Korczak, zwanych Karaffa, «z Siedliszcza».

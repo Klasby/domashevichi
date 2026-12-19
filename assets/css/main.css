@@ -166,3 +166,4 @@ html{scroll-padding-top:calc(var(--hdr,4.5rem) + .75rem)}
 @media(max-width:600px){.timeline .tl-d>summary .tl-t{font-size:.95rem;line-height:1.4}.timeline .tl-d>summary .y:not(.tl-t){font-size:.88rem}}
 .list a b .ev-y{display:inline-block;min-width:5.6rem;margin-inline-end:.6rem;font-family:var(--sans);font-size:.92rem;color:var(--accent);white-space:nowrap}.list a b:has(.ev-y)+span{padding-inline-start:6.2rem}@media(max-width:600px){.list a b:has(.ev-y)+span{padding-inline-start:0}}
 .list a b:has(.ev-y){display:flex;align-items:baseline}.list a b .ev-y{flex:none}@media(max-width:600px){.list a b:has(.ev-y){display:block}.list a b .ev-y{min-width:0}}
+.list a b .ev-y{min-width:7.2rem}.list a b:has(.ev-y)+span{padding-inline-start:7.8rem}@media(max-width:600px){.list a b .ev-y{min-width:0}.list a b:has(.ev-y)+span{padding-inline-start:0}}

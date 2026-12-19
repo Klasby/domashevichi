@@ -2,6 +2,7 @@
 title: "Neuhof-Leys"
 description: "Ivan Osipovich and Flora Pavlovna Neuhof-Ley, 1870s"
 weight: 2
+years: "1875–1877"
 ---
 
 Aftanazy writes that in the second half of the 19th century the estate passed, probably through the female line, to the little-known «Lej» family. The archival file of 1875–1877 gives the family's exact name: **Neuhof-Ley**.

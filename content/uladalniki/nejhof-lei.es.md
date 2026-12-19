@@ -2,6 +2,7 @@
 title: "Neuhof-Ley"
 description: "Iván Ósipovich y Flora Pávlovna Neuhof-Ley, década de 1870"
 weight: 2
+years: "1875–1877"
 ---
 
 Aftanazy escribe que en la segunda mitad del siglo XIX la finca pasó, probablemente por línea femenina, a la poco conocida familia «Lej». El expediente de archivo de 1875–1877 da el nombre exacto: **Neuhof-Ley**.

@@ -2,6 +2,7 @@
 title: "Korbutai"
 description: "Savininkai XIX a. pirmojoje pusėje"
 weight: 1
+years: "XIX a. I pusė"
 ---
 
 Pasak Romano Aftanazio, XIX a. pirmojoje pusėje Damaševičiai priklausė Korčako herbo Korbutams, vadintiems Karafa, «z Siedliszcza».

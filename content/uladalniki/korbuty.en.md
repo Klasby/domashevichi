@@ -2,6 +2,7 @@
 title: "Korbuts"
 description: "Owners in the first half of the 19th century"
 weight: 1
+years: "early 19th c."
 ---
 
 According to Roman Aftanazy, in the first half of the 19th century Damashevichy belonged to the Korbut family of the Korczak coat of arms, with the byname Karaffa, «z Siedliszcza».

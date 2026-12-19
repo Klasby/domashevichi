@@ -1,7 +1,8 @@
 ---
 title: "Von Mollerowie"
 description: "Aleksander Aleksandrowicz von Moller, właściciel od 1895 r."
-weight: 3
+weight: 5
+years: "1895–1914"
 ---
 
 **Aleksander Aleksandrowicz von Moller**, podesauł Wojska Dońskiego, stał się właścicielem majątku Domaszewicze z folwarkiem Kozi Gaj na mocy aktu kupna zatwierdzonego 6 lipca 1895 r. (nr 39). Sprzedającą była **Lubow Wasiljewna Murawjowa**, żona radcy dworu.

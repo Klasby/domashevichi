@@ -1,7 +1,8 @@
 ---
 title: "Von Moller"
 description: "Aleksandr Aleksándrovich von Moller, propietario desde 1895"
-weight: 3
+weight: 5
+years: "1895–1914"
 ---
 
 **Aleksandr Aleksándrovich von Moller**, podesaúl de la Hueste del Don, se convirtió en propietario de la finca de Damashevichy con la granja de Kozi Haj mediante una escritura de compra aprobada el 6 de julio de 1895 (n.º 39). La vendedora fue **Liubov Vasílievna Muraviova**, esposa de un consejero de corte.

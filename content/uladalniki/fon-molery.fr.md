@@ -1,7 +1,8 @@
 ---
 title: "Von Moller"
 description: "Alexandre Alexandrovitch von Moller, propriétaire à partir de 1895"
-weight: 3
+weight: 5
+years: "1895–1914"
 ---
 
 **Alexandre Alexandrovitch von Moller**, podiessaoul de l'Armée du Don, devint propriétaire du domaine de Damachevitchy avec la ferme de Kozi Haï par un acte d'achat approuvé le 6 juillet 1895 (n° 39). La vendeuse était **Lioubov Vassilievna Mouraviova**, épouse d'un conseiller de cour.
