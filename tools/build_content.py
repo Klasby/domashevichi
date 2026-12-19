@@ -71,6 +71,7 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
                 base='en' if l in ('ja','zh','ar') else l
                 return ' '.join(ns['lat_be'](x,base) for x in name.split())+f' ({yr})'
             body=f'<span class="tag">{tag}</span> {X.BOOK}.\n\n{intro}\n\n- {b1}\n- {b2}\n\n## {h1}\n\n'+''.join(f'- {nm(e)}\n' for e in X.SOLDIERS)+f'\n## {h2}\n\n'+''.join(f'- {nm(e)}\n' for e in X.PARTISANS)+f'\n*{note}*\n'
+            body=X.link_pages(l,body)+X.scans_block(l,[int(f[2:5]) for f in sorted(os.listdir(os.path.join(ROOT,'static/img/pamiac-2000')))])
             w(f'{C}/dakumenty/pamiac-2000.{l}.md', fm(title=t,description=dsc,weight=7)+'\n'+loc(l,body))
     t,d,h,caps=D['foto']
     import sys; sys.path.insert(0,os.path.join(ROOT,'tools')); import tr_extra2 as X2

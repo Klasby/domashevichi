@@ -8,10 +8,10 @@ weight: 7
 
 The historical and documentary chronicle 'Pamiać' (Memory) on Baranavichy and Baranavichy District (in Belarusian). On Damashevichy it contains:
 
-- an entry on the village (p. 699): households and inhabitants in the early 20th century, in 1921 and 1998, and the mass-grave memorial;
-- the 1890 school (p. 133), a 1939 deputy (p. 195), the 1943 'rail war' (p. 331);
+- an entry on the village (p. [699](/img/pamiac-2000/s-699.jpg)): households and inhabitants in the early 20th century, in 1921 and 1998, and the mass-grave memorial;
+- the 1890 school (p. [133](/img/pamiac-2000/s-133.jpg)), a 1939 deputy (p. [195](/img/pamiac-2000/s-195.jpg)), the 1943 'rail war' (p. [331](/img/pamiac-2000/s-331.jpg));
 
-## Soldiers from Damashevichy killed or missing (p. 476)
+## Soldiers from Damashevichy killed or missing (p. [476](/img/pamiac-2000/s-476.jpg))
 
 - Kislach Mikalai Danilavich (1922)
 - Kuchynski Aliaksandr Kirylavich (1916)
@@ -24,7 +24,7 @@ The historical and documentary chronicle 'Pamiać' (Memory) on Baranavichy and B
 - Shcharbatsevich Mikhail Pakhomavich (1916)
 - Yatchenia Vasil Yakubavich (1917)
 
-## Partisans from Damashevichy who were killed (p. 404)
+## Partisans from Damashevichy who were killed (p. [404](/img/pamiac-2000/s-404.jpg))
 
 - Bialkievich Vasil Fiodaravich (1905)
 - Vauchetski Paviel Prakopavich (1918)
@@ -35,3 +35,7 @@ The historical and documentary chronicle 'Pamiać' (Memory) on Baranavichy and B
 - Shchasny Anton Savielyevich (1898)
 
 *Names are transliterated from the book.*
+
+## Page scans
+
+Pages of the book cited on this site: [5](/img/pamiac-2000/s-005.jpg), [6](/img/pamiac-2000/s-006.jpg), [8](/img/pamiac-2000/s-008.jpg), [9](/img/pamiac-2000/s-009.jpg), [10](/img/pamiac-2000/s-010.jpg), [11](/img/pamiac-2000/s-011.jpg), [13](/img/pamiac-2000/s-013.jpg), [37](/img/pamiac-2000/s-037.jpg), [38](/img/pamiac-2000/s-038.jpg), [41](/img/pamiac-2000/s-041.jpg), [42](/img/pamiac-2000/s-042.jpg), [43](/img/pamiac-2000/s-043.jpg), [44](/img/pamiac-2000/s-044.jpg), [45](/img/pamiac-2000/s-045.jpg), [46](/img/pamiac-2000/s-046.jpg), [47](/img/pamiac-2000/s-047.jpg), [91](/img/pamiac-2000/s-091.jpg), [124](/img/pamiac-2000/s-124.jpg), [133](/img/pamiac-2000/s-133.jpg), [161](/img/pamiac-2000/s-161.jpg), [164](/img/pamiac-2000/s-164.jpg), [165](/img/pamiac-2000/s-165.jpg), [166](/img/pamiac-2000/s-166.jpg), [167](/img/pamiac-2000/s-167.jpg), [168](/img/pamiac-2000/s-168.jpg), [195](/img/pamiac-2000/s-195.jpg), [234](/img/pamiac-2000/s-234.jpg), [235](/img/pamiac-2000/s-235.jpg), [236](/img/pamiac-2000/s-236.jpg), [270](/img/pamiac-2000/s-270.jpg), [331](/img/pamiac-2000/s-331.jpg), [400](/img/pamiac-2000/s-400.jpg), [404](/img/pamiac-2000/s-404.jpg), [476](/img/pamiac-2000/s-476.jpg), [558](/img/pamiac-2000/s-558.jpg), [699](/img/pamiac-2000/s-699.jpg), [715](/img/pamiac-2000/s-715.jpg), [719](/img/pamiac-2000/s-719.jpg), [724](/img/pamiac-2000/s-724.jpg), [725](/img/pamiac-2000/s-725.jpg)

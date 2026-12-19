@@ -1,9 +1,29 @@
 # Дадатковыя пункты храналёгіі і картка кнігі «Памяць» (2000)
 BOOK="«Памяць. Баранавічы. Баранавіцкі раён». Мінск: БелТА, 2000"
 PG={'be':'с.','ru':'с.','uk':'с.','pl':'s.','lt':'p.','en':'p.','es':'p.','de':'S.','fr':'p.','ja':'p.','zh':'第','ar':'ص'}
+import re as _re
+SCAN="/img/pamiac-2000/s-{:03d}.jpg"
+def _expand(n):
+    out=[]
+    for part in _re.split(r',\s*',str(n)):
+        m=_re.match(r'(\d+)\s*[–-]\s*(\d+)',part)
+        out+=list(range(int(m.group(1)),int(m.group(2))+1)) if m else [int(x) for x in _re.findall(r'\d+',part)]
+    return out
+def pglinks(n):
+    """Нумары старонак як спасылкі на сканы: «45–47» → [45], [46], [47]"""
+    return ', '.join(f"[{x}]({SCAN.format(x)})" for x in _expand(n))
 def src(l,n):
-    pg=f"{PG[l]} {n}" if l!='zh' else f"第{n}页"
+    pg=f"{PG[l]} {pglinks(n)}" if l!='zh' else f"第{pglinks(n)}页"
     return f"[{BOOK}](/dakumenty/pamiac-2000/), {pg}"
+def link_pages(l,text):
+    """У тэксьце карткі: «с. 699» → «с. [699](скан)»"""
+    if l=='zh': return _re.sub(r'第(\d+)页', lambda m: f"第{pglinks(m.group(1))}页", text)
+    pre=_re.escape(PG[l])
+    return _re.sub(pre+r' (\d+(?:\s*[–-]\s*\d+)?)', lambda m: f"{PG[l]} {pglinks(m.group(1))}", text)
+SCANS_H={'be':'Сканы старонак','ru':'Сканы страниц','uk':'Скани сторінок','pl':'Skany stron','lt':'Puslapių skenai','en':'Page scans','es':'Escaneos de las páginas','de':'Scans der Seiten','fr':'Scans des pages','ja':'ページのスキャン','zh':'页面扫描','ar':'صور الصفحات الممسوحة'}
+SCANS_NOTE={'be':'Старонкі кнігі, на якія спасылаецца сайт:','ru':'Страницы книги, на которые ссылается сайт:','uk':'Сторінки книжки, на які посилається сайт:','pl':'Strony książki, do których odwołuje się strona:','lt':'Knygos puslapiai, į kuriuos remiasi svetainė:','en':'Pages of the book cited on this site:','es':'Páginas del libro citadas en este sitio:','de':'Seiten des Buches, auf die sich die Website bezieht:','fr':'Pages du livre citées sur ce site :','ja':'このサイトが引用している本のページ：','zh':'本站引用的书页：','ar':'صفحات الكتاب التي يستشهد بها الموقع:'}
+def scans_block(l,pages):
+    return f"\n## {SCANS_H[l]}\n\n{SCANS_NOTE[l]} "+', '.join(f"[{x}]({SCAN.format(x)})" for x in sorted(pages))+"\n"
 SOLDIERS=["Кіслач Мікалай Данілавіч (1922), прапаў без вестак у 1944","Кучынскі Аляксандр Кірылавіч (1916), загінуў у 1941","Лапата Андрэй Ерамеевіч (1922), загінуў у 1945 у Берліне","Лапата Іван Ягоравіч (1901), загінуў у 1945","Мазуркевіч Мікалай Іосіфавіч (1904), прапаў без вестак","Радзік Уладзімір Канстанцінавіч (1919), загінуў у 1943 пад Ленінградам","Санюк Мікалай Фаміч (1917), прапаў без вестак у 1945","Філіпчык Міхаіл Аляксеевіч (1905), прапаў без вестак у 1945","Шчарбацэвіч Міхаіл Пахомавіч (1916), загінуў у 1945","Ятчэня Васіль Якубавіч (1917), загінуў у 1942 пад Масквой"]
 PARTISANS=["Бялькевіч Васіль Фёдаравіч (1905), загінуў у 1941","Ваўчэцкі Павел Пракопавіч (1918), загінуў у 1941","Гобрык Аляксандр Піліпавіч (1914), загінуў у 1941","Лукашэвіч Андрэй Давыдавіч (1908), загінуў у 1941","Лукашэвіч Ігнат Мікалаевіч (1900), загінуў у 1944","Мяжынскі Мікалай Антонавіч (1904), загінуў","Шчасны Антон Савельевіч (1898), загінуў у 1941"]
 T={
