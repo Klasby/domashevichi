@@ -26,8 +26,8 @@ weight: 7
 
 ### Deaths (NIAB f. 136 inv. 12 file 3; DGS 007766824)
 
-- <b id="r-d32">№32</b> (22.XI) — «Аксения Соболевская, крест. из д. Козляковичъ … умерла и погребена на кладбище в д. Домашевичахъ», 60 гадоў · [Aufnahme 624](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QLPY)
-- <b id="r-d33">№33</b> (23.XI) — «Марьянна Корончуковна … без принятия Св. таинъ от вреда умерла, погребена на клад. в д. Домашевичахъ», 3 гады · [Aufnahme 624](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QLPY)
-- <b id="r-d35">№35</b> (27.XI) — «Агафия Дзейковна, крест. из д. Домашевичъ … от горячки умерла, по принятии Св. таинъ, погребена на клад. сей деревни», 70 гадоў · [Aufnahme 624](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QLPY)
+- <b id="r-d32">№32</b> (22.XI) — «Аксения Соболевская, крест. из д. Козляковичъ … умерла и погребена на кладбище в д. Домашевичахъ», 60 Jahre · [Aufnahme 624](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QLPY)
+- <b id="r-d33">№33</b> (23.XI) — «Марьянна Корончуковна … без принятия Св. таинъ от вреда умерла, погребена на клад. в д. Домашевичахъ», 3 Jahre · [Aufnahme 624](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QLPY)
+- <b id="r-d35">№35</b> (27.XI) — «Агафия Дзейковна, крест. из д. Домашевичъ … от горячки умерла, по принятии Св. таинъ, погребена на клад. сей деревни», 70 Jahre · [Aufnahme 624](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSM4-QLPY)
 
 *(?) markiert eine unsichere Lesung. Das Buch für 1841 enthält rund 90 Einträge aus der ganzen Pfarrei.*
