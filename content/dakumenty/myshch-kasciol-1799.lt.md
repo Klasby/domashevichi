@@ -15,3 +15,5 @@ Naujosios Myšės Romos katalikų parapinės bažnyčios (Slonimo dekanatas) met
 *Ženklas (?) — nepatikimas skaitymas. 1799 m. santuoka įrašyta dviejose knygos kopijose. Bazilijus Kislačius (?) ir Kristina, 1801 m. pakrikštytos Kotrynos tėvai, greičiausiai ta pati pora, susituokusi 1799 m.*
 
 **Neprieinama dalis.** Dar viena Naujosios Myšės bažnyčios 1797 m. metrikų kopija (FamilySearch: Volume 604-11/27, p. 375–385) yra filme DGS 007761994, bet iš namų jos nepažiūrėsi: FamilySearch šiuos vaizdus rodo tik savo centruose (Vilniuje — Ateities g. 83) ir filialų bibliotekose. Šie puslapiai dar neperžiūrėti. Kita 1797 m. kopija (DGS 007790322, p. 100–105) peržiūrėta — Damaševičių ten nėra.
+
+**Myšė ir Senoji Myšė.** „Civitas Mysz“ metrikose – Myšės miestelis, dabartinė Naujoji Myšė, apie 10 km į vakarus nuo Baranovičių. Senoji Myšė – atskiras kaimas 6,5 km į šiaurę nuo Naujosios Myšės; ten išlikę buvusios Chodkevičių pilies pylimai (XVI–XVII a.). ([ruwiki: Старая Мышь](https://ru.ruwiki.ru/wiki/Старая_Мышь); [radzima.org](https://radzima.org/en/locality/mysh-staraya.html); [USHMM Encyclopedia of Camps and Ghettos](https://muse.jhu.edu/document/3073))
