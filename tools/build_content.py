@@ -23,7 +23,7 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
     items=[(k,y,t,s) for k,(y,t,s) in zip(KEYS,D['tl'])]+[(k,y,t,X.src(l,n)) for k,y,t,n in X.T[l]['e']]+[(k,y,t,__import__('tr_parks').src(l)) for k,y,t in __import__('tr_parks').T[l]['e']]+[(1881,'1881',__import__('tr_sgkp').TL[l],__import__('tr_sgkp').src(l))]+[(1841,'1841',__import__('tr_mysh1841').tl(l),__import__('tr_mysh1841').src(l))]+[(1859,'1859',__import__('tr_snm1859').tl(l),__import__('tr_snm1859').src(l))]+__import__('tr_area').items(l)+[(k,y,t,s) for k,y,t,s,sc in __import__('tr_area2').items(l)]+[(1916.5,__import__('tr_baran').tl(l)[0],__import__('tr_baran').tl(l)[1],__import__('tr_baran').src(l))]
     items.sort(key=lambda x:x[0])
     AREA={1916.5}|__import__('tr_area').KEYS|__import__('tr_area2').KEYS
-    tl='\n'.join(f'{{{{< tl y={json.dumps(y,ensure_ascii=False)} scope="{"a" if k in AREA else "v"}" src={json.dumps(loc(l,s),ensure_ascii=False)} >}}}}{loc(l,t)}{{{{< /tl >}}}}' for k,y,t,s in items)
+    tl='\n'.join(f'{{{{< tl y={json.dumps(y,ensure_ascii=False)} t={json.dumps(__import__('tr_titles').title(l,k),ensure_ascii=False)} scope="{"a" if k in AREA else "v"}" src={json.dumps(loc(l,s),ensure_ascii=False)} >}}}}{loc(l,t)}{{{{< /tl >}}}}' for k,y,t,s in items)
     w(f'{C}/historyja.{l}.md', fm(title=D['hist'][0],description=D['hist'][1])+'\n'+loc(l,D['hist'][2])+'\n\n{{< tlfilter >}}\n\n<ul class="timeline">\n'+tl+'\n</ul>\n')
     for sec,key,items in [('uladalniki','own',['korbuty','nejhof-lei','fon-molery']),('dakumenty','docs',['niab-147-3-18473','notaryus-1914','dziennik-1938','aftanazy','bundesarchiv','karta-1913'])]:
         t,body=D[key]; w(f'{C}/{sec}/_index.{l}.md', fm(title=t)+'\n'+loc(l,body))
