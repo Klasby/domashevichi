@@ -1,1 +1,12 @@
-{{ define "main" }}<article>{{ if and (eq .Section "dakumenty") .Description }}<h1>{{ .Description }}</h1><p class="lead">{{ .Title }}</p>{{ else }}<h1>{{ .Title }}</h1>{{ with .Params.subtitle }}<p class="lead">{{ . }}</p>{{ end }}{{ end }}{{ .Content }}</article>{{ end }}
+{{ define "main" }}<article>{{ if and (eq .Section "dakumenty") .Description }}<h1>{{ .Description }}</h1><p class="lead">{{ .Title }}</p>{{ else }}<h1>{{ .Title }}</h1>{{ with .Params.subtitle }}<p class="lead">{{ . }}</p>{{ end }}{{ end }}{{ .Content }}</article>{{ if .Params.fold }}<script>
+(function(){var a=document.querySelector('main article');
+function fold(box,tag){Array.from(box.children).filter(function(e){return e.tagName===tag}).forEach(function(h){
+var d=document.createElement('details');d.className='fold fold-'+tag.toLowerCase();var s=document.createElement('summary');
+var hh=document.createElement(tag);hh.innerHTML=h.innerHTML;if(h.id)d.id=h.id;s.appendChild(hh);d.appendChild(s);
+var b=document.createElement('div');b.className='fold-body';var n=h.nextElementSibling;
+while(n&&!/^H[12]$/.test(n.tagName)&&!(tag==='H3'&&n.tagName==='H3')){var x=n.nextElementSibling;b.appendChild(n);n=x}
+d.appendChild(b);h.replaceWith(d);if(tag==='H2')fold(b,'H3')})}
+fold(a,'H2');fold(a,'H3');
+function go(){if(!location.hash)return;var t=document.getElementById(location.hash.slice(1));for(var e=t;e;e=e.parentElement)if(e.tagName==='DETAILS')e.open=true;if(t)t.scrollIntoView()}
+go();addEventListener('hashchange',go)})();
+</script>{{ end }}{{ end }}

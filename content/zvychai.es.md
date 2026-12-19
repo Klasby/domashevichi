@@ -1,6 +1,7 @@
 ---
 title: "Costumbres"
 description: "Costumbres de la parroquia de Stvolóvichi, a la que pertenecía Damashevichy en 1879"
+fold: true
 ---
 
 En 1879 Damashevichy pertenecía a la parroquia ortodoxa de la iglesia de San Alejandro Nevski en el pueblo de Stvolóvichi (la iglesia fue transformada a partir de un templo católico en 1868). A continuación, las costumbres de los feligreses tal como las describió el clero de la iglesia en el «Описание церквей и приходов Минской епархии» (Descripción de las iglesias y parroquias de la diócesis de Minsk). El autor señala que son las mismas que en las demás parroquias de la zona.

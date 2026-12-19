@@ -1,6 +1,7 @@
 ---
 title: "Bräuche"
 description: "Bräuche der Pfarrei Stwolowitschi, zu der Damaschewitschi 1879 gehörte"
+fold: true
 ---
 
 1879 gehörte Damaschewitschi zur orthodoxen Pfarrei der Alexander-Newski-Kirche im Städtchen Stwolowitschi (die Kirche wurde 1868 aus einer katholischen Kirche umgebaut). Im Folgenden die Bräuche der Gemeindemitglieder, wie die Geistlichen der Kirche sie im „Описание церквей и приходов Минской епархии“ (Beschreibung der Kirchen und Pfarreien der Eparchie Minsk) schilderten. Der Verfasser vermerkt, dass sie dieselben sind wie in den anderen Pfarreien der Gegend.

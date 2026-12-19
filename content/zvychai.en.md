@@ -1,6 +1,7 @@
 ---
 title: "Customs"
 description: "Customs of the Stvolovichy parish, to which Damashevichy belonged in 1879"
+fold: true
 ---
 
 In 1879 Damashevichy belonged to the Orthodox parish of St Alexander Nevsky church in the small town of Stvolovichy (the church was converted from a Catholic church in 1868). Below are the parishioners' customs as described by the church's clergy in the «Описание церквей и приходов Минской епархии» (Description of the churches and parishes of the Minsk diocese). The author notes that they are the same as in the other parishes of the area.

@@ -1,6 +1,7 @@
 ---
 title: "Coutumes"
 description: "Coutumes de la paroisse de Stvolovitchi, dont dépendait Damachevitchy en 1879"
+fold: true
 ---
 
 En 1879, Damachevitchy faisait partie de la paroisse orthodoxe de l'église Saint-Alexandre-Nevski, dans le bourg de Stvolovitchi (l'église a été aménagée en 1868 dans une ancienne église catholique). Voici les coutumes des paroissiens telles que les a décrites le clergé de l'église dans l'« Описание церквей и приходов Минской епархии » (Description des églises et paroisses du diocèse de Minsk). L'auteur note qu'elles sont les mêmes que dans les autres paroisses de la région.

@@ -1,6 +1,7 @@
 ---
 title: "Obyczaje"
 description: "Obyczaje parafii stwołowickiej, do której w 1879 r. należały Domaszewicze"
+fold: true
 ---
 
 W 1879 r. Domaszewicze należały do prawosławnej parafii cerkwi św. Aleksandra Newskiego w miasteczku Stwołowicze (cerkiew przebudowana z kościoła w 1868 r.). Poniżej obyczaje parafian w opisie duchowieństwa cerkwi z „Описание церквей и приходов Минской епархии”. Autor zaznacza, że są takie same jak w innych parafiach tej okolicy.

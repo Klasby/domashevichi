@@ -1,6 +1,7 @@
 ---
 title: "Papročiai"
 description: "Stvalavičių parapijos, kuriai 1879 m. priklausė Damaševičiai, papročiai"
+fold: true
 ---
 
 1879 m. Damaševičiai priklausė Šv. Aleksandro Neviškio stačiatikių cerkvės parapijai Stvalavičių miestelyje (cerkvė 1868 m. perstatyta iš bažnyčios). Toliau — parapijiečių papročiai, kaip juos aprašė cerkvės dvasininkai leidinyje „Описание церквей и приходов Минской епархии“. Sudarytojas pažymi, kad jie tokie patys kaip ir kitose šios apylinkės parapijose.
