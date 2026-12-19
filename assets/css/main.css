@@ -167,3 +167,4 @@ html{scroll-padding-top:calc(var(--hdr,4.5rem) + .75rem)}
 .list a b .ev-y{display:inline-block;min-width:5.6rem;margin-inline-end:.6rem;font-family:var(--sans);font-size:.92rem;color:var(--accent);white-space:nowrap}.list a b:has(.ev-y)+span{padding-inline-start:6.2rem}@media(max-width:600px){.list a b:has(.ev-y)+span{padding-inline-start:0}}
 .list a b:has(.ev-y){display:flex;align-items:baseline}.list a b .ev-y{flex:none}@media(max-width:600px){.list a b:has(.ev-y){display:block}.list a b .ev-y{min-width:0}}
 .list a b .ev-y{min-width:7.2rem}.list a b:has(.ev-y)+span{padding-inline-start:7.8rem}@media(max-width:600px){.list a b .ev-y{min-width:0}.list a b:has(.ev-y)+span{padding-inline-start:0}}
+.orig{display:block;font-family:var(--sans);font-size:.8rem;color:var(--muted);font-style:italic;margin:.15rem 0 .35rem}
