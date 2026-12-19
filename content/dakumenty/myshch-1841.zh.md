@@ -1,6 +1,6 @@
 ---
 title: "新梅什教区登记簿（1841年）"
-description: "��新梅什教堂登记簿"
+description: "新梅什教堂登记簿"
 weight: 7
 ---
 
