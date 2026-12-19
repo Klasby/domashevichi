@@ -32,7 +32,9 @@ for f in sorted(glob.glob(os.path.join(ROOT,'tools/tr/*.py'))):
         def extra(slug,body):
             if slug=='bundesarchiv':
                 import tr_album; return body.rstrip().rsplit('\n\n',1)[0]+'\n\n'+tr_album.block(l)
-            if slug=='aftanazy': return body.replace('\n\n',f'\n\n{fig}\n\n',1)+'\n'+E['aft']
+            if slug=='aftanazy':
+                import tr_aftmap; mp=f'{{{{< fig src="{tr_aftmap.IMG}" cap={json.dumps(tr_aftmap.CAP[l],ensure_ascii=False)} >}}}}'
+                return body.replace('\n\n',f'\n\n{fig}\n\n{mp}\n\n',1)+'\n'+E['aft']
             if slug=='korbuty': return body.replace('{{< src','\n'+fig+'\n\n'+E['korb']+'\n\n{{< src',1)
             if slug=='nejhof-lei': return body.replace('{{< src',E['lej']+'\n\n{{< src',1)
             if slug=='fon-molery': return body.replace('{{< src',E['mol']+'\n\n{{< src',1)
